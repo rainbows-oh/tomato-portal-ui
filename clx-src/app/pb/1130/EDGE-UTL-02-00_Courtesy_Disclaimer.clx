@@ -1,0 +1,228 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-3575868a" version="1.0.6209">
+  <head std:sid="head-939071ae">
+    <std:metadata>
+      <std:property key="template-file" value="templates/조회+그리드+카드/조회+그리드+카드.clx"/>
+    </std:metadata>
+    <screen std:sid="screen-e3cac8a5" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1040" active="true"/>
+    <screen std:sid="screen-ef17eb5c" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-34e957d6" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-30738bad">
+      <cl:dataset comment="공시 목록" std:sid="d-set-0737981f" id="ds1">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Company Name" std:sid="d-column-c7e5ecd6" name="companyName"/>
+          <cl:datacolumn comment="Template Name" std:sid="d-column-2da16f5f" name="templateName"/>
+          <cl:datacolumn comment="PSE Form Number" std:sid="d-column-9343b3bf" name="formNo"/>
+          <cl:datacolumn comment="Date and Time" std:sid="d-column-e119e75e" name="dateTime"/>
+          <cl:datacolumn comment="Circular Number" std:sid="d-column-c85f48cc" name="circularNo"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pasig River Bank, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 26, 2026 09:15 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06488-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Mayon Capital Holdings Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Results of Organizational Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 25, 2026 02:40 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06471-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Laguna Power & Water Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Tariff Update]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 24, 2026 11:05 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06455-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Batangas Harvest Foods, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Declaration of Cash Dividends]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 22, 2026 04:20 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06432-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Cebu Span Construction Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Change in Directors / Officers]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 21, 2026 10:00 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06418-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Visayas Chemical Works, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Material Information / Transaction]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 20, 2026 03:35 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06401-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Metrovolt Components Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 19, 2026 09:45 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06388-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pearl Archipelago Holdings, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Buy-Back of Shares]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 18, 2026 01:10 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06374-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Ortigas Vista Estates, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Project Launch]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 15, 2026 08:30 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06351-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Harborlight Media Group, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Clarification of News Reports]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 14, 2026 05:00 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06339-2026]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+    </cl:model>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-e21b05dd" class="courtesy">
+    <cl:group std:sid="group-6fc3dded" id="grpSections">
+      <cl:attribute name="mobile-fit" value="true"/>
+      <cl:attribute name="mobile-spacing" value="16"/>
+      <cl:verticaldata std:sid="v-data-6f30ba32" width="1040px" height="3883px" autosize="height"/>
+      <cl:group std:sid="group-20966a5d" id="grpSectionHeader" class="section-wrap">
+        <cl:verticaldata std:sid="v-data-78747074" width="1040px" height="36px" autosize="height"/>
+        <cl:udc std:sid="ud-control-c823f4b3" type="udc.pse.com.udcComAppHeader">
+          <cl:verticaldata std:sid="v-data-579ff230" width="872px" height="36px" autosize="height"/>
+          <cl:property name="title" value="Disclaimer" type="string"/>
+        </cl:udc>
+        <cl:verticallayout std:sid="v-layout-d33bac2a"/>
+      </cl:group>
+      <cl:group std:sid="group-2c9bf7a7" id="grpSectionBody" class="card">
+        <cl:attribute name="mobile-fit" value="true"/>
+        <cl:attribute name="mobile-spacing" value="16"/>
+        <cl:attribute name="mobile-right-margin" value="16"/>
+        <cl:attribute name="mobile-left-margin" value="16"/>
+        <cl:attribute name="mobile-bottom-margin" value="20"/>
+        <cl:attribute name="mobile-top-margin" value="20"/>
+        <cl:verticaldata std:sid="v-data-039ea527" width="1040px" height="2883px" autosize="height"/>
+        <cl:group std:sid="group-d299345e" class="info-wrap">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-spacing" value="20"/>
+          <cl:verticaldata std:sid="v-data-961d2571" width="1040px" height="1883px" autosize="height"/>
+          <cl:htmlsnippet std:sid="htmlsnippet-7c4e19ab" class="txt" value="This website &lt;a href=&quot;http://edge.pse.com.ph&quot; target=&quot;_blank&quot;>http://edge.pse.com.ph&lt;/a> (the &quot;PSE EDGE Website&quot;), is a website of The Philippine Stock Exchange, Inc. (&quot;PSE&quot;), a company duly registered and existing as a self-regulatory organization under the laws of the Republic of the Philippines.&lt;br>&lt;br>The access to and use, in any way, of the PSE EDGE Website shall be governed by these terms and conditions. Please read these terms and conditions carefully and please note that by continuing to access and use the PSE EDGE Website, you shall be deemed to have read, understood, and agreed to the said terms and conditions.">
+            <cl:verticaldata std:sid="v-data-3b8f52d6" width="1040px" height="104px" autosize="height"/>
+          </cl:htmlsnippet>
+          <cl:output std:sid="output-4e6e3c77" class="tit" value="TERMS AND CONDITIONS">
+            <cl:verticaldata std:sid="v-data-58e810c8" width="100px" height="20px" autosize="height"/>
+          </cl:output>
+          <cl:group std:sid="group-d93cdac7">
+            <cl:verticaldata std:sid="v-data-8b8f1931" width="1040px" height="192px" autosize="height"/>
+            <cl:output std:sid="output-3a060ba3" class="sub-tit" value="Use of the PSE EDGE Website">
+              <cl:verticaldata std:sid="v-data-ffb90b05" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-a25c8e6a" class="txt" value="You acknowledge and agree that, as one of the conditions of your access and use of the PSE EDGE Website, you will not use the information and materials contained herein for any purpose that is contrary to law, morals, good customs, public order or public policy or prohibited by the terms and conditions contained herein.&#xD;&#xA;&#xD;&#xA;You shall not use the PSE EDGE Website in any manner that could damage, disable, overburden or impair any PSE server, or the networks connected to any PSE server, or interfere with any other party's access and use of the PSE EDGE Website. You may not attempt to gain unauthorized access to the PSE EDGE Website, or any service provided thru the PSE EDGE Website, other accounts, computer systems or networks connected to any PSE server or to any of the service provided thru the PSE EDGE Website, through hacking, password mining or any other means. You may not obtain, or attempt to obtain, any material or other information through any means not intentionally made available on or through the PSE EDGE Website.">
+              <cl:verticaldata std:sid="v-data-8cf3b4fe" width="100px" height="160px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-cf28c2e9" spacing="12"/>
+          </cl:group>
+          <cl:group std:sid="group-8e4b33c3">
+            <cl:verticaldata std:sid="v-data-69125f61" width="1040px" height="192px" autosize="height"/>
+            <cl:output std:sid="output-4eba49fc" class="sub-tit" value="Contents of the PSE EDGE Website">
+              <cl:verticaldata std:sid="v-data-24c96f2b" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-0d9ee6cc" class="txt" value="The PSE EDGE Website contains text, data, graphics, photographs, illustrations, artwork, names, logos, trademarks, service marks and information connected with the PSE, as well as software programs available on or through the PSE EDGE Website (&quot;Contents&quot;). The PSE, on a best efforts basis, endeavors to ensure that the Contents of the PSE EDGE Website are accurate, except for Contents which may not have been prepared by the PSE but is made available without any responsibility on the part of the PSE, or even prepared by the PSE but provided on an as is or as available basis.&#xD;&#xA;&#xD;&#xA;The PSE does not guarantee the accuracy, timeliness, completeness, performance or fitness for a particular purpose of the PSE EDGE Website or any of the Contents. The PSE does not accept any responsibility, on its own or its behalf, for any errors, omissions, or inaccurate content on the PSE EDGE Website.&#xD;&#xA;&#xD;&#xA;No action should be taken or omitted to be taken in reliance upon the Contents on this Website. The PSE does not accept any liability for the results of any action taken on the basis of the Contents.">
+              <cl:verticaldata std:sid="v-data-c9e94b1a" width="100px" height="160px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-c895d1b3" spacing="12"/>
+          </cl:group>
+          <cl:group std:sid="group-34055282">
+            <cl:verticaldata std:sid="v-data-ae49c580" width="1040px" height="192px" autosize="height"/>
+            <cl:output std:sid="output-a50c17d6" class="sub-tit" value="Proprietary Rights">
+              <cl:verticaldata std:sid="v-data-2e49006d" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-597edac4" class="txt" value="The Contents of the PSE EDGE Website, including information and materials hosted on or linked to the PSE EDGE Website as well as the presentation and lay-out of the Contents, are protected by copyright, trademark and other forms of proprietary rights. All rights, title, and interest in and on the Contents, including database rights, are owned, licensed and/or controlled by the PSE and/or the third party credited as the provider of the Contents.&#xD;&#xA;&#xD;&#xA;The Philippine Stock Exchange, Inc., PSE Index, etc. are registered trademarks, word marks or service marks of the PSE. All other trademarks, trade names, service marks, word marks and logos used on the PSE EDGE Website are properties of their respective owners and are used by the PSE for editorial purposes only, to the benefit of the respective owners and without any intention of trademark or copyright infringement.">
+              <cl:verticaldata std:sid="v-data-a31a2061" width="100px" height="160px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-5aa3ac92" spacing="12"/>
+          </cl:group>
+          <cl:group std:sid="group-62a17ca9">
+            <cl:verticaldata std:sid="v-data-e50e1ccf" width="1040px" height="192px" autosize="height"/>
+            <cl:output std:sid="output-22cfb664" class="sub-tit" value="Using the Contents">
+              <cl:verticaldata std:sid="v-data-48d8cf94" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-abdb9b71" class="txt" value="The Contents of the PSE EDGE Website, including information and materials hosted on or linked to the PSE EDGE Website as well as the presentation and lay-out of the Contents, are protected by copyright, trademark and other forms of proprietary rights. All rights, title, and interest in and on the Contents, including database rights, are owned, licensed and/or controlled by the PSE and/or the third party credited as the provider of the Contents.&#xD;&#xA;&#xD;&#xA;The Philippine Stock Exchange, Inc., PSE Index, etc. are registered trademarks, word marks or service marks of the PSE. All other trademarks, trade names, service marks, word marks and logos used on the PSE EDGE Website are properties of their respective owners and are used by the PSE for editorial purposes only, to the benefit of the respective owners and without any intention of trademark or copyright infringement.">
+              <cl:verticaldata std:sid="v-data-f86eb3e1" width="100px" height="160px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-283943af" spacing="12"/>
+          </cl:group>
+          <cl:group std:sid="group-bb5e07e4">
+            <cl:verticaldata std:sid="v-data-00d596bc" width="1040px" height="192px" autosize="height"/>
+            <cl:output std:sid="output-451bc227" class="sub-tit" value="Disclaimers and Limitations of Liability">
+              <cl:verticaldata std:sid="v-data-d1d5b8a2" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-aa31a1fa" class="txt" value="Due to the number of sources from which the Contents are obtained, and inherent hazards of electronic distribution, there may be delays, omissions, or inaccuracies in the Contents and although the Contents have been obtained from sources believed to be reliable, they are provided to you as presented, without warranties of any kind. Your use of the Contents and the PSE EDGE Website, in general, is at your own risk.&#xD;&#xA;&#xD;&#xA;The PSE, the third party providers, and their respective affiliates, officers, directors, employees, agents and licensors cannot and do not make any representations and disclaims all warranties, express or implied, in respect of the Contents and/or the PSE EDGE Website, including, but not limited to, guarantees, representations and warranties regarding truth, adequacy, reasonableness, accuracy, timeliness, completeness, non-infringement, merchantability, satisfactory quality, or fitness for any particular purpose, or any representations or warranties arising from usage or custom or trade by operation of law. The PSE, the third party providers and their respective affiliates, officers, directors, employees, agents and licensors assume no responsibility for the consequences of any errors or omissions.&#xD;&#xA;&#xD;&#xA;Further, the PSE does not guarantee, represent or warrant that access and use of the PSE EDGE Website will be uninterrupted. The PSE, the third party providers and their respective affiliates, officers, directors, employees, agents and licensors do not assume any responsibility for consequences of any errors, delays, omissions, interruption, breach of security, corruption, unavailability of access in connection with or inaccuracies in the Contents or the PSE EDGE Website, notwithstanding any prior advice of such possibilities.&#xD;&#xA;&#xD;&#xA;The PSE likewise does not guarantee, represent or warrant that the PSE EDGE Website is free of malicious software, including, but not limited to, viruses, computer worms, spyware or other harmful components (&quot;Malicious Software&quot;). The PSE, the third party providers and their respective affiliates, officers, directors, employees, agents and licensors do not accept any liability for any loss, damage, claim liability, expense or costs that may result from any transmission of such Malicious Software thru the PSE EDGE Website (including, but not limited to, files downloaded from the PSE EDGE Website).&#xD;&#xA;&#xD;&#xA;In no event shall PSE or any of the third party provider or any of their respective affiliates, officers, directors, employees, agents or licensors be liable to you or to anyone else for any claim arising out of or relating to this website or any content, including but not limited to direct, consequential, special, incidental, punitive or indirect damages, even if advised of the possibility of such damages.&#xD;&#xA;&#xD;&#xA;You hereby agree to indemnify and hold the PSE free and harmless against all losses, damages, claims, liabilities, expenses or costs suffered or incurred by you arising from or in relation to your use and/or access of the PSE EDGE Website and/or your breach of any of the terms and conditions contained in this Disclaimer.">
+              <cl:verticaldata std:sid="v-data-ffd54613" width="100px" height="160px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-3192e693" spacing="12"/>
+          </cl:group>
+          <cl:group std:sid="group-dfa35d1b">
+            <cl:verticaldata std:sid="v-data-df2ecbb8" width="1040px" height="192px" autosize="height"/>
+            <cl:output std:sid="output-a95e3d78" class="sub-tit" value="Investment">
+              <cl:verticaldata std:sid="v-data-f8703bf2" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-97a763f6" class="txt" value="The PSE, the third party providers, and any of their respective affiliates, officers, directors, employees, agents or licensors do not make nor have they made any recommendation regarding any securities issued by any of the companies identified on this website. THE ADVICE OF PROFESSIONALS, AS APPROPRIATE, REGARDING THE EVALUATION OF ANY SPECIFIC SECURITY, INDEX, REPORT, OPINION, ADVICE OR OTHER CONTENT IS HIGHLY RECOMMENDED.&#xD;&#xA;&#xD;&#xA;The Contents of the PSE EDGE Website are not intended for distribution to or for use by or to be acted on by any person or entity located in any jurisdiction where such distribution, use or action would be contrary to applicable laws or regulations or would subject the PSE to any registration or licensing requirement.&#xD;&#xA;&#xD;&#xA;The PSE EDGE Website only provides general information on certain securities and the provision of such information and materials should not be construed as professional, financial or investment advice or recommendation from the PSE and must not be used as a basis for undertaking any investment decision or otherwise.&#xD;&#xA;&#xD;&#xA;Further, Contents of the PSE EDGE Website do not constitute an invitation to invest in shares of the PSE, or constitute or form a part of any offer for the sale or subscription of, or any invitation to offer to buy or subscribe for, any securities or other financial instruments, nor should it or any part of it form the basis of, or be relied upon in any connection with any contract or commitment whatsoever.">
+              <cl:verticaldata std:sid="v-data-87fffb9a" width="100px" height="160px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-89107682" spacing="12"/>
+          </cl:group>
+          <cl:group std:sid="group-4062b53d">
+            <cl:verticaldata std:sid="v-data-f95cb2d2" width="1040px" height="57px" autosize="height"/>
+            <cl:output std:sid="output-c474172b" class="sub-tit" value="Laws and Regulations">
+              <cl:verticaldata std:sid="v-data-db65e7cc" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-cc196b2e" class="txt" value="User access to and use of this website is subject to all applicable international and local laws and regulations.">
+              <cl:verticaldata std:sid="v-data-b5e0e21a" width="100px" height="25px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-3b5b0cba" spacing="12"/>
+          </cl:group>
+          <cl:group std:sid="group-eba7ae90">
+            <cl:verticaldata std:sid="v-data-5a3faf16" width="1040px" height="118px" autosize="height"/>
+            <cl:output std:sid="output-3aa2b943" class="sub-tit" value="Changes to Terms and Conditions of Use">
+              <cl:verticaldata std:sid="v-data-f125d44d" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-afd9ae8e" class="txt" value="PSE reserves the right to revise these terms and conditions at any time and users are deemed to be aware of and bound by any changes to these terms and conditions upon publication in the PSE EDGE Website. You are responsible for ensuring that you have read the most current version of these terms and conditions. Your continued access and/or use of the PSE EDGE Website will be deemed to constitute your conclusive acceptance of the updated or revised terms and conditions. The Contents are subject to change including, without limitation, modification, deletion or replacement thereof without notice.">
+              <cl:verticaldata std:sid="v-data-d8a6f6ed" width="100px" height="86px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-1ec5ab52" spacing="12"/>
+          </cl:group>
+          <cl:group std:sid="group-7ed10bd6">
+            <cl:verticaldata std:sid="v-data-0ae5cc32" width="1040px" height="192px" autosize="height"/>
+            <cl:output std:sid="output-381af6aa" class="sub-tit" value="Violations of Terms and Conditions of Use">
+              <cl:verticaldata std:sid="v-data-14a217a1" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-cc60a2a4" class="txt" value="The PSE reserves the right, in our absolute discretion, to monitor any and all access and use of the PSE EDGE Website. The PSE reserves the right to seek all remedies available at law and in equity for violations of these terms and conditions, including the right to block access from a particular internet protocol address to our site.">
+              <cl:verticaldata std:sid="v-data-f63e24f5" width="100px" height="80px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-994d7ad5" spacing="12"/>
+          </cl:group>
+          <cl:verticallayout std:sid="v-layout-bc035487" spacing="24"/>
+        </cl:group>
+        <cl:verticallayout std:sid="v-layout-961ee337" spacing="24" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-29571369" spacing="24"/>
+    </cl:group>
+    <cl:verticallayout std:sid="v-layout-8fb5e4e2"/>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

@@ -18,8 +18,9 @@
 	background-color: #F3F4F5;
 	
 	/* 서브 페이지 사이드 내비게이션 — 레벨 1 항목(+ 하위 목록)이 하나의 카드, 하위 항목(레벨 2)이 카드 안의 행.
-	   DOM: .cl-list.cl-level-1 > .cl-subtree(카드) > a.cl-level-1(제목 행) + .cl-list.cl-level-2 > .cl-subtree > a.cl-level-2(항목) */
-	.cl-sidenavigation {
+	   DOM: .cl-list.cl-level-1 > .cl-subtree(카드) > a.cl-level-1(제목 행) + .cl-list.cl-level-2 > .cl-subtree > a.cl-level-2(항목)
+	   sub-menu 클래스로 한정 — 임베디드된 화면 안의 다른 사이드 내비게이션에는 적용하지 않음 */
+	.cl-sidenavigation.sub-menu {
 		.cl-list.cl-level-1 > .cl-subtree {
 			padding: 16px 12px;
 			border: 1px solid #DAE2EC;
@@ -244,6 +245,286 @@
 		
 		.cl-text {
 			padding-left: 0px;
+		}
+	}
+}
+
+.cl-container.courtesy {
+	.cl-container.info-wrap {
+		.cl-output.tit {
+			color: @gray-80;
+			font-size: 17px;
+			font-weight: 800;
+		}
+
+		.cl-output.sub-tit {
+			color: @gray-80;
+			font-size: 15px;
+			font-weight: 800;
+		}
+		
+		.cl-output.txt {
+			color: @gray-60;
+			
+			&.dot {
+				.cl-text {
+					padding-left: 16px;
+					
+					/* 구분점은 첫 줄에 고정 */
+					&::before {
+						content: "·";
+						position: absolute;
+						top: 0;
+						left: 0;
+						display: flex;
+						align-items: flex-start;
+						justify-content: center;
+						width: 16px;
+						color: @gray-60;
+					}
+				}
+			}
+
+			/* 번호 목록 — 값에 "1. 내용" 형식으로 입력하면 둘째 줄부터 내용 시작 위치에 맞춤 */
+			&.num {
+				.cl-text {
+					padding-left: 15px;		/* "1. " ~ "9. " 의 폭 (Lato 14px) */
+					text-indent: -15px;
+				}
+			}
+
+			/* 번호 항목에 딸린 본문 — 번호 뒤 내용 시작 위치에 맞춤 */
+			&.indent {
+				.cl-text {
+					padding-left: 15px;
+				}
+			}
+		}
+
+		/* HTML 스니펫 — 본문 중간에 링크가 이어지는 문단 */
+		.cl-htmlsnippet.txt {
+			color: @gray-60;
+
+			a {
+				color: @color-component-text-active;
+				text-decoration: underline;
+				overflow-wrap: anywhere;
+			}
+
+			/* 링크가 들어 있는 글머리 항목 — 아웃풋의 dot 과 같은 모양 */
+			&.dot {
+				padding-left: 16px;
+
+				&::before {
+					content: "·";
+					position: absolute;
+					top: 0;
+					left: 0;
+					width: 16px;
+					text-align: center;
+					color: @gray-60;
+				}
+			}
+
+			&.indent {
+				padding-left: 15px;
+			}
+		}
+
+		.cl-button.btn-link {
+			font-weight: 400 !important;
+			font-size: 14px;
+		}
+	}
+
+	.cl-container.contact-card {
+		padding: 24px 24px 24px 108px;
+		background-position: left 24px top 24px;
+		background-size: 64px;
+		background-repeat: no-repeat;
+		border-radius: 12px;
+		border: 1px solid @gray-20;
+		background-color: #FFF;
+		
+		.cl-output.tit {
+			font-size: 17px;
+			font-weight: 700;
+			color: @secondary-90;
+		}
+		
+		.cl-output.font-title {
+			color: @gray-80;
+		}
+		
+		.cl-output.info {
+			color: @gray-60;
+		}
+		
+		&.location {
+			background-image: url("../../img/icons/bg_contactus1.svg");
+		}
+
+		&.site {
+			background-image: url("../../img/icons/bg_contactus2.svg");
+		}
+		
+		@media (max-width: 500px) {
+			padding: 16px 16px 16px 78px;
+			background-position: left 16px top 16px;
+			background-size: 48px;
+		}
+	}
+}
+
+.cl-container.site-map {
+	.cl-sidenavigation {
+		.cl-sidenavigation-item {
+			min-height: 0;
+			padding: 0;
+			background-color: transparent;
+
+			.cl-icon,
+			.cl-expand-icon {
+				display: none;
+			}
+
+			.cl-text {
+				padding: 0;
+				white-space: normal;
+			}
+
+			/* 열 제목 */
+			&.cl-level-1 {
+				margin-bottom: 20px;
+				color: #121738;
+				font-size: 18px;
+				font-weight: 700;
+				line-height: 24px;
+			}
+
+			/* 그룹 제목 (PSE, PDEx) — 링크가 아닌 제목 */
+			&.cl-level-2.cl-folder {
+				margin-bottom: 10px;
+				color: #121738;
+				font-size: 16px;
+				font-weight: 700;
+				line-height: 22px;
+				cursor: default;
+
+				&:not(.cl-first) {
+					margin-top: 18px;
+				}
+			}
+
+			/* 하위 항목 */
+			&.cl-leaf {
+				padding-left: 10px;
+				color: #262B33;
+				font-size: 15px;
+				font-weight: 400;
+				line-height: 22px;
+
+				&:not(.cl-first) {
+					margin-top: 10px;
+				}
+			}
+		}
+	}
+
+	/* ---------- Market Calendar 카드 ---------- */
+	.cl-container.map-card {
+		background-color: @gray-5;
+		border: 1px solid @gray-20;
+		border-radius: 8px;
+		
+		.cl-container.map-card-head {
+			padding-left: 52px;
+			background-image: url("../../img/main/ico_market_cal_box.svg");
+			background-repeat: no-repeat;
+			background-position: left center;
+			background-size: 40px 40px;
+			
+			.cl-output.map-card-title {
+				color: #121738;
+				font-size: 16px;
+				font-weight: 700;
+			}
+			
+			.cl-output.map-card-desc {
+				color: #6B7380;
+				font-size: 12px;
+				line-height: 14px;
+			}
+		}
+		
+		.cl-button.map-card-btn {
+			background: #5AC0E4;
+			padding: 0 16px;
+			border: 0;
+			border-radius: 999px;
+			color: @white;
+			font-size: 15px;
+			font-weight: 700;
+			
+			&:hover,
+			&.cl-hover {
+				opacity: 0.9;
+			}
+		}
+	}
+
+	/* ---------- 사이트 바로가기 ---------- */
+	.cl-button.map-site-link {
+		padding: 0 12px;
+		background: #FFF url("../../img/main/ico_external.svg") right 12px center / 16px 16px no-repeat;
+		border: 1px solid #E5E8ED;
+		border-radius: 8px;
+		color: #121738;
+		font-size: 14px;
+		font-weight: 700;
+		text-align: left;
+
+		.cl-text {
+			text-align: left;
+		}
+
+		&:hover,
+		&.cl-hover {
+			background-color: @gray-5;
+		}
+	}
+}
+
+.cl-container.cookie-banner {
+	padding: 0px 40px;		/* 푸터(footer-wrap)와 같은 좌우 여백 */
+	background: @white;		/* 화면에 떠 있으므로 뒤의 내용이 비치지 않게 */
+	border-top: 1px solid @gray-20;
+
+	@media(max-width: 1024px) {
+		padding: 0px 24px;
+	}
+
+	@media(max-width: 500px) {
+		padding: 0px 20px;
+	}
+
+	.cl-container.banner-wrap {
+		padding: 20px 0px;
+		
+		.cl-htmlsnippet {
+			font-size: 13px;
+			color: @gray-60;
+			
+			a {
+				color: @color-component-text-active;
+				text-decoration: underline;
+				overflow-wrap: anywhere;
+				font-weight: 700;
+			}
+		}
+		
+		@media(max-width: 500px) {
+			padding: 16px 0px;
 		}
 	}
 }

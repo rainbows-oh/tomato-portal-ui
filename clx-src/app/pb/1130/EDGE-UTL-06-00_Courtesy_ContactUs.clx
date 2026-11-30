@@ -1,0 +1,184 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-3575868a" version="1.0.6209">
+  <head std:sid="head-939071ae">
+    <std:metadata>
+      <std:property key="template-file" value="templates/조회+그리드+카드/조회+그리드+카드.clx"/>
+    </std:metadata>
+    <screen std:sid="screen-e3cac8a5" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1040" active="true"/>
+    <screen std:sid="screen-ef17eb5c" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-34e957d6" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-30738bad">
+      <cl:dataset comment="공시 목록" std:sid="d-set-0737981f" id="ds1">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Company Name" std:sid="d-column-c7e5ecd6" name="companyName"/>
+          <cl:datacolumn comment="Template Name" std:sid="d-column-2da16f5f" name="templateName"/>
+          <cl:datacolumn comment="PSE Form Number" std:sid="d-column-9343b3bf" name="formNo"/>
+          <cl:datacolumn comment="Date and Time" std:sid="d-column-e119e75e" name="dateTime"/>
+          <cl:datacolumn comment="Circular Number" std:sid="d-column-c85f48cc" name="circularNo"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pasig River Bank, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 26, 2026 09:15 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06488-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Mayon Capital Holdings Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Results of Organizational Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 25, 2026 02:40 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06471-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Laguna Power & Water Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Tariff Update]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 24, 2026 11:05 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06455-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Batangas Harvest Foods, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Declaration of Cash Dividends]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 22, 2026 04:20 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06432-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Cebu Span Construction Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Change in Directors / Officers]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 21, 2026 10:00 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06418-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Visayas Chemical Works, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Material Information / Transaction]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 20, 2026 03:35 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06401-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Metrovolt Components Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 19, 2026 09:45 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06388-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pearl Archipelago Holdings, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Buy-Back of Shares]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 18, 2026 01:10 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06374-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Ortigas Vista Estates, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Project Launch]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 15, 2026 08:30 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06351-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Harborlight Media Group, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Clarification of News Reports]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 14, 2026 05:00 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06339-2026]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+    </cl:model>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-e21b05dd" class="courtesy">
+    <cl:group std:sid="group-6fc3dded" id="grpSections">
+      <cl:attribute name="mobile-fit" value="true"/>
+      <cl:attribute name="mobile-spacing" value="16"/>
+      <cl:verticaldata std:sid="v-data-6f30ba32" width="1040px" height="426px" autosize="height"/>
+      <cl:group std:sid="group-20966a5d" id="grpSectionHeader" class="section-wrap">
+        <cl:verticaldata std:sid="v-data-78747074" width="1040px" height="36px" autosize="height"/>
+        <cl:udc std:sid="ud-control-c823f4b3" type="udc.pse.com.udcComAppHeader">
+          <cl:verticaldata std:sid="v-data-579ff230" width="872px" height="36px" autosize="height"/>
+          <cl:property name="title" value="Contact Us" type="string"/>
+        </cl:udc>
+        <cl:verticallayout std:sid="v-layout-d33bac2a"/>
+      </cl:group>
+      <cl:group std:sid="group-2c9bf7a7" id="grpSectionBody">
+        <cl:attribute name="mobile-fit" value="true"/>
+        <cl:attribute name="mobile-spacing" value="16"/>
+        <cl:verticaldata std:sid="v-data-039ea527" width="1040px" height="366px" autosize="height"/>
+        <cl:group std:sid="group-a0f9fb55" class="contact-card location" clipcontent="false">
+          <cl:verticaldata std:sid="v-data-40262958" width="1040px" height="216px" autosize="height"/>
+          <cl:group std:sid="group-b6477376">
+            <cl:verticaldata std:sid="v-data-be041442" width="906px" height="110px" autosize="height"/>
+            <cl:output std:sid="output-0a6e64e4" class="tit" value="Location">
+              <cl:verticaldata std:sid="v-data-acce5d24" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:group std:sid="group-fcb9a241">
+              <cl:verticaldata std:sid="v-data-c8044e09" width="908px" height="84px" autosize="height"/>
+              <cl:output std:sid="output-612e1305" class="font-title" value="6/F PSE Tower">
+                <cl:verticaldata std:sid="v-data-cb7bebb2" width="100px" height="20px" autosize="height"/>
+              </cl:output>
+              <cl:output std:sid="output-ccf80400" class="info" value="5th Avenue corner 28th Street&#xA;Bonifacio Global City, Taguig City,&#xA;Philippines 1634">
+                <cl:verticaldata std:sid="v-data-e10adeaf" width="100px" height="60px" autosize="height"/>
+              </cl:output>
+              <cl:verticallayout std:sid="v-layout-699cac75" spacing="4"/>
+            </cl:group>
+            <cl:verticallayout std:sid="v-layout-62d7b389" spacing="6"/>
+          </cl:group>
+          <cl:group std:sid="group-01a5c866">
+            <cl:verticaldata std:sid="v-data-fd7458e4" width="906px" height="44px" autosize="height"/>
+            <cl:output std:sid="output-0d31ae24" class="info" value="Tel. No.: (632) 8876-4888">
+              <cl:verticaldata std:sid="v-data-6e09ad2c" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-22ec13b1" class="info" value="Fax No.: (632) 8891-9004">
+              <cl:verticaldata std:sid="v-data-89a17a4d" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-0928f3f8" spacing="4"/>
+          </cl:group>
+          <cl:verticallayout std:sid="v-layout-789065a9" spacing="12"/>
+        </cl:group>
+        <cl:group std:sid="group-fc3bdf6d" class="contact-card site" clipcontent="false">
+          <cl:verticaldata std:sid="v-data-9ab09daf" width="1040px" height="126px" autosize="height"/>
+          <cl:output std:sid="output-f373f287" class="tit" value="Email &amp; Website">
+            <cl:verticaldata std:sid="v-data-9fe9fe76" width="906px" height="20px" autosize="height"/>
+          </cl:output>
+          <cl:group std:sid="group-77e5f929">
+            <cl:verticaldata std:sid="v-data-6fb1b27d" width="906px" height="44px" autosize="height"/>
+            <cl:group std:sid="group-f6814f7f">
+              <cl:verticaldata std:sid="v-data-8190493c" width="906px" height="20px" autosize="height"/>
+              <cl:output std:sid="output-7c62ddb0" class="info" value="E-mail Address:">
+                <cl:flowlayoutdata std:sid="f-data-95ac0062" width="109px" height="20px" autosize="both"/>
+              </cl:output>
+              <cl:button std:sid="button-755f1035" class="btn-link" value="info@pse.com.ph" ariabuttontype="link">
+                <cl:flowlayoutdata std:sid="f-data-eb248244" width="132px" height="20px" autosize="both"/>
+              </cl:button>
+              <cl:flowlayout std:sid="f-layout-3f19d4a8"/>
+            </cl:group>
+            <cl:group std:sid="group-f7fea5c2">
+              <cl:verticaldata std:sid="v-data-8c76f09f" width="906px" height="20px" autosize="height"/>
+              <cl:output std:sid="output-737d30e6" class="info" value="Website:">
+                <cl:flowlayoutdata std:sid="f-data-ca5e13a0" width="59px" height="20px" autosize="both"/>
+              </cl:output>
+              <cl:button std:sid="button-2fc423d0" class="btn-link" value="http://www.pse.com.ph" ariabuttontype="link">
+                <cl:flowlayoutdata std:sid="f-data-accfaa7e" width="171px" height="20px" autosize="both"/>
+              </cl:button>
+              <cl:flowlayout std:sid="f-layout-188a4934"/>
+            </cl:group>
+            <cl:verticallayout std:sid="v-layout-b814134e" spacing="4"/>
+          </cl:group>
+          <cl:verticallayout std:sid="v-layout-46e300b7" spacing="12"/>
+        </cl:group>
+        <cl:verticallayout std:sid="v-layout-961ee337" spacing="24"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-29571369" spacing="24"/>
+    </cl:group>
+    <cl:verticallayout std:sid="v-layout-8fb5e4e2"/>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

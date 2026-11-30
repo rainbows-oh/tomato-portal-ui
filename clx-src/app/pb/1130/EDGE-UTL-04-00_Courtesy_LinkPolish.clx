@@ -1,0 +1,166 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-3575868a" version="1.0.6209">
+  <head std:sid="head-939071ae">
+    <std:metadata>
+      <std:property key="template-file" value="templates/조회+그리드+카드/조회+그리드+카드.clx"/>
+    </std:metadata>
+    <screen std:sid="screen-e3cac8a5" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1040" active="true"/>
+    <screen std:sid="screen-ef17eb5c" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-34e957d6" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-30738bad">
+      <cl:dataset comment="공시 목록" std:sid="d-set-0737981f" id="ds1">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Company Name" std:sid="d-column-c7e5ecd6" name="companyName"/>
+          <cl:datacolumn comment="Template Name" std:sid="d-column-2da16f5f" name="templateName"/>
+          <cl:datacolumn comment="PSE Form Number" std:sid="d-column-9343b3bf" name="formNo"/>
+          <cl:datacolumn comment="Date and Time" std:sid="d-column-e119e75e" name="dateTime"/>
+          <cl:datacolumn comment="Circular Number" std:sid="d-column-c85f48cc" name="circularNo"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pasig River Bank, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 26, 2026 09:15 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06488-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Mayon Capital Holdings Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Results of Organizational Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 25, 2026 02:40 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06471-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Laguna Power & Water Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Tariff Update]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 24, 2026 11:05 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06455-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Batangas Harvest Foods, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Declaration of Cash Dividends]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 22, 2026 04:20 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06432-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Cebu Span Construction Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Change in Directors / Officers]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 21, 2026 10:00 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06418-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Visayas Chemical Works, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Material Information / Transaction]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 20, 2026 03:35 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06401-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Metrovolt Components Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 19, 2026 09:45 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06388-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pearl Archipelago Holdings, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Buy-Back of Shares]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 18, 2026 01:10 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06374-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Ortigas Vista Estates, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Project Launch]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 15, 2026 08:30 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06351-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Harborlight Media Group, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Clarification of News Reports]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 14, 2026 05:00 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06339-2026]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+    </cl:model>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-e21b05dd" class="courtesy">
+    <cl:group std:sid="group-6fc3dded" id="grpSections">
+      <cl:attribute name="mobile-fit" value="true"/>
+      <cl:attribute name="mobile-spacing" value="16"/>
+      <cl:verticaldata std:sid="v-data-6f30ba32" width="1040px" height="654px" autosize="height"/>
+      <cl:group std:sid="group-20966a5d" id="grpSectionHeader" class="section-wrap">
+        <cl:verticaldata std:sid="v-data-78747074" width="1040px" height="36px" autosize="height"/>
+        <cl:udc std:sid="ud-control-c823f4b3" type="udc.pse.com.udcComAppHeader">
+          <cl:verticaldata std:sid="v-data-579ff230" width="872px" height="36px" autosize="height"/>
+          <cl:property name="title" value="Link Policy" type="string"/>
+        </cl:udc>
+        <cl:verticallayout std:sid="v-layout-d33bac2a"/>
+      </cl:group>
+      <cl:group std:sid="group-7a76919c" id="grpSectionBody" class="card">
+        <cl:attribute name="mobile-fit" value="true"/>
+        <cl:attribute name="mobile-spacing" value="16"/>
+        <cl:attribute name="mobile-right-margin" value="16"/>
+        <cl:attribute name="mobile-left-margin" value="16"/>
+        <cl:attribute name="mobile-bottom-margin" value="20"/>
+        <cl:attribute name="mobile-top-margin" value="20"/>
+        <cl:verticaldata std:sid="v-data-84904bb5" width="1040px" height="594px" autosize="height"/>
+        <cl:group std:sid="group-d299345e" class="info-wrap">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-spacing" value="20"/>
+          <cl:verticaldata std:sid="v-data-961d2571" width="990px" height="544px" autosize="height"/>
+          <cl:output std:sid="output-a25c8e6a" class="txt" value="The Links found in the various pages of The Stock Exchange, Inc. Website allow the user to access other sites on the web. The maintenance of the Links cannot be taken as a manifestation, indication or recognition of any form of control, affiliation, endorsement or any other type relationship between Exchange and the owner of the linked website, notwithstanding the Links. Exchange remains independent of other websites, notwithstanding the Links, and shall not be responsible in any manner for any of the contents of any Website to which any Website contains Links. Exchange shall not be responsible for changes, updates or unavailability of these linked websites. Exchange shall not be liable for any direct or indirect inconvenience, prejudice or damage to the user whenever or on account of accessing other websites via the Links or vice-versa.">
+            <cl:verticaldata std:sid="v-data-8cf3b4fe" width="100px" height="100px" autosize="height"/>
+          </cl:output>
+          <cl:output std:sid="output-3a060ba3" class="sub-tit" value="Linking to Website">
+            <cl:verticaldata std:sid="v-data-ffb90b05" width="100px" height="20px" autosize="height"/>
+          </cl:output>
+          <cl:group std:sid="group-d88d25ae">
+            <cl:verticaldata std:sid="v-data-a9dbe575" width="990px" height="376px" autosize="height"/>
+            <cl:output std:sid="output-8e39e14b" class="txt num" value="1. Other website owners ('Site owners') may only create a link from their respective websites to the home page of the Website, upon prior written approval. For this purpose, kindly send requests for such approval to. reserves the right to require any additional information from applicants in assessing applications for consent. reserves the right at all times to deny or not further respond to application for Links to its website, notwithstanding any pending requests for additional information.">
+              <cl:verticaldata std:sid="v-data-800fa760" width="1040px" height="40px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-d380b6ae" class="txt num" value="2. Site owners shall not create a link that contains a frame. All Links to the Website shall only be through a separate browser window, clearly visible at the location bar.">
+              <cl:verticaldata std:sid="v-data-b4a6fcf1" width="1040px" height="40px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-d20fcc0f" class="txt num" value="3. Any authority granted to site owners to link their websites to the Website does not authorize the use of any of trademarks, trade names, word marks or service marks known to be associated. Site owners shall not use, copy or distribute any of trademarks or service marks, regardless of the status of registration thereof, without separate and express written permission.">
+              <cl:verticaldata std:sid="v-data-d89159bd" width="1040px" height="40px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-90c60b43" class="txt num" value="4. Site owners shall not copy, store, either in hard copy or in electronic retrieval system, distribute, transmit, transfer, broadcast, publish, reproduce, create a derivative work from, display, distribute, sell, license, lease or otherwise lift any of the contents of any of the Website to any third person, including others in your company or organization, whether for direct commercial or monetary gain or otherwise without the prior written consent.">
+              <cl:verticaldata std:sid="v-data-65f2ae12" width="1040px" height="40px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-21d39404" class="txt num" value="5. Site owners agree, by linking to Website, that the laws of the Republic of the Philippines shall govern this Link Policy and the relationship of the Site owners with respect to the establishment and/or maintenance of such link. In case of any disputes arising from or as a result of such Links to shall be filed with the proper court of law for and of the City of Pasig Metro Manila, Philippines, to the exclusion of all other venues.">
+              <cl:verticaldata std:sid="v-data-41a4e19d" width="1040px" height="40px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-602c255c" class="txt num" value="6. reserves the right to exercise and exhaust any right, privilege or remedy available to it under this Link Policy and under law, in order to enforce and preserve its rights under this Link Policy, including, without limitation, instituting legal action and/or taking measures to deny access to the Website from the website of the corresponding Site owner.">
+              <cl:verticaldata std:sid="v-data-57e94e3e" width="1040px" height="40px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-7eee6563" class="txt num" value="7. reserves the right to change, alter, amend or suspend this Link Policy, without prior notice to Site owners nor to its users. Site owners shall be bound by any such change, alteration, amendment or suspension upon the posting of the same on this website.">
+              <cl:verticaldata std:sid="v-data-c62cdcd7" width="1040px" height="40px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-3c49d582" class="txt num" value="8. The above-mentioned linking policies apply not only to Website Links but also to those forwarded in e-mail, newsgroups and mailing lists.">
+              <cl:verticaldata std:sid="v-data-55a37af3" width="1040px" height="40px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-d3b99e61"/>
+          </cl:group>
+          <cl:verticallayout std:sid="v-layout-bc035487" spacing="24"/>
+        </cl:group>
+        <cl:verticallayout std:sid="v-layout-60ad44bb" spacing="24" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-29571369" spacing="24"/>
+    </cl:group>
+    <cl:verticallayout std:sid="v-layout-8fb5e4e2"/>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

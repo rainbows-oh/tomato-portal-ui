@@ -1,0 +1,171 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-3575868a" version="1.0.6209">
+  <head std:sid="head-939071ae">
+    <std:metadata>
+      <std:property key="template-file" value="templates/조회+그리드+카드/조회+그리드+카드.clx"/>
+    </std:metadata>
+    <screen std:sid="screen-e3cac8a5" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1040" active="true"/>
+    <screen std:sid="screen-ef17eb5c" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-34e957d6" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-30738bad">
+      <cl:dataset comment="공시 목록" std:sid="d-set-0737981f" id="ds1">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Company Name" std:sid="d-column-c7e5ecd6" name="companyName"/>
+          <cl:datacolumn comment="Template Name" std:sid="d-column-2da16f5f" name="templateName"/>
+          <cl:datacolumn comment="PSE Form Number" std:sid="d-column-9343b3bf" name="formNo"/>
+          <cl:datacolumn comment="Date and Time" std:sid="d-column-e119e75e" name="dateTime"/>
+          <cl:datacolumn comment="Circular Number" std:sid="d-column-c85f48cc" name="circularNo"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pasig River Bank, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 26, 2026 09:15 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06488-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Mayon Capital Holdings Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Results of Organizational Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 25, 2026 02:40 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06471-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Laguna Power & Water Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Tariff Update]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 24, 2026 11:05 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06455-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Batangas Harvest Foods, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Declaration of Cash Dividends]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 22, 2026 04:20 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06432-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Cebu Span Construction Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Change in Directors / Officers]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 21, 2026 10:00 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06418-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Visayas Chemical Works, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Material Information / Transaction]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 20, 2026 03:35 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06401-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Metrovolt Components Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 19, 2026 09:45 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06388-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pearl Archipelago Holdings, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Buy-Back of Shares]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 18, 2026 01:10 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06374-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Ortigas Vista Estates, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Project Launch]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 15, 2026 08:30 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06351-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Harborlight Media Group, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Clarification of News Reports]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 14, 2026 05:00 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06339-2026]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+    </cl:model>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-e21b05dd" class="courtesy">
+    <cl:group std:sid="group-6fc3dded" id="grpSections">
+      <cl:attribute name="mobile-fit" value="true"/>
+      <cl:attribute name="mobile-spacing" value="16"/>
+      <cl:verticaldata std:sid="v-data-6f30ba32" width="1040px" height="522px" autosize="height"/>
+      <cl:group std:sid="group-20966a5d" id="grpSectionHeader" class="section-wrap">
+        <cl:verticaldata std:sid="v-data-78747074" width="1040px" height="36px" autosize="height"/>
+        <cl:udc std:sid="ud-control-c823f4b3" type="udc.pse.com.udcComAppHeader">
+          <cl:verticaldata std:sid="v-data-579ff230" width="872px" height="36px" autosize="height"/>
+          <cl:property name="title" value="About PSE EDGE" type="string"/>
+        </cl:udc>
+        <cl:verticallayout std:sid="v-layout-d33bac2a"/>
+      </cl:group>
+      <cl:group std:sid="group-2c9bf7a7" id="grpSectionBody" class="card">
+        <cl:attribute name="mobile-fit" value="true"/>
+        <cl:attribute name="mobile-spacing" value="16"/>
+        <cl:attribute name="mobile-bottom-margin" value="20"/>
+        <cl:attribute name="mobile-top-margin" value="20"/>
+        <cl:attribute name="mobile-left-margin" value="16"/>
+        <cl:attribute name="mobile-right-margin" value="16"/>
+        <cl:verticaldata std:sid="v-data-039ea527" width="1040px" height="462px" autosize="height"/>
+        <cl:group std:sid="group-d299345e" class="info-wrap">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-spacing" value="20"/>
+          <cl:verticaldata std:sid="v-data-961d2571" width="1040px" height="412px" autosize="height"/>
+          <cl:output std:sid="output-a25c8e6a" class="txt" value="The PSE Electronic Disclosure Generation Technology or PSE EDGE is a state-of-the-art, fully automated system that facilitates the efficient processing, validation, submission, distribution, and analysis of time-sensitive disclosure reports submitted to the Exchange. The new disclosure system, which was acquired from the Korea Exchange and replaces the PSE Online Disclosure System (ODiSy), is equipped with a variety of features to further standardize the disclosure reporting process of PSE's listed companies, improve investors' disclosure searching and viewing experience, and enhance overall issuer transparency in the market.">
+            <cl:verticaldata std:sid="v-data-8cf3b4fe" width="100px" height="100px" autosize="height"/>
+          </cl:output>
+          <cl:group std:sid="group-d426c594">
+            <cl:verticaldata std:sid="v-data-4fadbe79" width="1040px" height="20px" autosize="height"/>
+            <cl:output std:sid="output-64e7e2ab" class="txt" value="You may download the list of PSE EDGE Templates">
+              <cl:flowlayoutdata std:sid="f-data-21a99291" width="346px" height="20px" autosize="both"/>
+            </cl:output>
+            <cl:button std:sid="button-a23279d1" class="btn-link" value="here" ariabuttontype="link">
+              <cl:flowlayoutdata std:sid="f-data-f99dca70" width="55px" height="20px" autosize="both"/>
+            </cl:button>
+            <cl:flowlayout std:sid="f-layout-a3b05356"/>
+          </cl:group>
+          <cl:group std:sid="group-a9b2b6df">
+            <cl:verticaldata std:sid="v-data-74c79066" width="1040px" height="244px" autosize="height"/>
+            <cl:output std:sid="output-3a060ba3" class="sub-tit" value="Some of the notable features of PSE EDGE include :">
+              <cl:verticaldata std:sid="v-data-ffb90b05" width="100px" height="20px" autosize="height"/>
+            </cl:output>
+            <cl:group std:sid="group-fd5c9e3e">
+              <cl:verticaldata std:sid="v-data-f938d472" width="1040px" height="212px" autosize="height"/>
+              <cl:output std:sid="output-61d168a0" class="txt dot" value="Flexible disclosure formats – PSE EDGE enables the standardization and scalability of information contained in each listed company disclosure. Reports can also be downloaded in PDF format.">
+                <cl:verticaldata std:sid="v-data-f23cefb3" width="1040px" height="40px" autosize="height"/>
+              </cl:output>
+              <cl:output std:sid="output-a58f4f31" class="txt dot" value="Improved disclosure management – PSE EDGE is geared towards making the disclosure process more efficient without sacrificing the accuracy and timeliness of disclosure reports. The coordination between listed companies and the Exchange is seamlessly facilitated by an advanced yet user-friendly interface.">
+                <cl:verticaldata std:sid="v-data-0117f218" width="1040px" height="40px" autosize="height"/>
+              </cl:output>
+              <cl:output std:sid="output-e1af110f" class="txt dot" value="Comprehensive distribution system – PSE EDGE offers multiple channels to disseminate disclosures to investors, data providers, the media, and other stakeholders. EDGE also leverages on the strength of social media by allowing company disclosures to be shared by a user via his/her Facebook and Twitter accounts.">
+                <cl:verticaldata std:sid="v-data-ac064114" width="1040px" height="40px" autosize="height"/>
+              </cl:output>
+              <cl:output std:sid="output-e5ccda13" class="txt dot" value="Powerful search tool – Finding required information on listed companies is faster and easier using PSE EDGE's advanced search engine.">
+                <cl:verticaldata std:sid="v-data-bb0c28cf" width="1040px" height="20px" autosize="height"/>
+              </cl:output>
+              <cl:output std:sid="output-316ca80c" class="txt dot" value="Advanced information security – Having a secure system to protect listed company data is an important component of a world-class stock market. PSE EDGE addresses this by possessing the latest certification and encryption modules to ensure that information is firmly secured.">
+                <cl:verticaldata std:sid="v-data-70900caf" width="1040px" height="40px" autosize="height"/>
+              </cl:output>
+              <cl:verticallayout std:sid="v-layout-770c3508"/>
+            </cl:group>
+            <cl:verticallayout std:sid="v-layout-bfbd1e07" spacing="12"/>
+          </cl:group>
+          <cl:verticallayout std:sid="v-layout-bc035487" spacing="24"/>
+        </cl:group>
+        <cl:verticallayout std:sid="v-layout-961ee337" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-29571369" spacing="24"/>
+    </cl:group>
+    <cl:verticallayout std:sid="v-layout-8fb5e4e2"/>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

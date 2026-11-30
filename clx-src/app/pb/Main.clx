@@ -424,6 +424,45 @@
       </cl:embeddedapp>
       <cl:verticallayout std:sid="v-layout-b1fe559f" distribution="center" spacing="0"/>
     </cl:group>
+    <cl:group std:sid="group-24a71ece" id="grpCookieConsentBanner" class="cookie-banner">
+      <cl:verticaldata std:sid="v-data-72ac60c4" width="1920px" height="84px" autosize="height"/>
+      <cl:group std:sid="group-342b4185" id="grpBannerWrap" class="banner-wrap">
+        <cl:attribute name="mobile-column-count" value="1"/>
+        <cl:attribute name="mobile-v-spacing" value="12"/>
+        <cl:attribute name="needs-auto-height" value="true"/>
+        <cl:verticaldata std:sid="v-data-9243f8f1" width="1320px" height="84px" autosize="height"/>
+        <cl:htmlsnippet std:sid="htmlsnippet-05e3dc49" id="htmBannerText" value="The Philippine Stock Exchange Inc. (&quot;PSE&quot;) respects and protects your personal data privacy. To learn how the PSE processes and protects the confidentiality of any personal and sensitive personal information that you may provide, please read carefully, and click the &quot;Accept&quot; button if you agree to the terms stated in &lt;a href=&quot;https://www.pse.com.ph&quot; target=&quot;_blank&quot;>www.pse.com.ph&lt;/a>">
+          <cl:attribute name="needs-auto-height" value="true"/>
+          <cl:formdata std:sid="f-data-69eac054" row="0" col="0"/>
+        </cl:htmlsnippet>
+        <cl:group std:sid="group-5b3611bb">
+          <cl:attribute name="needs-auto-height" value="true"/>
+          <cl:attribute name="mobile-min-height" value="44"/>
+          <cl:attribute name="mobile-v-spacing" value=""/>
+          <cl:attribute name="mobile-column-count" value="2"/>
+          <cl:attribute name="mobile-h-spacing" value="8"/>
+          <cl:formdata std:sid="f-data-99fd09d2" valign="CENTER" height="44" row="0" col="1"/>
+          <cl:button std:sid="button-aa3a8a91" class="btn-secondary" value="Reject">
+            <cl:formdata std:sid="f-data-73b9b5e7" row="0" col="0"/>
+          </cl:button>
+          <cl:button std:sid="button-78d9d1df" id="btnBannerAccept" class="btn-primary" value="Accept">
+            <cl:listener std:sid="listener-6c1f4a93" name="click" handler="onBtnBannerAcceptClick"/>
+            <cl:formdata std:sid="f-data-8123d4b6" row="0" col="1"/>
+          </cl:button>
+          <cl:formlayout std:sid="f-layout-56afa87a" scrollable="false" hspace="12px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+            <cl:rows length="44" unit="PIXEL"/>
+            <cl:columns length="1" unit="FRACTION" shadetype="NONE" shadecolor="transparent"/>
+            <cl:columns length="1" unit="FRACTION" autoSizing="true" shadetype="NONE" shadecolor="transparent" syncminlength="false"/>
+          </cl:formlayout>
+        </cl:group>
+        <cl:formlayout std:sid="f-layout-fda8b0dd" scrollable="false" hspace="24px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+          <cl:rows length="1" unit="FRACTION" autoSizing="true"/>
+          <cl:columns length="1" unit="FRACTION"/>
+          <cl:columns length="292" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+        </cl:formlayout>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-6882c736" distribution="center" spacing="0"/>
+    </cl:group>
     <cl:verticallayout std:sid="v-layout-ae1cafcf" spacing="0"/>
   </body>
   <std:studiosetting>

@@ -1,0 +1,306 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-3575868a" version="1.0.6209">
+  <head std:sid="head-939071ae">
+    <screen std:sid="screen-e3cac8a5" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1040" active="true"/>
+    <screen std:sid="screen-ef17eb5c" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-34e957d6" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-30738bad">
+      <cl:dataset comment="공시 목록" std:sid="d-set-839c6138" id="ds1">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Company Name" std:sid="d-column-85be3a1a" name="companyName"/>
+          <cl:datacolumn comment="Template Name" std:sid="d-column-e644d0cb" name="templateName"/>
+          <cl:datacolumn comment="PSE Form Number" std:sid="d-column-ec54b781" name="formNo"/>
+          <cl:datacolumn comment="Date and Time" std:sid="d-column-60381841" name="dateTime"/>
+          <cl:datacolumn comment="Circular Number" std:sid="d-column-48b566d2" name="circularNo"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Iloilo Retail Commons, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Green Equity Criteria Update]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 28, 2026 01:34 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C64736-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pasig River Bank, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Green Equity Label Inclusion Notice]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[17-C]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 28, 2026 08:00 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C64750-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Bicol Gaming Ventures Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Sustainability Score Disclosure]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 27, 2026 02:45 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C64735-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Mayon Capital Holdings Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Green Equity Label Exclusion Notice]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 27, 2026 09:11 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C64749-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Cordillera Minerals, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Green Equity Annual Review Summary]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[17-C]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 26, 2026 03:56 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C64734-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Laguna Power & Water Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Green Equity Criteria Update]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 26, 2026 10:22 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C64748-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Sulu Basin Energy, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Environmental Metric Adjustment]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 25, 2026 04:07 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C64733-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Batangas Harvest Foods, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Sustainability Score Disclosure]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 25, 2026 11:33 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C64747-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Cebu Span Construction Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Green Equity Annual Review Summary]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[17-C]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 24, 2026 12:44 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C64746-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Visayas Chemical Works, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Environmental Metric Adjustment]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 23, 2026 01:55 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C64745-2026]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+    </cl:model>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-e21b05dd">
+    <cl:group std:sid="group-6fc3dded" id="grpSections">
+      <cl:attribute name="mobile-fit" value="true"/>
+      <cl:attribute name="mobile-spacing" value="16"/>
+      <cl:verticaldata std:sid="v-data-6f30ba32" width="1040px" height="2734px" autosize="height"/>
+      <cl:group std:sid="group-20966a5d" id="grpSectionHeader" class="section-wrap">
+        <cl:verticaldata std:sid="v-data-78747074" width="1040px" height="36px" autosize="height"/>
+        <cl:udc std:sid="ud-control-c823f4b3" type="udc.pse.com.udcComAppHeader">
+          <cl:verticaldata std:sid="v-data-579ff230" width="872px" height="36px" autosize="height"/>
+          <cl:property name="title" value="Green Equity Label" type="string"/>
+        </cl:udc>
+        <cl:verticallayout std:sid="v-layout-d33bac2a"/>
+      </cl:group>
+      <cl:group std:sid="group-203726e9" id="grpSearch" class="search-top-box">
+        <cl:verticaldata std:sid="v-data-7becf2bd" width="1040px" height="276px" autosize="height"/>
+        <cl:group std:sid="group-9dce166a" id="grpSearchHeader" class="search-head">
+          <cl:verticaldata std:sid="v-data-33925be1" width="1038px" height="114px" autosize="height"/>
+          <cl:udc std:sid="ud-control-81474859" type="udc.pse.com.udcComSearchToggle">
+            <cl:verticaldata std:sid="v-data-572d515e" width="1000px" height="50px" autosize="height"/>
+            <cl:property name="optMsg" value="optMessage" type="control"/>
+            <cl:property name="grpId" value="grpSearchFilter" type="control"/>
+            <cl:property name="targetOutput" value="optMessage" type="control"/>
+            <cl:property name="targetGroup" value="grpSearchFilter" type="control"/>
+          </cl:udc>
+          <cl:output std:sid="output-b424b08f" id="optMessage" class="truncate" visible="false" value="No filters applied">
+            <cl:verticaldata std:sid="v-data-ef6a626f" width="100px" height="64px" autosize="height"/>
+          </cl:output>
+          <cl:verticallayout std:sid="v-layout-668b668e" scrollable="false" spacing="0"/>
+        </cl:group>
+        <cl:group std:sid="group-d55e8e5f" id="grpSearchFilter" class="sch-filter-box">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-bottom-margin" value="16"/>
+          <cl:attribute name="mobile-left-margin" value="16"/>
+          <cl:attribute name="mobile-right-margin" value="16"/>
+          <cl:attribute name="mobile-top-margin" value="16"/>
+          <cl:attribute name="mobile-spacing" value="14"/>
+          <cl:verticaldata std:sid="v-data-a3c0053c" width="1038px" height="160px" autosize="height"/>
+          <cl:group std:sid="group-d234fc49" class="filter-form">
+            <cl:verticaldata std:sid="v-data-37a1ec21" width="990px" height="60px" autosize="height"/>
+            <cl:group std:sid="group-1ec12be7" class="row">
+              <cl:attribute name="mobile-column-count" value="1"/>
+              <cl:verticaldata std:sid="v-data-3789908f" width="900px" height="60px" autosize="height"/>
+              <cl:group std:sid="group-26248de5">
+                <cl:attribute name="needs-auto-height" value="true"/>
+                <cl:formdata std:sid="f-data-5da7e4e7" row="0" col="0"/>
+                <cl:output std:sid="output-bd46b179" class="font-label" value="Company Name">
+                  <cl:verticaldata std:sid="v-data-de304f05" width="100px" height="18px" autosize="height"/>
+                </cl:output>
+                <cl:udc std:sid="ud-control-3cda025b" type="udc.pse.com.udcComCompanyNameSelect_list">
+                  <cl:verticaldata std:sid="v-data-a3a1d5c8" width="440px" height="36px" autosize="height"/>
+                </cl:udc>
+                <cl:verticallayout std:sid="v-layout-ed80e4b5" spacing="6"/>
+              </cl:group>
+              <cl:group std:sid="group-191e2563">
+                <cl:attribute name="needs-auto-height" value="true"/>
+                <cl:formdata std:sid="f-data-70cd7652" row="0" col="1"/>
+                <cl:output std:sid="output-c48c91bb" class="font-label" value="Period">
+                  <cl:verticaldata std:sid="v-data-71be72bc" width="100px" height="18px" autosize="height"/>
+                </cl:output>
+                <cl:udc std:sid="ud-control-89bcc457" type="udc.pse.com.udcComDatePeriodPicker">
+                  <cl:verticaldata std:sid="v-data-e5b4f034" width="300px" height="36px" autosize="height"/>
+                </cl:udc>
+                <cl:verticallayout std:sid="v-layout-25dac009" spacing="6"/>
+              </cl:group>
+              <cl:formlayout std:sid="f-layout-12c57b21" scrollable="false" hspace="12px" vspace="14px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                <cl:rows length="1" unit="FRACTION"/>
+                <cl:columns length="1" unit="FRACTION"/>
+                <cl:columns length="1" unit="FRACTION"/>
+              </cl:formlayout>
+            </cl:group>
+            <cl:verticallayout std:sid="v-layout-27e5878c" scrollable="false" spacing="14"/>
+          </cl:group>
+          <cl:group std:sid="group-6c9f73a0">
+            <cl:verticaldata std:sid="v-data-c62afe3c" width="400px" height="44px" autosize="height"/>
+            <cl:button std:sid="button-e535c9b9" class="btn-secondary" value="Clear">
+              <cl:flowlayoutdata std:sid="f-data-f7c50946" width="100px" height="44px" autosize="width"/>
+            </cl:button>
+            <cl:button std:sid="button-45dedfd3" class="btn-primary" value="Search">
+              <cl:flowlayoutdata std:sid="f-data-1c1b0ca7" width="100px" height="44px" autosize="width"/>
+            </cl:button>
+            <cl:flowlayout std:sid="f-layout-8ff22ce7" scrollable="false" hspacing="12" vspacing="8" halign="right" valign="middle"/>
+          </cl:group>
+          <cl:verticallayout std:sid="v-layout-3c26a8fb" scrollable="false" spacing="16" leftmargin="24" rightmargin="24" topmargin="16" bottommargin="24"/>
+        </cl:group>
+        <cl:verticallayout std:sid="v-layout-bd432832" scrollable="false" spacing="0"/>
+      </cl:group>
+      <cl:group std:sid="group-2c9bf7a7" id="grpSectionBody">
+        <cl:attribute name="mobile-fit" value="true"/>
+        <cl:attribute name="mobile-spacing" value="16"/>
+        <cl:verticaldata std:sid="v-data-039ea527" width="1040px" height="886px" autosize="height"/>
+        <cl:group std:sid="group-a0f9fb55" class="card" clipcontent="false">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-top-margin" value="20"/>
+          <cl:attribute name="mobile-left-margin" value="16"/>
+          <cl:attribute name="mobile-right-margin" value="16"/>
+          <cl:attribute name="mobile-bottom-margin" value="20"/>
+          <cl:verticaldata std:sid="v-data-40262958" width="1040px" height="675px" autosize="height"/>
+          <cl:group std:sid="group-64aadd39">
+            <cl:attribute name="mobile-column-count" value="1"/>
+            <cl:attribute name="needs-auto-height" value="true"/>
+            <cl:verticaldata std:sid="v-data-0ec3cb2e" width="1040px" height="32px" autosize="height"/>
+            <cl:output std:sid="output-37de7cfb" class="grd-tit" accesskey="sub-tit" value="18" displayexp="&quot;Total : [&quot;+text+&quot;]&quot;">
+              <cl:attribute name="needs-auto-height" value="true"/>
+              <cl:formdata std:sid="f-data-292f7849" row="0" col="0"/>
+            </cl:output>
+            <cl:udc std:sid="ud-control-fadedeb7" type="udc.pse.com.udcComResultToolbar">
+              <cl:attribute name="needs-auto-height" value="true"/>
+              <cl:formdata std:sid="f-data-260bedf1" row="0" col="1"/>
+              <cl:property name="targetGrid" value="grpGridSection" type="control"/>
+              <cl:property name="targetCard" value="grpCardSection" type="control"/>
+              <cl:property name="dateText" value="Date" type="string"/>
+              <cl:property name="companyNameText" value="Company Name" type="string"/>
+            </cl:udc>
+            <cl:formlayout std:sid="f-layout-3c3f0541" scrollable="false" hspace="8px" vspace="8px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+              <cl:rows length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION" autoSizing="true" shadetype="NONE" shadecolor="transparent" syncminlength="false"/>
+              <cl:columns length="300" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+            </cl:formlayout>
+          </cl:group>
+          <cl:grid std:sid="grid-0f3f0870" id="grpGridSection" datasetid="ds1" autofit="0, 1, 2, 3, 4">
+            <cl:verticaldata std:sid="v-data-93c2e088" width="1040px" height="200px" autosize="height"/>
+            <cl:gridcolumn std:sid="g-column-2eef287a" width="240px"/>
+            <cl:gridcolumn std:sid="g-column-77a842db" width="240px"/>
+            <cl:gridcolumn std:sid="g-column-00bfb69f" width="120px"/>
+            <cl:gridcolumn std:sid="g-column-c334aead" width="200px"/>
+            <cl:gridcolumn std:sid="g-column-1c542585" width="140px"/>
+            <cl:gridheader std:sid="gh-band-74c9140c">
+              <cl:gridrow std:sid="g-row-fa5a38ff" height="33px"/>
+              <cl:gridcell std:sid="gh-cell-212cc5b1" rowindex="0" colindex="0" targetcolumnname="companyName" sortable="false" filterable="false" text="Company Name"/>
+              <cl:gridcell std:sid="gh-cell-aae09beb" rowindex="0" colindex="1" targetcolumnname="templateName" sortable="false" filterable="false" text="Template Name"/>
+              <cl:gridcell std:sid="gh-cell-87a54381" rowindex="0" colindex="2" targetcolumnname="formNo" sortable="false" filterable="false" text="PSE Form Number"/>
+              <cl:gridcell std:sid="gh-cell-b8e7d863" rowindex="0" colindex="3" targetcolumnname="dateTime" sortable="true" filterable="false" text="Date and Time"/>
+              <cl:gridcell std:sid="gh-cell-36972f44" rowindex="0" colindex="4" targetcolumnname="circularNo" sortable="false" filterable="false" text="Circular Number"/>
+            </cl:gridheader>
+            <cl:griddetail std:sid="gd-band-31c53c7d">
+              <cl:gridrow std:sid="g-row-2f256da0" height="45px"/>
+              <cl:gridcell std:sid="gd-cell-4d8ebfc0" rowindex="0" colindex="0" columnname="companyName">
+                <cl:button std:sid="button-9e551a89" class="btn-link">
+                  <cl:expbind property="value" category="PROPERTY" expression="companyName"/>
+                  <cl:celldata std:sid="c-data-58242261"/>
+                </cl:button>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-67b8dcf0" rowindex="0" colindex="1" columnname="templateName">
+                <cl:button std:sid="button-3fecce41" class="btn-link">
+                  <cl:expbind property="value" category="PROPERTY" expression="templateName"/>
+                  <cl:celldata std:sid="c-data-c33e7ba8"/>
+                </cl:button>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-b01fb3b9" rowindex="0" colindex="2" columnname="formNo">
+                <cl:output std:sid="output-3fa30e09">
+                  <cl:celldata std:sid="c-data-fb041b42"/>
+                </cl:output>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-2b10b205" rowindex="0" colindex="3" columnname="dateTime">
+                <cl:output std:sid="output-846bf811">
+                  <cl:celldata std:sid="c-data-e86fbb61"/>
+                </cl:output>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-805cc4ad" rowindex="0" colindex="4" columnname="circularNo">
+                <cl:output std:sid="output-45324f6f">
+                  <cl:celldata std:sid="c-data-7f6b5733"/>
+                </cl:output>
+              </cl:gridcell>
+            </cl:griddetail>
+          </cl:grid>
+          <cl:group std:sid="group-1b791d41" id="grpCardSection" class="card-section" visible="false">
+            <cl:attribute name="mobile-column-count" value="1"/>
+            <cl:attribute name="mobile-v-spacing" value="12"/>
+            <cl:attribute name="mobile-h-spacing" value="12"/>
+            <cl:verticaldata std:sid="v-data-c174a6fd" width="1038px" height="313px" autosize="height"/>
+            <cl:udc std:sid="ud-control-354fcddd" type="udc.pse.card.UdcCompanyListPhilippineGreenEquityLabelCard">
+              <cl:formdata std:sid="f-data-9821ab57" row="0" col="0"/>
+            </cl:udc>
+            <cl:udc std:sid="ud-control-27a6e781" type="udc.pse.card.UdcCompanyListPhilippineGreenEquityLabelCard">
+              <cl:formdata std:sid="f-data-ad64269a" row="0" col="1"/>
+            </cl:udc>
+            <cl:udc std:sid="ud-control-9c7813d3" type="udc.pse.card.UdcCompanyListPhilippineGreenEquityLabelCard">
+              <cl:formdata std:sid="f-data-460c85bb" row="0" col="2"/>
+            </cl:udc>
+            <cl:formlayout std:sid="f-layout-9ec8d59e" scrollable="false" hspace="16px" vspace="16px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+              <cl:rows length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION"/>
+            </cl:formlayout>
+          </cl:group>
+          <cl:udc std:sid="ud-control-d5a9ac7a" type="udc.pse.com.udcComPagination">
+            <cl:verticaldata std:sid="v-data-ebb3bd0c" width="1024px" height="32px" autosize="height"/>
+          </cl:udc>
+          <cl:verticallayout std:sid="v-layout-789065a9" spacing="16" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+        </cl:group>
+        <cl:group std:sid="group-c43f33a8" class="disclaimer">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-left-margin" value="16"/>
+          <cl:attribute name="mobile-right-margin" value="16"/>
+          <cl:verticaldata std:sid="v-data-24b797c9" width="1040px" height="187px" autosize="height"/>
+          <cl:output std:sid="output-af272294" class="tit" value="DISCLAIMER">
+            <cl:verticaldata std:sid="v-data-115cab02" width="100px" height="20px" autosize="height"/>
+          </cl:output>
+          <cl:htmlsnippet std:sid="htmlsnippet-9df45b8c" value="The data, information and other contents (the &quot;Contents&quot;) appearing on or accessible through http://www.exchange.com may not have been prepared by the Exchange but is made available without any responsibility on the part of the PSE, or even if prepared by the PSE, is provided on an as is or as available basis. The PSE does not guarantee the accuracy, timeliness, completeness, performance or fitness for a particular purpose of any and all Contents of this page. Your access to and use of this page and its Contents is subject to all applicable international and local laws and regulations and the terms and conditions imposed by the PSE under our &lt;a href=&quot;&quot; style=&quot;color: #0369A1; text-decoration: underline;&quot;>Disclaimer and Access and Usage Restrictions.&lt;/a> By continuing to access and use this page and its Contents, you shall be deemed to have read, understood, and agreed to, said terms and conditions.">
+            <cl:verticaldata std:sid="v-data-01de3728" width="100px" height="109px" autosize="height"/>
+          </cl:htmlsnippet>
+          <cl:verticallayout std:sid="v-layout-2bc92d8d" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+        </cl:group>
+        <cl:verticallayout std:sid="v-layout-961ee337" spacing="24"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-29571369" spacing="24"/>
+    </cl:group>
+    <cl:verticallayout std:sid="v-layout-8fb5e4e2"/>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

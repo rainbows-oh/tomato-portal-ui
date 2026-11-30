@@ -17,12 +17,12 @@ var NOT_PC_SHOW_IDS = ["btnMMenu"];
 var NOT_PC_HIDE_IDS = ["udcComGnb1"];
 
 /**
- * 화면 폭이 이 값 이하이면 1320px 고정 폭 영역(grpHeader, grpFooter)을 가변 폭(100%)으로 전환
+ * 화면 폭이 이 값 이하이면 1320px 고정 폭 영역(grpHeader, grpFooter, grpBannerWrap)을 가변 폭(100%)으로 전환
  * (header-wrap 의 좌우 padding 이 그대로 여백이 된다. 1400 = 1320 + 40 × 2)
  */
 var FLUID_BREAKPOINT = 1400;
 /** 폭을 가변으로 전환할 영역 ID */
-var FLUID_WIDTH_IDS = ["grpHeader", "grpFooter"];
+var FLUID_WIDTH_IDS = ["grpHeader", "grpFooter", "grpBannerWrap"];
 /** resize 핸들러 (dispose 시 해제용) */
 var mfnFluidResize = null;
 
@@ -49,6 +49,12 @@ var MOBILE_FOOTER_ITEMS = [
 /** 모바일 푸터 컨테이너 (없으면 null) */
 var moMobileFooter = null;
 
+/** 쿠키 동의 배너의 문구(HTML 스니펫) ID / 모바일 스크린에서 대신 보여줄 짧은 문구 */
+var BANNER_TEXT_ID = "htmBannerText";
+var BANNER_MOBILE_TEXT = "This site uses your personal data per our <a href=\"https://www.pse.com.ph\" target=\"_blank\">Privacy Policy</a>.";
+/** 화면 하단에 띄우는 쿠키 동의 배너 ID */
+var BANNER_ID = "grpCookieConsentBanner";
+
 /*
  * 루트 컨테이너에서 load 이벤트 발생 시 호출.
  * 앱이 최초 구성된후 최초 랜더링 직후에 발생하는 이벤트 입니다.
@@ -56,7 +62,9 @@ var moMobileFooter = null;
 function onBodyLoad(/* cpr.events.CEvent */ e){
 	applyMobileOnlyButtons(app.targetScreen.name);
 	applyMobileFooter(app.targetScreen.name);
-	
+	applyBannerText(app.targetScreen.name);
+	floatBanner();
+
 	// 화면 폭에 따라 고정 폭(1320px) 영역을 가변으로 전환
 	applyFluidWidth();
 	var vnTimer = null;
@@ -81,6 +89,7 @@ function onBodyLoad(/* cpr.events.CEvent */ e){
 function onBodyScreenChange(/* cpr.events.CScreenChangeEvent */ e){
 	applyMobileOnlyButtons(e.screen.name);
 	applyMobileFooter(e.screen.name);
+	applyBannerText(e.screen.name);
 
 	// PC 로 돌아오면 떠 있는 모바일 메뉴를 닫는다 (PC 에서는 GNB 사용)
 	if (moFloatPanel && moFloatPanel.id == MOBILE_MENU_ID && AppProperties.SCREEN_DEFAULT_NM.indexOf(e.screen.name) != -1) {
@@ -165,6 +174,54 @@ function applyMobileFooter(psScreenName) {
 		vcRoot.removeChild(moMobileFooter, true);
 		moMobileFooter = null;
 		document.documentElement.classList.remove("has-mobile-footer");
+	}
+}
+
+/**
+ * 쿠키 동의 배너를 화면 하단에 띄워 스크롤과 관계없이 보이게 한다. (높이는 내용에 따라 자동)
+ * 모바일 푸터가 있을 때 그 위에 놓는 위치는 main.part.less 의 html.has-mobile-footer 에서 지정
+ */
+function floatBanner() {
+	var vcBanner = app.lookup(BANNER_ID);
+	if (!vcBanner || vcBanner.isFloated()) return;
+
+	app.floatControl(vcBanner, {
+		left: "0px",
+		right: "0px",
+		bottom: "0px"
+	});
+}
+
+/*
+ * 쿠키 동의 배너의 Accept 버튼(btnBannerAccept)에서 click 이벤트 발생 시 호출.
+ * 떠 있는 배너를 숨긴다. (선택을 저장하지 않으므로 화면을 새로 열면 다시 나타남)
+ */
+function onBtnBannerAcceptClick(/* cpr.events.CMouseEvent */ e){
+	var vcBanner = app.lookup(BANNER_ID);
+	if (vcBanner) {
+		vcBanner.visible = false;
+	}
+}
+
+/**
+ * 모바일 스크린이면 배너 문구를 짧은 문구로 바꾸고, 그 외에는 원래 문구로 되돌린다.
+ * (원래 문구는 clx 의 값을 그대로 쓰며, 최초 호출 시 userData 에 보관)
+ * @param {String} psScreenName 스크린 명
+ */
+function applyBannerText(psScreenName) {
+	var vcText = app.lookup(BANNER_TEXT_ID);
+	if (!vcText) return;
+
+	var vsOrigin = vcText.userData("banner.originText");
+	if (ValueUtil.isNull(vsOrigin)) {
+		vsOrigin = vcText.value;
+		vcText.userData("banner.originText", vsOrigin);
+	}
+
+	var vbMobile = AppProperties.SCREEN_MOBILE_NM.indexOf(psScreenName) != -1;
+	var vsTarget = vbMobile ? BANNER_MOBILE_TEXT : vsOrigin;
+	if (vcText.value !== vsTarget) {
+		vcText.value = vsTarget;
 	}
 }
 

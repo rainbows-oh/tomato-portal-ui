@@ -1,0 +1,222 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-3575868a" version="1.0.6209">
+  <head std:sid="head-939071ae">
+    <std:metadata>
+      <std:property key="template-file" value="templates/조회+그리드+카드/조회+그리드+카드.clx"/>
+    </std:metadata>
+    <screen std:sid="screen-e3cac8a5" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1040" active="true"/>
+    <screen std:sid="screen-ef17eb5c" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-34e957d6" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-30738bad">
+      <cl:dataset comment="공시 목록" std:sid="d-set-0737981f" id="ds1">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Company Name" std:sid="d-column-c7e5ecd6" name="companyName"/>
+          <cl:datacolumn comment="Template Name" std:sid="d-column-2da16f5f" name="templateName"/>
+          <cl:datacolumn comment="PSE Form Number" std:sid="d-column-9343b3bf" name="formNo"/>
+          <cl:datacolumn comment="Date and Time" std:sid="d-column-e119e75e" name="dateTime"/>
+          <cl:datacolumn comment="Circular Number" std:sid="d-column-c85f48cc" name="circularNo"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pasig River Bank, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 26, 2026 09:15 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06488-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Mayon Capital Holdings Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Results of Organizational Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 25, 2026 02:40 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06471-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Laguna Power & Water Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Tariff Update]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 24, 2026 11:05 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06455-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Batangas Harvest Foods, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Declaration of Cash Dividends]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 22, 2026 04:20 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06432-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Cebu Span Construction Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Change in Directors / Officers]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 21, 2026 10:00 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06418-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Visayas Chemical Works, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Material Information / Transaction]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 20, 2026 03:35 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06401-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Metrovolt Components Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 19, 2026 09:45 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06388-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pearl Archipelago Holdings, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Buy-Back of Shares]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 18, 2026 01:10 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06374-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Ortigas Vista Estates, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Project Launch]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 15, 2026 08:30 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06351-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Harborlight Media Group, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Clarification of News Reports]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 14, 2026 05:00 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06339-2026]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+    </cl:model>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-e21b05dd" class="courtesy">
+    <cl:group std:sid="group-6fc3dded" id="grpSections">
+      <cl:attribute name="mobile-fit" value="true"/>
+      <cl:attribute name="mobile-spacing" value="16"/>
+      <cl:verticaldata std:sid="v-data-6f30ba32" width="1040px" height="1193px" autosize="height"/>
+      <cl:group std:sid="group-20966a5d" id="grpSectionHeader" class="section-wrap">
+        <cl:verticaldata std:sid="v-data-78747074" width="1040px" height="36px" autosize="height"/>
+        <cl:udc std:sid="ud-control-c823f4b3" type="udc.pse.com.udcComAppHeader">
+          <cl:verticaldata std:sid="v-data-579ff230" width="872px" height="36px" autosize="height"/>
+          <cl:property name="title" value="FAQs" type="string"/>
+        </cl:udc>
+        <cl:verticallayout std:sid="v-layout-d33bac2a"/>
+      </cl:group>
+      <cl:group std:sid="group-2c9bf7a7" id="grpSectionBody" class="card">
+        <cl:attribute name="mobile-fit" value="true"/>
+        <cl:attribute name="mobile-spacing" value="16"/>
+        <cl:attribute name="mobile-right-margin" value="16"/>
+        <cl:attribute name="mobile-left-margin" value="16"/>
+        <cl:attribute name="mobile-bottom-margin" value="20"/>
+        <cl:attribute name="mobile-top-margin" value="20"/>
+        <cl:verticaldata std:sid="v-data-039ea527" width="1040px" height="1133px" autosize="height"/>
+        <cl:group std:sid="group-d299345e" class="info-wrap">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-spacing" value="20"/>
+          <cl:verticaldata std:sid="v-data-961d2571" width="990px" height="1083px" autosize="height"/>
+          <cl:group std:sid="group-5c901135">
+            <cl:verticaldata std:sid="v-data-0fa9033d" width="1040px" height="176px" autosize="height"/>
+            <cl:output std:sid="output-8e2c1e75" class="txt num" value="1. What is Disclosure System?">
+              <cl:verticaldata std:sid="v-data-4e1efa82" width="1040px" height="21px" autosize="height"/>
+            </cl:output>
+            <cl:htmlsnippet std:sid="htmlsnippet-822747a5" class="txt indent" value="The Electronic Disclosure Generation Technology is a state-of-the-art, fully automated system that facilitates the efficient processing, validation, submission, distribution, and analysis of time-sensitive disclosure reports submitted to the Exchange. Compared with its predecessor, the Online Disclosure System (ODiSy), Disclosure System offers additional features such as its own website focused on listed company disclosures, a newer and more comprehensive set of templates for improved viewing and searching, and tools to share and disseminate reports to a wider audience.&lt;br>&lt;br>The Disclosure System forms a critical component of the Exchange's vision of developing a premier stock exchange that provides world-class technology systems to its stakeholders. To know more about EDGE, please refer to this page [&lt;a href=&quot;#&quot;>About Disclosure&lt;/a>].">
+              <cl:verticaldata std:sid="v-data-68f63af3" width="1040px" height="147px" autosize="height"/>
+            </cl:htmlsnippet>
+            <cl:verticallayout std:sid="v-layout-a322ff58" spacing="8"/>
+          </cl:group>
+          <cl:group std:sid="group-c72c7671">
+            <cl:verticaldata std:sid="v-data-76f4317c" width="1040px" height="134px" autosize="height"/>
+            <cl:output std:sid="output-d1dd0272" class="txt num" value="2. What is the difference between the Disclosure System Website and the Exchange Main Website?">
+              <cl:verticaldata std:sid="v-data-be289b6c" width="1040px" height="21px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-65758e13" class="txt indent" value="The Disclosure System website is a stand-alone website dedicated to hosting listed company disclosures. These disclosure reports are organized in a way that is easy to use and allows users the capability to perform customized searches.&#xD;&#xA;&#xD;&#xA;Disclosure System should be used as a supplement to the Exchange Main Website, which is still the primary gateway for trading-related information, market reports, and announcements relating to activities in the Exchange.">
+              <cl:verticaldata std:sid="v-data-f8293be8" width="1040px" height="105px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-4f8dcf39" spacing="8"/>
+          </cl:group>
+          <cl:group std:sid="group-2044ec46">
+            <cl:verticaldata std:sid="v-data-c05ab42d" width="1040px" height="113px" autosize="height"/>
+            <cl:output std:sid="output-c5c640bc" class="txt num" value="3. How can I share the information on the Disclosure System Website to others?">
+              <cl:verticaldata std:sid="v-data-b0f6b3e9" width="1040px" height="21px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-d6ae9fbe" class="txt indent" value="Disclosure System offers users the option to use their social media accounts such as Facebook and Twitter to share news about listed companies to their friends and social media circles. EDGE users can just click the icon located on the page of each disclosure report, which will then direct them to a log-in page for their chosen social media account. This new feature allows company information to be promptly disseminated to a wider audience. The user-driven sharing features of EDGE enable investors equal access to information and improves transparency in the market.">
+              <cl:verticaldata std:sid="v-data-8359361b" width="1040px" height="84px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-081d54d5" spacing="8"/>
+          </cl:group>
+          <cl:group std:sid="group-0200414c">
+            <cl:verticaldata std:sid="v-data-93d218e7" width="1040px" height="71px" autosize="height"/>
+            <cl:output std:sid="output-9aaa6d7a" class="txt num" value="4. The number of disclosure templates has significantly increased. What is the reason for this?">
+              <cl:verticaldata std:sid="v-data-6f51268e" width="1040px" height="21px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-87b7b432" class="txt indent" value="Previously, the limited number of templates made searching for company disclosures a tedious exercise. Broadening the types of disclosures makes the search easier and the disclosure reports more recognizable and manageable to categorize.">
+              <cl:verticaldata std:sid="v-data-c4ab291c" width="1040px" height="42px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-35ab16ed" spacing="8"/>
+          </cl:group>
+          <cl:group std:sid="group-5c37c21b">
+            <cl:verticaldata std:sid="v-data-01d4dd49" width="1040px" height="71px" autosize="height"/>
+            <cl:output std:sid="output-751e2e22" class="txt num" value="5. What does the Disclosure Form Number mean? What is the difference between the Disclosure Form Number and Template Name?">
+              <cl:verticaldata std:sid="v-data-67a86383" width="1040px" height="21px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-b75e01dc" class="txt indent" value="For every disclosure template, there is a corresponding Disclosure Form Number assigned. This numbering system makes it easier not only for the Exchange and listed companies but also for investors in referring to various disclosure templates.">
+              <cl:verticaldata std:sid="v-data-d927e56c" width="1040px" height="42px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-bf1f11b5" spacing="8"/>
+          </cl:group>
+          <cl:group std:sid="group-622a2888">
+            <cl:verticaldata std:sid="v-data-bff5bf53" width="1040px" height="92px" autosize="height"/>
+            <cl:output std:sid="output-f863f1cf" class="txt num" value="6. I cannot find information on other securities such as B shares and preferred shares of a listed company. How do I look for them?">
+              <cl:verticaldata std:sid="v-data-096ff235" width="1040px" height="21px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-395fa98f" class="txt indent" value="Disclosure System already consolidates multiple security types such as B shares and preferred shares under their corresponding company pages for convenience. Just access a company's page and a drop-down menu of that company's security types (if applicable) can be chosen to view the desired data on a particular stock.">
+              <cl:verticaldata std:sid="v-data-6fda7507" width="1040px" height="63px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-975e9636" spacing="8"/>
+          </cl:group>
+          <cl:group std:sid="group-8d5fa13c">
+            <cl:verticaldata std:sid="v-data-02e4c13c" width="1040px" height="71px" autosize="height"/>
+            <cl:output std:sid="output-1cf1007e" class="txt num" value="7. Where can I find the list of companies applying for an Initial Public Offering (IPO)?">
+              <cl:verticaldata std:sid="v-data-fc7e0ba6" width="1040px" height="21px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-f56e1e79" class="txt indent" value="Information on applicant companies looking to conduct an IPO can be found in the &quot;Listing Applicants&quot; section, located at the top navigation bar of the EDGE website.">
+              <cl:verticaldata std:sid="v-data-f8a938ab" width="1040px" height="42px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-a3ab26bc" spacing="8"/>
+          </cl:group>
+          <cl:group std:sid="group-c94e3d2c">
+            <cl:verticaldata std:sid="v-data-78a11562" width="1040px" height="71px" autosize="height"/>
+            <cl:output std:sid="output-0a85f4d4" class="txt num" value="8. How do I use the Market Calendar function?">
+              <cl:verticaldata std:sid="v-data-1beaa7fc" width="1040px" height="21px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-1c1e905e" class="txt indent" value="The Market Calendar is a one-stop source for upcoming market events as disclosed by listed firms such as annual stockholders' meetings, investor and analyst briefings, and ex-dates for dividends and rights offerings.">
+              <cl:verticaldata std:sid="v-data-bb180a0f" width="1040px" height="42px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-b6d2bd10" spacing="8"/>
+          </cl:group>
+          <cl:group std:sid="group-2d46e842">
+            <cl:verticaldata std:sid="v-data-38538b40" width="1040px" height="92px" autosize="height"/>
+            <cl:output std:sid="output-4367cb59" class="txt num" value="9. Up to what period is the information in the Disclosure System Website available? How do I obtain copies of disclosures beyond the availability period?">
+              <cl:verticaldata std:sid="v-data-6afc6c21" width="1040px" height="42px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-4e22b8c4" class="txt indent" value="Disclosures in the Disclosure System Website are available up to two years. Historical disclosures beyond the two-year period can be obtained for contacting the Library at (02) 688-7525.">
+              <cl:verticaldata std:sid="v-data-8689f2d8" width="1040px" height="42px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-cc3cf1bc" spacing="8"/>
+          </cl:group>
+          <cl:verticallayout std:sid="v-layout-bc035487" spacing="24"/>
+        </cl:group>
+        <cl:verticallayout std:sid="v-layout-961ee337" spacing="24" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-29571369" spacing="24"/>
+    </cl:group>
+    <cl:verticallayout std:sid="v-layout-8fb5e4e2"/>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

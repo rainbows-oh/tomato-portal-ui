@@ -18,6 +18,11 @@ html.has-mobile-footer {
 		min-height: ~"calc(100% - @{mobile-footer-height})" !important;
 		overflow: auto !important;
 	}
+
+	/* 떠 있는 쿠키 동의 배너는 모바일 푸터 바로 위에 놓음 (인라인 bottom 보다 우선) */
+	.cl-container.cookie-banner {
+		bottom: @mobile-footer-height !important;
+	}
 }
 
 /* 페이지 스크롤 잠금 (고급 검색이 열려 있는 동안 — Main.js 의 lockPageScroll). 위 규칙보다 뒤에 두어 우선 적용 */
