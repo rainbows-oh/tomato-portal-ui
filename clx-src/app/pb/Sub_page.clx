@@ -3,7 +3,7 @@
   <head std:sid="head-5859f559">
     <screen std:sid="screen-10242c78" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="true" customHeight="1000" customWidth="1920" active="true"/>
     <screen std:sid="screen-dd1c2fd1" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
-    <screen std:sid="screen-f11ca336" id="mobile" name="mobile" width="375px" height="525px" useCustomWidth="false" useCustomHeight="false" customHeight="600" customWidth="800"/>
+    <screen std:sid="screen-f11ca336" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
     <cl:model std:sid="model-098fb138">
       <cl:dataset comment="서브 페이지 메뉴" std:sid="d-set-6092c065" id="dsSubMenu">
         <cl:datacolumnlist>
@@ -71,13 +71,13 @@
         <cl:verticaldata std:sid="v-data-ac698a02" width="1320px" height="880px" autosize="height"/>
         <cl:group std:sid="group-f5ddb7d9" id="grpSideNav">
           <cl:formdata std:sid="f-data-3b538b4d" row="0" col="0" rowspan="1" colspan="1"/>
-          <cl:sidenavigation std:sid="s-navigation-eaac8974" id="snbSubMenu">
+          <cl:sidenavigation std:sid="s-navigation-eaac8974" id="snbSubMenu" class="sub-menu">
             <cl:verticaldata std:sid="v-data-4692be3d" width="240px" height="200px" autosize="height"/>
             <cl:treeitemset datasetid="dsSubMenu" label="MENU_NM" value="MENU_ID" parent="UP_MENU_ID"/>
           </cl:sidenavigation>
           <cl:verticallayout std:sid="v-layout-2e47784b"/>
         </cl:group>
-        <cl:embeddedapp std:sid="e-app-7a12d1c7" id="ea1" src="1127/EDGR-SER-02-00_SearchResults.clx">
+        <cl:embeddedapp std:sid="e-app-7a12d1c7" id="ea1" src="1130/EDGE-UTL-05-00_Courtesy_SiteMap.clx">
           <cl:formdata std:sid="f-data-79a81225" row="0" col="1"/>
         </cl:embeddedapp>
         <cl:formlayout std:sid="f-layout-c615e25a" scrollable="false" hspace="40px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">

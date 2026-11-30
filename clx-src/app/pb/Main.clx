@@ -424,7 +424,7 @@
       </cl:embeddedapp>
       <cl:verticallayout std:sid="v-layout-b1fe559f" distribution="center" spacing="0"/>
     </cl:group>
-    <cl:group std:sid="group-24a71ece" id="grpCookieConsentBanner" class="cookie-banner">
+    <cl:group std:sid="group-24a71ece" id="grpPrivacyConsentBanner" class="privacy-banner">
       <cl:verticaldata std:sid="v-data-72ac60c4" width="1920px" height="84px" autosize="height"/>
       <cl:group std:sid="group-342b4185" id="grpBannerWrap" class="banner-wrap">
         <cl:attribute name="mobile-column-count" value="1"/>

@@ -49,11 +49,11 @@ var MOBILE_FOOTER_ITEMS = [
 /** 모바일 푸터 컨테이너 (없으면 null) */
 var moMobileFooter = null;
 
-/** 쿠키 동의 배너의 문구(HTML 스니펫) ID / 모바일 스크린에서 대신 보여줄 짧은 문구 */
+/** 개인정보 동의 배너의 문구(HTML 스니펫) ID / 모바일 스크린에서 대신 보여줄 짧은 문구 */
 var BANNER_TEXT_ID = "htmBannerText";
 var BANNER_MOBILE_TEXT = "This site uses your personal data per our <a href=\"https://www.pse.com.ph\" target=\"_blank\">Privacy Policy</a>.";
-/** 화면 하단에 띄우는 쿠키 동의 배너 ID */
-var BANNER_ID = "grpCookieConsentBanner";
+/** 화면 하단에 띄우는 개인정보 동의 배너 ID */
+var BANNER_ID = "grpPrivacyConsentBanner";
 
 /*
  * 루트 컨테이너에서 load 이벤트 발생 시 호출.
@@ -178,7 +178,7 @@ function applyMobileFooter(psScreenName) {
 }
 
 /**
- * 쿠키 동의 배너를 화면 하단에 띄워 스크롤과 관계없이 보이게 한다. (높이는 내용에 따라 자동)
+ * 개인정보 동의 배너를 화면 하단에 띄워 스크롤과 관계없이 보이게 한다. (높이는 내용에 따라 자동)
  * 모바일 푸터가 있을 때 그 위에 놓는 위치는 main.part.less 의 html.has-mobile-footer 에서 지정
  */
 function floatBanner() {
@@ -193,7 +193,7 @@ function floatBanner() {
 }
 
 /*
- * 쿠키 동의 배너의 Accept 버튼(btnBannerAccept)에서 click 이벤트 발생 시 호출.
+ * 개인정보 동의 배너의 Accept 버튼(btnBannerAccept)에서 click 이벤트 발생 시 호출.
  * 떠 있는 배너를 숨긴다. (선택을 저장하지 않으므로 화면을 새로 열면 다시 나타남)
  */
 function onBtnBannerAcceptClick(/* cpr.events.CMouseEvent */ e){
