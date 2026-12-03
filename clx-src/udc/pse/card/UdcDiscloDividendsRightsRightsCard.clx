@@ -1,0 +1,87 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-be2df6a5" version="1.0.6209">
+  <head std:sid="head-3398ed66">
+    <screen std:sid="screen-f521ce86" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="true" customHeight="490" customWidth="1920" active="true"/>
+    <screen std:sid="screen-fad73d4c" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-e3066467" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-5571a87b"/>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-cf9e2acc" style="top:0px; left:0px; width:300px; height:600px;">
+    <cl:group std:sid="group-0037913e" class="toggle-card">
+      <cl:formdata std:sid="f-data-9a9c86c1" width="100" height="-253" row="0" col="0"/>
+      <cl:button std:sid="button-1852640b" class="btn-link ellipsis-2" value="Mayon Capital Holdings Corp." ariabuttontype="link">
+        <cl:verticaldata std:sid="v-data-10bfd343" width="300px" height="20px" autosize="height"/>
+      </cl:button>
+      <cl:group std:sid="group-f302fbc4">
+        <cl:verticaldata std:sid="v-data-471ecace" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-81a1b017" class="font-micro" value="Entitlement Ratio">
+          <cl:verticaldata std:sid="v-data-aced8546" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-3b8b5b06" class="font-body-s" value="1:4">
+          <cl:verticaldata std:sid="v-data-3fb24ce1" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-3d4365ee" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-5268c479">
+        <cl:verticaldata std:sid="v-data-e4965a8d" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-bda14b73" class="font-micro" value="Offer Price">
+          <cl:verticaldata std:sid="v-data-8934d342" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-b04a97bd" class="font-body-s" value="PHP 12.50">
+          <cl:verticaldata std:sid="v-data-ddf858d7" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-4ceb386b" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-0801b7ac">
+        <cl:verticaldata std:sid="v-data-dd1702b5" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-88dd920e" class="font-micro" value="Ex-Rights Date">
+          <cl:verticaldata std:sid="v-data-854059c2" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-c7f2767b" class="font-body-s" value="Feb 05, 2026">
+          <cl:verticaldata std:sid="v-data-87ca5466" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-d0396301" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-c78ccf5c">
+        <cl:verticaldata std:sid="v-data-3661202f" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-f3657516" class="font-micro" value="Start of Offer Period">
+          <cl:verticaldata std:sid="v-data-475e62b1" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-22521f3d" class="font-body-s" value="Feb 12, 2026">
+          <cl:verticaldata std:sid="v-data-6bdfd9dd" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-7f88b484" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-bf521dad">
+        <cl:verticaldata std:sid="v-data-125b2bb4" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-8d216143" class="font-micro" value="End of Offer Period">
+          <cl:verticaldata std:sid="v-data-a20c772e" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-5285dce0" class="font-body-s" value="Feb 26, 2026">
+          <cl:verticaldata std:sid="v-data-1b4a6759" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-4bcfe59e" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-158d7c6b">
+        <cl:verticaldata std:sid="v-data-0df6bbef" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-6806e77d" class="font-micro" value="Circular Number">
+          <cl:verticaldata std:sid="v-data-123c1d9b" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-dcfc806d" class="font-body-s" value="C06050-2026">
+          <cl:verticaldata std:sid="v-data-7d839bf6" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-0893b70e" spacing="2"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-6bbd45de" spacing="8"/>
+    </cl:group>
+    <cl:formlayout std:sid="f-layout-78e16abb" scrollable="false" hspace="0px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+      <cl:rows length="1" unit="FRACTION"/>
+      <cl:columns length="1" unit="FRACTION"/>
+    </cl:formlayout>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

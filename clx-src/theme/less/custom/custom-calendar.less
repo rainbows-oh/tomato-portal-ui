@@ -1,0 +1,509 @@
+@import (reference) "../../custom-settings.part.less";
+@import (reference) "../common/path.part.less";
+@import (reference) "../common/mixins.part.less";
+@cal-primary: #1D4ED8;
+
+.cl-container.mk-cal {
+	.cl-container.cal-header {
+		.cl-button.cal-nav-btn {
+			background-color: transparent;
+			background-position: center;
+			background-repeat: no-repeat;
+			background-size: 24px 24px;
+			border: 0;
+			padding: 0px;
+			
+			&.cal-nav-prev {
+				background-image: url("@{img-path}/icons/ico_angle_left.svg");
+			}
+			
+			&.cal-nav-next {
+				background-image: url("@{img-path}/icons/ico_angle_right.svg");
+			}
+			
+			&:not(.cl-disabled):hover,
+			&:not(.cl-disabled).cl-hover,
+			&:not(.cl-disabled).cl-activated,
+			&:not(.cl-disabled):active,
+			&.cl-focus {
+				background-color: transparent;
+				border: 0;
+			}
+		}
+		
+		.cl-output.cal-month-title {
+			color: @gray-90;
+			font-size: 19px;
+			font-weight: 700;
+			line-height: 28px;
+			text-align: center;
+		}
+		
+		.cl-button.cal-btn-labels {
+			border-radius: 999px;
+			border: 1px solid @gray-30;
+			background: @white;
+			font-size: 14px;
+			font-weight: 600;
+			padding: 0px 14px;
+			
+			.cl-icon {
+				background-image: url("../../img/icons/ico_label.svg") !important;
+			}
+		}
+	}
+	
+	.cl-container.schedule-list {
+		border-radius: 8px;
+		border: 1px solid @gray-30;
+		background-color: @white;
+
+		.cl-output.cal-side-title {
+			border-bottom: 1px solid @gray-20;
+			color: @gray-90;
+			font-size: 14px;
+			font-weight: 700;
+			line-height: 45px;
+			padding: 0 16px;
+		}
+		
+		.cl-container.list {
+			.cl-output.tit {
+				font-size: 17px;
+				font-weight: 800;
+			}
+
+			.cl-output.count {
+				color: @gray-60;
+				font-size: 11px;
+			}
+		}
+	}
+
+	.cl-button .cal-code,
+	.cl-checkboxgroup .cal-code,
+	.cal-fc .cal-code {
+		background-color: @white;
+		border: 1px solid @gray-50;
+		border-radius: 3px;
+		color: @gray-50;
+		font-size: 11px;
+		font-weight: 600;
+		line-height: 16px;
+		text-align: center;
+	}
+	
+	.cal-code,
+	.cal-dot {
+		&.cal-code-ABD,
+		&.cal-code-CD,
+		&.cal-code-CDL,
+		&.cal-code-EDD,
+		&.cal-code-EOE,
+		&.cal-code-EOS,
+		&.cal-code-LD,
+		&.cal-code-WED {
+			border-color: @cal-primary;
+			color: @cal-primary;
+		}
+		
+		&.cal-code-SRE,
+		&.cal-code-SRO,
+		&.cal-code-SRL,
+		&.cal-code-SRS,
+		&.cal-code-STD,
+		&.cal-code-SMD {
+			border-color: @success-70;
+			color: @success-70;
+		}
+		
+		&.cal-code-OFE,
+		&.cal-code-OFS {
+			border-color: @danger-90;
+			color: @danger-90;
+		}
+		
+		&.cal-code-PD {
+			border-color: @warning-70;
+			color: @warning-70;
+		}
+	}
+
+	.cl-uicontrolshell.cal-shell {
+		.cal-fc {
+			--fc-monarch-background: @white;
+			--fc-monarch-foreground: @gray-90;
+			--fc-monarch-muted-foreground: @gray-50;
+			--fc-monarch-border: @gray-30;
+			--fc-monarch-strong-border: @gray-30;
+			--fc-monarch-now: @cal-primary;
+			--fc-monarch-event: @cal-primary;
+			--fc-monarch-highlight: @primary-5;
+			background-color: transparent;
+			color: @gray-90;
+			font-family: @font-family-base;
+			height: 100%;
+			overflow: hidden;
+		}
+		
+		.cal-fc .cal-fc-view {
+			background-color: @gray-30;
+			border: 1px solid @gray-30;
+			border-radius: 8px;
+			overflow: hidden;
+		}
+		
+		.cal-fc .cal-fc-head {
+			background-color: @gray-20;
+			align-items: center;
+			color: @gray-50;
+			display: flex;
+			font-size: 11px;
+			font-weight: 600;
+			height: 34px;
+			justify-content: center;
+			padding: 0;
+			text-align: center;
+			text-transform: none;
+		}
+		
+		.cal-fc .cal-fc-head {
+			border-bottom: 1px solid @gray-30 !important;
+		}
+		
+		.cal-fc .cal-fc-head + .cal-fc-head {
+			border-left: 1px solid @gray-30 !important;
+		}
+		
+		.cal-fc .cal-fc-head-inner {
+			align-items: center;
+			color: @gray-50;
+			font-size: 11px;
+			justify-content: center;
+			line-height: 1;
+			margin: 0;
+			padding: 0;
+			text-align: center;
+		}
+		
+		.cal-fc .cal-fc-head-inner > * {
+			font-size: 11px;
+		}
+		
+		.cal-fc .cal-fc-row {
+			height: 118px;
+			max-height: 118px;
+			min-height: 118px;
+			overflow: hidden;
+		}
+		
+		.cal-fc.cal-fc-pc {
+			min-height: 744px;
+			max-height: 744px;
+			min-width: 0;
+		}
+		
+		.cal-fc .cal-fc-day {
+			background-color: @white;
+			height: 118px;
+			max-height: 118px;
+			min-height: 118px;
+			min-width: 0;
+			overflow: hidden;
+			display: flex;
+			flex-direction: column;
+			gap: 3px;
+			padding: 6px 6px 6px 8px !important;
+			
+			&.cal-fc-selected {
+				background-color: @primary-5;
+			}
+		}
+		
+		.cal-fc.cal-fc-pc .cal-fc-top-inner {
+			height: 20px;
+		}
+		
+		.cal-fc.cal-fc-pc .cal-fc-today .cal-fc-top-inner {
+			height: 22px;
+		}
+		
+		.cal-fc .cal-fc-day-inner {
+			margin: 0;
+			padding: 0;
+		}
+		
+		.cal-fc .cal-fc-bottom {
+			display: none;
+		}
+		
+		.cal-fc .cal-fc-top,
+		.cal-fc .cal-fc-top-inner {
+			align-items: center;
+			background: transparent !important;
+			box-shadow: none !important;
+			color: @gray-90;
+			font-size: 11px;
+			font-weight: 600;
+			justify-content: flex-start;
+			line-height: 20px;
+			margin: 0;
+			min-height: 20px;
+			padding: 0;
+			text-align: left;
+		}
+		
+		.cal-fc .cal-num {
+			color: @gray-90;
+			font-size: 11px;
+			font-weight: 600;
+			line-height: 20px;
+			
+			&.cal-today {
+				background-color: @cal-primary;
+				border: 1px solid @cal-primary;
+				border-radius: 50%;
+				color: @white;
+				display: inline-block;
+				font-weight: 700;
+				height: 20px;
+				line-height: 18px;
+				text-align: center;
+				width: 20px;
+			}
+		}
+		
+		/* 이벤트 칩 */
+		.cal-fc .cal-fc-event {
+			background-color: transparent;
+			border: 0;
+			box-shadow: none;
+			color: @cal-primary;
+			pointer-events: none;
+			margin: 0 0 3px;
+			min-height: 17px;
+			padding: 0;
+		}
+		
+		.cal-fc .cal-fc-event-inner {
+			align-items: center;
+			display: flex;
+			gap: 4px;
+			overflow: hidden;
+			padding: 0;
+		}
+		
+		.cal-fc .cal-code {
+			flex-shrink: 0;
+			line-height: normal;
+			padding: 1px 4px;
+		}
+		
+		.cal-fc .cal-chip-name {
+			color: @cal-primary;
+			cursor: pointer;
+			pointer-events: auto;
+			font-size: 11px;
+			font-weight: 400;
+			line-height: normal;
+			overflow: hidden;
+			text-overflow: ellipsis;
+			white-space: nowrap;
+			
+			&:hover {
+				#text-underline();
+				text-underline-offset: 1px;
+			}
+		}
+		
+		.cal-fc .cal-more,
+		.cal-fc .cal-more-inner {
+			background-color: transparent;
+			border: 0;
+			color: @cal-primary;
+			cursor: default;
+			/* 클릭 동작 없음 */
+			font-size: 11px;
+			font-weight: 600;
+			line-height: normal;
+			margin: 0;
+			padding: 0;
+			text-align: left;
+		}
+		
+		.cal-fc .cal-more {
+			display: block;
+		}
+		
+		.cal-fc .cal-fc-mobile .cal-fc-day {
+			align-items: center;
+			gap: 4px;
+			justify-content: flex-start;
+			max-height: 52px;
+			min-height: 52px;
+			padding: 8px 2px 6px 2px !important;
+		}
+		
+		.cal-fc .cal-fc-mobile .cal-fc-top,
+		.cal-fc .cal-fc-mobile .cal-fc-top-inner {
+			align-items: center;
+			flex-direction: column;
+			gap: 4px;
+			justify-content: flex-start;
+			line-height: 22px;
+			min-height: 0;
+			text-align: center;
+		}
+		
+		.cal-fc .cal-fc-mobile .cal-num {
+			align-items: center;
+			display: flex;
+			height: 22px;
+			justify-content: center;
+			line-height: 22px;
+			
+			&.cal-today {
+				height: 20px;
+				line-height: 18px;
+				margin: 1px 0;
+			}
+		}
+		
+		.cal-fc .cal-fc-mobile .cal-fc-head {
+			height: 28px;
+		}
+		
+		.cal-fc .cal-fc-mobile .cal-fc-event,
+		.cal-fc .cal-fc-mobile .cal-more {
+			display: none;
+		}
+		
+		.cal-fc .cal-dots {
+			align-items: center;
+			display: flex;
+			gap: 2px;
+			height: 8px;
+			justify-content: center;
+		}
+		
+		.cal-fc .cal-dot {
+			background-color: currentColor;
+			border-radius: 50%;
+			display: inline-block;
+			height: 5px;
+			width: 5px;
+		}
+	}
+
+	.cl-container.cal-date-card {
+		background-color: @white;
+		border: 1px solid @gray-20;
+		border-radius: 8px;
+		
+		&.cal-active {
+			background-color: @primary-5;
+			border-color: @primary-40;
+		}
+	}
+
+	.cl-button.cal-item-btn {
+		background-color: @white;
+		border: 1px solid @gray-20;
+		border-radius: 4px;
+		color: @cal-primary;
+		font-size: 13px;
+		padding: 0 8px;
+		text-align: left;
+		
+		.cal-code {
+			display: inline-block;
+			margin-right: 6px;
+			padding: 0 5px;
+		}
+		
+		&:not(.cl-disabled):hover,
+		&:not(.cl-disabled).cl-hover,
+		&:not(.cl-disabled).cl-activated,
+		&:not(.cl-disabled):active,
+		&.cl-focus {
+			background-color: @white;
+			border-color: @gray-20;
+			color: @cal-primary;
+		}
+		
+		&:not(.cl-disabled):hover,
+		&:not(.cl-disabled).cl-hover {
+			text-decoration: underline;
+			
+			.cal-code {
+				text-decoration: none;
+			}
+		}
+	}
+
+	.cl-container.cal-label-pop {
+		background-color: @white;
+		border: 1px solid @gray-30;
+		border-radius: 10px;
+		box-shadow: 0 8px 12px rgba(15, 23, 41, 0.18);
+		padding: 16px;
+	}
+	
+	.cl-output.cal-label-title {
+		color: @gray-90;
+		font-size: 13px;
+		font-weight: 700;
+		line-height: 16px;
+	}
+	
+	.cl-output.cal-label-desc {
+		color: @gray-50;
+		font-size: 12px;
+		line-height: 14px;
+	}
+	
+	.cl-checkbox.cal-label-all,
+	.cl-checkboxgroup.cal-label-list .cl-checkbox {
+		padding: 0;
+		
+		.cl-text {
+			padding-left: 8px;
+		}
+	}
+	
+	.cl-checkbox.cal-label-all {
+		color: @gray-90;
+		font-size: 13px;
+		font-weight: 600;
+	}
+	
+	.cl-output.cal-label-divider {
+		background-color: @gray-20;
+	}
+	
+	.cl-checkboxgroup.cal-label-list {
+		color: @gray-70;
+		font-size: 12px;
+		line-height: normal;
+		
+		.cl-checkbox,
+		.cl-checkbox .cl-icon-wrapper {
+			vertical-align: top;
+		}
+		
+		.cl-checkbox .cl-text {
+			line-height: 14px;
+			word-break: keep-all;
+		}
+		
+		.cal-code {
+			border-radius: 4px;
+			display: block;
+			width: fit-content;
+			font-size: 10px;
+			line-height: normal;
+			margin-bottom: 3px;
+			padding: 1px 6px;
+		}
+	}
+}

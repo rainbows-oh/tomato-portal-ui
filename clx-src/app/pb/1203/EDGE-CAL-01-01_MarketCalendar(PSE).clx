@@ -1,0 +1,1162 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-3575868a" version="1.0.6209">
+  <head std:sid="head-939071ae">
+    <std:metadata>
+      <std:property key="template-file" value="templates/조회+그리드+카드/조회+그리드+카드.clx"/>
+    </std:metadata>
+    <link std:sid="link-1ca4c407" href="../../../thirdparty/fullcalendar/skeleton.css" rel="stylesheet" type="text/css"/>
+    <link std:sid="link-0f4a2032" href="../../../thirdparty/fullcalendar/themes/monarch/theme.css" rel="stylesheet" type="text/css"/>
+    <link std:sid="link-0a6cfc57" href="../../../thirdparty/fullcalendar/themes/monarch/palettes/purple.css" rel="stylesheet" type="text/css"/>
+    <screen std:sid="screen-e3cac8a5" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1040" active="true"/>
+    <screen std:sid="screen-ef17eb5c" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-34e957d6" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-30738bad">
+      <cl:dataset comment="공시 목록" std:sid="d-set-0737981f" id="ds1">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Company Name" std:sid="d-column-c7e5ecd6" name="companyName"/>
+          <cl:datacolumn comment="Template Name" std:sid="d-column-2da16f5f" name="templateName"/>
+          <cl:datacolumn comment="PSE Form Number" std:sid="d-column-9343b3bf" name="formNo"/>
+          <cl:datacolumn comment="Date and Time" std:sid="d-column-e119e75e" name="dateTime"/>
+          <cl:datacolumn comment="Circular Number" std:sid="d-column-c85f48cc" name="circularNo"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pasig River Bank, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 26, 2026 09:15 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06488-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Mayon Capital Holdings Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Results of Organizational Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 25, 2026 02:40 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06471-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Laguna Power & Water Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Tariff Update]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 24, 2026 11:05 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06455-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Batangas Harvest Foods, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Declaration of Cash Dividends]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 22, 2026 04:20 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06432-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Cebu Span Construction Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Change in Directors / Officers]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 21, 2026 10:00 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06418-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Visayas Chemical Works, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Material Information / Transaction]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 20, 2026 03:35 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06401-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Metrovolt Components Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Notice of Annual Stockholders' Meeting]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 19, 2026 09:45 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06388-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pearl Archipelago Holdings, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Buy-Back of Shares]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[9-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 18, 2026 01:10 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06374-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Ortigas Vista Estates, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Press Release — Project Launch]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[BL-1]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 15, 2026 08:30 AM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06351-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Harborlight Media Group, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="templateName"><![CDATA[Clarification of News Reports]]></cl:datavalue>
+            <cl:datavalue columnname="formNo"><![CDATA[4-31]]></cl:datavalue>
+            <cl:datavalue columnname="dateTime"><![CDATA[Aug 14, 2026 05:00 PM]]></cl:datavalue>
+            <cl:datavalue columnname="circularNo"><![CDATA[C06339-2026]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+      <cl:dataset std:sid="d-set-a0f8516c" id="dsEvent">
+        <cl:datacolumnlist>
+          <cl:datacolumn std:sid="d-column-9281f313" name="eventId"/>
+          <cl:datacolumn std:sid="d-column-d6c15c7c" name="eventDate"/>
+          <cl:datacolumn std:sid="d-column-b3ffdbd4" name="eventCode"/>
+          <cl:datacolumn std:sid="d-column-06a97f23" name="companyName"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[1]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-01]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRS]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Metro Pacific Inv.]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[2]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-01]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SMD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[International C...]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[3]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-03]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRO]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Universal Robina]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[4]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-03]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[WED]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[PLDT Inc.]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[5]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-03]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRL]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Globe Telecom]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[6]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRL]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Globe Telecom]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[7]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[PD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Jollibee Foods]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[8]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[PD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Puregold Price]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[9]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[OFE]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[BDO Unibank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[10]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[OFS]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[SM Investments]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[11]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[EDD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Ayala Land]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[12]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[STD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Security Bank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[13]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[EOE]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Manila Electric]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[14]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRS]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Globe Telecom]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[15]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SMD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Jollibee Foods]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[16]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-05]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRO]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[BDO Unibank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[17]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-07]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[OFE]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[BDO Unibank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[18]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-07]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[OFS]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[SM Investments]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[19]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-09]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[EDD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Ayala Land]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[20]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-09]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[STD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Security Bank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[21]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-09]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[EOE]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Manila Electric]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[22]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[CDL]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Reyes Holdings]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[23]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRS]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Universal Robina]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[24]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SMD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[PLDT Inc.]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[25]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[WED]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Globe Telecom]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[26]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRL]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Jollibee Foods]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[27]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[PD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[BDO Unibank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[28]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[OFE]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[SM Investments]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[29]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[OFS]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Ayala Land]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[30]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[EDD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Security Bank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[31]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[STD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Manila Electric]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[32]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[EOE]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Puregold Price]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[33]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-12]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRO]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Globe Telecom]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[34]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-14]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRO]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Globe Telecom]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[35]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-14]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[WED]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Jollibee Foods]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[36]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-14]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRL]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[BDO Unibank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[37]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-16]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRL]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[BDO Unibank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[38]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-16]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[PD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[SM Investments]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[39]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[CDL]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Santos Group]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[40]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[OFE]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Ayala Land]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[41]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[OFS]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Security Bank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[42]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRS]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Metro Pacific Inv.]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[43]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SMD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[PLDT Inc.]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[44]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRO]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Globe Telecom]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[45]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[WED]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Jollibee Foods]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[46]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRL]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[BDO Unibank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[47]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[PD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[SM Investments]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[48]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[EDD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Manila Electric]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[49]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[STD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Universal Robina]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[50]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-18]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[EOE]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Puregold Price]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[51]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-21]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[CD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Universal Robina]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[52]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-23]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRS]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Globe Telecom]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[53]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-23]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SMD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Jollibee Foods]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[54]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-23]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRO]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[BDO Unibank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[55]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-26]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[WED]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[SM Investments]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[56]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-26]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[SRL]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Ayala Land]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[57]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-26]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[PD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Security Bank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[58]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-28]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[CDL]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Garcia Holdings]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[59]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-28]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[PD]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Security Bank]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="eventId"><![CDATA[60]]></cl:datavalue>
+            <cl:datavalue columnname="eventDate"><![CDATA[2026-12-28]]></cl:datavalue>
+            <cl:datavalue columnname="eventCode"><![CDATA[OFE]]></cl:datavalue>
+            <cl:datavalue columnname="companyName"><![CDATA[Manila Electric]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+    </cl:model>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-e21b05dd" class="mk-cal">
+    <cl:listener std:sid="listener-fa889e9b" name="init" handler="onBodyInit"/>
+    <cl:listener std:sid="listener-6c1ecc1e" name="screen-change" handler="onBodyScreenChange"/>
+    <cl:group std:sid="group-b57434b0">
+      <cl:attribute name="mobile-fit" value="true"/>
+      <cl:attribute name="mobile-spacing" value="12"/>
+      <cl:verticaldata std:sid="v-data-40e58a71" width="1040px" height="1452px" autosize="height"/>
+      <cl:udc std:sid="ud-control-c823f4b3" type="udc.pse.com.udcComAppHeader">
+        <cl:verticaldata std:sid="v-data-2141478d" width="208px" height="44px" autosize="both"/>
+        <cl:property name="title" value="Market Calendar" type="string"/>
+      </cl:udc>
+      <cl:tabfolder std:sid="t-folder-cb3060a6" class="fill" fieldLabel="2 tabs" childcombinatorclass="tablist">
+        <cl:verticaldata std:sid="v-data-7f4f506a" width="1040px" height="868px" autosize="height"/>
+        <cl:tabitem std:sid="t-item-9a4020ce" selected="true" text="PSE">
+          <std:metadata>
+            <std:property key="is-active-item" value="true"/>
+          </std:metadata>
+          <cl:group std:sid="group-155b8125">
+            <std:metadata>
+              <std:property key="locked" value="true"/>
+            </std:metadata>
+            <cl:attribute name="mobile-top-margin" value="16"/>
+            <cl:attribute name="mobile-fit" value="true"/>
+            <cl:group std:sid="group-09c3238c" id="grpActions" class="cal-header">
+              <cl:attribute name="mobile-column-count" value="1"/>
+              <cl:attribute name="needs-auto-height" value="true"/>
+              <cl:verticaldata std:sid="v-data-4cadb219" width="976px" height="36px" autosize="height"/>
+              <cl:group std:sid="group-b5dcd1f8" id="btnGrp">
+                <cl:attribute name="needs-auto-height" value="true"/>
+                <cl:attribute name="mobile-min-height" value="28"/>
+                <cl:formdata std:sid="f-data-0e9f8b2c" row="0" col="0"/>
+                <cl:button std:sid="button-7d21c4a0" id="btnPrevMonth" class="cal-nav-btn cal-nav-prev" fieldLabel="Previous month" value="">
+                  <cl:listener std:sid="listener-8ecb2173" name="click" handler="onBtnPrevMonthClick"/>
+                  <cl:formdata std:sid="f-data-5be0a713" halign="FILL" valign="CENTER" width="28" height="28" row="0" col="0"/>
+                </cl:button>
+                <cl:output std:sid="output-91f3d8c6" id="optMonthTitle" class="cal-month-title" value="December">
+                  <cl:formdata std:sid="f-data-a4c27e08" halign="FILL" valign="CENTER" width="50" height="28" row="0" col="1"/>
+                </cl:output>
+                <cl:button std:sid="button-e86b02d9" id="btnNextMonth" class="cal-nav-btn cal-nav-next" fieldLabel="Next month" value="">
+                  <cl:listener std:sid="listener-b3513256" name="click" handler="onBtnNextMonthClick"/>
+                  <cl:formdata std:sid="f-data-c1d94f35" halign="FILL" valign="CENTER" width="28" height="28" row="0" col="2"/>
+                </cl:button>
+                <cl:formlayout std:sid="f-layout-45644a09" scrollable="false" hspace="10px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                  <cl:rows length="1" unit="FRACTION"/>
+                  <cl:columns length="28" unit="PIXEL"/>
+                  <cl:columns length="1" unit="FRACTION"/>
+                  <cl:columns length="28" unit="PIXEL" shadetype="NONE" shadecolor="transparent"/>
+                </cl:formlayout>
+              </cl:group>
+              <cl:button std:sid="button-58bf0f96" id="btnEventLabels" class="cal-btn-labels" value="Event Labels" icon="0">
+                <cl:listener std:sid="listener-31650de2" name="click" handler="onBtnEventLabelsClick"/>
+                <cl:attribute name="needs-auto-height" value="true"/>
+                <cl:attribute name="mobile-min-height" value="36"/>
+                <cl:formdata std:sid="f-data-da32e6db" row="0" col="2"/>
+              </cl:button>
+              <cl:inputbox std:sid="i-box-c01efd23" id="ipbCompanyName" fieldLabel="Company name" placeholder="Company name">
+                <cl:attribute name="needs-auto-height" value="true"/>
+                <cl:attribute name="mobile-min-height" value="36"/>
+                <cl:formdata std:sid="f-data-67b310ff" row="0" col="3"/>
+              </cl:inputbox>
+              <cl:formlayout std:sid="f-layout-7ecd099f" scrollable="false" hspace="10px" vspace="8px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                <cl:rows length="36" unit="PIXEL" shadetype="NONE" shadecolor="transparent"/>
+                <cl:columns length="153" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                <cl:columns length="1" unit="FRACTION"/>
+                <cl:columns length="130" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                <cl:columns length="260" unit="PIXEL"/>
+              </cl:formlayout>
+            </cl:group>
+            <cl:group std:sid="group-eaec224c" id="grpLayout">
+              <cl:attribute name="mobile-column-count" value="1"/>
+              <cl:attribute name="tablet-column-count" value="1"/>
+              <cl:verticaldata std:sid="v-data-430f8d14" width="1040px" height="744px" autosize="height"/>
+              <cl:uicontrolshell std:sid="uic-shell-14fc603a" id="shlCalendar" class="cal-shell" fieldLabel="Calendar">
+                <cl:listener std:sid="listener-958a8cf4" name="init" handler="onShlCalendarInit"/>
+                <cl:listener std:sid="listener-bdc0e74e" name="load" handler="onShlCalendarLoad"/>
+                <cl:attribute name="mobile-index" value="2"/>
+                <cl:formdata std:sid="f-data-943957f1" row="0" col="0" rowspan="1" colspan="1"/>
+              </cl:uicontrolshell>
+              <cl:uicontrolshell std:sid="uic-shell-343634d1" id="shlCalendarMo" class="cal-shell" fieldLabel="Calendar" visible="false">
+                <cl:listener std:sid="listener-e1767f07" name="init" handler="onShlCalendarInit"/>
+                <cl:listener std:sid="listener-e46dbb58" name="load" handler="onShlCalendarLoad"/>
+                <cl:attribute name="needs-auto-height" value="true"/>
+                <cl:attribute name="mobile-index" value="3"/>
+                <cl:formdata std:sid="f-data-c89f311f" row="0" col="0" rowspan="1" colspan="1"/>
+              </cl:uicontrolshell>
+              <cl:group std:sid="group-7fce8526" id="grpSide" class="schedule-list">
+                <cl:attribute name="needs-auto-height" value="true"/>
+                <cl:attribute name="mobile-index" value="4"/>
+                <cl:formdata std:sid="f-data-b5a0c526" halign="FILL" valign="FILL" row="0" col="1" rowspan="1" colspan="1"/>
+                <cl:output std:sid="output-dac366ac" class="cal-side-title" value="December 2026 · 60 items">
+                  <cl:formdata std:sid="f-data-5f47aee4" row="0" col="0"/>
+                </cl:output>
+                <cl:group std:sid="group-63c3bd63" id="grpSideList" class="cal-side-list">
+                  <cl:formdata std:sid="f-data-2456c718" halign="FILL" valign="FILL" row="1" col="0"/>
+                  <cl:group std:sid="group-6434b75d" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-01"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-01114f38" width="300px" height="128px" autosize="height"/>
+                    <cl:group std:sid="group-36f4c50b">
+                      <cl:verticaldata std:sid="v-data-8f94fd1e" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-b76d99e8" class="tit" value="Tue, 1 December, 2026">
+                        <cl:formdata std:sid="f-data-84629162" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-de6bdeb9" class="count" value="2">
+                        <cl:formdata std:sid="f-data-7e6011e3" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-bd336562" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-0a4cbd57" class="cal-item-btn" value="Metro Pacific Inv." displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRS"/>
+                      <cl:verticaldata std:sid="v-data-474674b1" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-ce5b9af2" class="cal-item-btn" value="International C..." displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SMD"/>
+                      <cl:verticaldata std:sid="v-data-d8c78dfd" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-60452249" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-b8e29d15" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-03"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-dbd2525e" width="300px" height="170px" autosize="height"/>
+                    <cl:group std:sid="group-8333fe40">
+                      <cl:verticaldata std:sid="v-data-a9b29790" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-3bc74846" class="tit" value="Thu, 3 December, 2026">
+                        <cl:formdata std:sid="f-data-28d80a2e" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-fc1e0e55" class="count" value="3">
+                        <cl:formdata std:sid="f-data-57110bcf" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-1c0271b0" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-e2783c2f" class="cal-item-btn" value="Universal Robina" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRO"/>
+                      <cl:verticaldata std:sid="v-data-4219f6ca" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-43f9c387" class="cal-item-btn" value="PLDT Inc." displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="WED"/>
+                      <cl:verticaldata std:sid="v-data-ce2b3f66" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-ee8cd5a8" class="cal-item-btn" value="Globe Telecom" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRL"/>
+                      <cl:verticaldata std:sid="v-data-3ed1ec4d" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-f50b048b" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-7c14fe1f" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-05"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-ff56388b" width="300px" height="506px" autosize="height"/>
+                    <cl:group std:sid="group-34cc20cf">
+                      <cl:verticaldata std:sid="v-data-6dad2dc9" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-70669aad" class="tit" value="Sat, 5 December, 2026">
+                        <cl:formdata std:sid="f-data-160190ae" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-97238842" class="count" value="11">
+                        <cl:formdata std:sid="f-data-65d5c875" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-a0d6613f" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-b2f296b9" class="cal-item-btn" value="Globe Telecom" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRL"/>
+                      <cl:verticaldata std:sid="v-data-8c14be15" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-4343e19a" class="cal-item-btn" value="Jollibee Foods" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="PD"/>
+                      <cl:verticaldata std:sid="v-data-02d962bd" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-11b14163" class="cal-item-btn" value="Puregold Price" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="PD"/>
+                      <cl:verticaldata std:sid="v-data-3635092d" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-2e9cc263" class="cal-item-btn" value="BDO Unibank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="OFE"/>
+                      <cl:verticaldata std:sid="v-data-1318f1ea" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-4db70a0f" class="cal-item-btn" value="SM Investments" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="OFS"/>
+                      <cl:verticaldata std:sid="v-data-e38b1fee" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-9a4f9129" class="cal-item-btn" value="Ayala Land" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="EDD"/>
+                      <cl:verticaldata std:sid="v-data-7cd274d7" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-cac73881" class="cal-item-btn" value="Security Bank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="STD"/>
+                      <cl:verticaldata std:sid="v-data-29ae00df" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-8540784c" class="cal-item-btn" value="Manila Electric" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="EOE"/>
+                      <cl:verticaldata std:sid="v-data-55643226" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-6e03e9e2" class="cal-item-btn" value="Globe Telecom" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRS"/>
+                      <cl:verticaldata std:sid="v-data-6edeb66d" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-2d22533b" class="cal-item-btn" value="Jollibee Foods" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SMD"/>
+                      <cl:verticaldata std:sid="v-data-a4171a09" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-8dff31d1" class="cal-item-btn" value="BDO Unibank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRO"/>
+                      <cl:verticaldata std:sid="v-data-c240acfa" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-e2254efd" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-f896c13e" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-07"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-e6cfec18" width="300px" height="128px" autosize="height"/>
+                    <cl:group std:sid="group-cba1d252">
+                      <cl:verticaldata std:sid="v-data-2fab0dae" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-d6bb2e7a" class="tit" value="Mon, 7 December, 2026">
+                        <cl:formdata std:sid="f-data-b73539a8" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-2f05ec1f" class="count" value="2">
+                        <cl:formdata std:sid="f-data-23452ecc" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-88336d6f" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-7a1e087e" class="cal-item-btn" value="BDO Unibank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="OFE"/>
+                      <cl:verticaldata std:sid="v-data-482a289c" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-9c499727" class="cal-item-btn" value="SM Investments" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="OFS"/>
+                      <cl:verticaldata std:sid="v-data-ba330816" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-331381c5" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-d5e4f420" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-09"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-12484b99" width="300px" height="170px" autosize="height"/>
+                    <cl:group std:sid="group-9ab71b31">
+                      <cl:verticaldata std:sid="v-data-e4ed791c" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-af71b5f5" class="tit" value="Wed, 9 December, 2026">
+                        <cl:formdata std:sid="f-data-9cb59d03" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-58770df6" class="count" value="3">
+                        <cl:formdata std:sid="f-data-bf877a32" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-32b0c227" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-8cccd367" class="cal-item-btn" value="Ayala Land" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="EDD"/>
+                      <cl:verticaldata std:sid="v-data-b9130f77" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-3e753a7c" class="cal-item-btn" value="Security Bank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="STD"/>
+                      <cl:verticaldata std:sid="v-data-ca6f7b68" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-135e233e" class="cal-item-btn" value="Manila Electric" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="EOE"/>
+                      <cl:verticaldata std:sid="v-data-6efb04e7" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-cdd68de4" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-1b732915" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-12"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-6088a8de" width="300px" height="548px" autosize="height"/>
+                    <cl:group std:sid="group-43f61845">
+                      <cl:verticaldata std:sid="v-data-b33fefc5" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-ad368403" class="tit" value="Sat, 12 December, 2026">
+                        <cl:formdata std:sid="f-data-2c2b23a2" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-a4ed68ce" class="count" value="12">
+                        <cl:formdata std:sid="f-data-7a075e72" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-aa0ac68a" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-af8cfce4" class="cal-item-btn" value="Reyes Holdings" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="CDL"/>
+                      <cl:verticaldata std:sid="v-data-c3e2fad3" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-e9c71adb" class="cal-item-btn" value="Universal Robina" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRS"/>
+                      <cl:verticaldata std:sid="v-data-a435367f" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-121119c2" class="cal-item-btn" value="PLDT Inc." displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SMD"/>
+                      <cl:verticaldata std:sid="v-data-f62c6e1d" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-b057966d" class="cal-item-btn" value="Globe Telecom" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="WED"/>
+                      <cl:verticaldata std:sid="v-data-79d55200" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-ffcbe5e4" class="cal-item-btn" value="Jollibee Foods" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRL"/>
+                      <cl:verticaldata std:sid="v-data-1e77b53a" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-8192f280" class="cal-item-btn" value="BDO Unibank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="PD"/>
+                      <cl:verticaldata std:sid="v-data-d2a84d9c" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-0317e414" class="cal-item-btn" value="SM Investments" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="OFE"/>
+                      <cl:verticaldata std:sid="v-data-8ae868d8" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-eeb7e306" class="cal-item-btn" value="Ayala Land" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="OFS"/>
+                      <cl:verticaldata std:sid="v-data-e0811717" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-fd0506f0" class="cal-item-btn" value="Security Bank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="EDD"/>
+                      <cl:verticaldata std:sid="v-data-dfb4f013" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-aca378dc" class="cal-item-btn" value="Manila Electric" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="STD"/>
+                      <cl:verticaldata std:sid="v-data-ecea2fac" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-39b10d68" class="cal-item-btn" value="Puregold Price" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="EOE"/>
+                      <cl:verticaldata std:sid="v-data-a468a029" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-bebd1fc5" class="cal-item-btn" value="Globe Telecom" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRO"/>
+                      <cl:verticaldata std:sid="v-data-3600afd2" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-3751b9d6" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-fc3e7d6b" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-14"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-3942c817" width="300px" height="170px" autosize="height"/>
+                    <cl:group std:sid="group-56ded796">
+                      <cl:verticaldata std:sid="v-data-e9678014" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-ada8b0de" class="tit" value="Mon, 14 December, 2026">
+                        <cl:formdata std:sid="f-data-2aec263c" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-eb66589b" class="count" value="3">
+                        <cl:formdata std:sid="f-data-3bf121cf" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-8672a35c" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-3f9f578a" class="cal-item-btn" value="Globe Telecom" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRO"/>
+                      <cl:verticaldata std:sid="v-data-a84df841" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-e1740d43" class="cal-item-btn" value="Jollibee Foods" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="WED"/>
+                      <cl:verticaldata std:sid="v-data-ab5f6dd3" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-92227680" class="cal-item-btn" value="BDO Unibank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRL"/>
+                      <cl:verticaldata std:sid="v-data-56dbef89" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-ec5b5c6b" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-9f979f4b" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-16"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-f282dfb1" width="300px" height="128px" autosize="height"/>
+                    <cl:group std:sid="group-1c93f76d">
+                      <cl:verticaldata std:sid="v-data-c4fe2f22" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-353da841" class="tit" value="Wed, 16 December, 2026">
+                        <cl:formdata std:sid="f-data-c3d73950" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-9f5f543e" class="count" value="2">
+                        <cl:formdata std:sid="f-data-0e2f3606" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-69ede976" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-a5f64dd0" class="cal-item-btn" value="BDO Unibank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRL"/>
+                      <cl:verticaldata std:sid="v-data-ccca96e2" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-77a4a3c1" class="cal-item-btn" value="SM Investments" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="PD"/>
+                      <cl:verticaldata std:sid="v-data-5fca3430" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-ff87fadb" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-e30b140e" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-18"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-d8ceaf14" width="300px" height="548px" autosize="height"/>
+                    <cl:group std:sid="group-9363d2f8">
+                      <cl:verticaldata std:sid="v-data-a8ecbf09" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-e742c8df" class="tit" value="Fri, 18 December, 2026">
+                        <cl:formdata std:sid="f-data-e6d675c1" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-2054c9ea" class="count" value="12">
+                        <cl:formdata std:sid="f-data-a2de1ce7" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-b5fec900" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-715230d0" class="cal-item-btn" value="Santos Group" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="CDL"/>
+                      <cl:verticaldata std:sid="v-data-7b8d9856" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-d53cdce4" class="cal-item-btn" value="Ayala Land" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="OFE"/>
+                      <cl:verticaldata std:sid="v-data-66fc6f41" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-f68c68aa" class="cal-item-btn" value="Security Bank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="OFS"/>
+                      <cl:verticaldata std:sid="v-data-19a95a5b" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-a126b256" class="cal-item-btn" value="Metro Pacific Inv." displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRS"/>
+                      <cl:verticaldata std:sid="v-data-a49c1568" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-e8186ef7" class="cal-item-btn" value="PLDT Inc." displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SMD"/>
+                      <cl:verticaldata std:sid="v-data-ad996031" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-568d797d" class="cal-item-btn" value="Globe Telecom" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRO"/>
+                      <cl:verticaldata std:sid="v-data-a248ed7c" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-46080676" class="cal-item-btn" value="Jollibee Foods" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="WED"/>
+                      <cl:verticaldata std:sid="v-data-0f3e8a66" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-595d9b6a" class="cal-item-btn" value="BDO Unibank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRL"/>
+                      <cl:verticaldata std:sid="v-data-b0e8fc08" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-61cfeba8" class="cal-item-btn" value="SM Investments" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="PD"/>
+                      <cl:verticaldata std:sid="v-data-ec7b8aa2" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-e1479392" class="cal-item-btn" value="Manila Electric" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="EDD"/>
+                      <cl:verticaldata std:sid="v-data-c2c81a99" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-27e32a14" class="cal-item-btn" value="Universal Robina" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="STD"/>
+                      <cl:verticaldata std:sid="v-data-75ef0582" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-bf89cdb9" class="cal-item-btn" value="Puregold Price" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="EOE"/>
+                      <cl:verticaldata std:sid="v-data-0847b0f9" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-270a3c86" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-0ab974f7" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-21"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-9647cee0" width="300px" height="86px" autosize="height"/>
+                    <cl:group std:sid="group-3b7f83c5">
+                      <cl:verticaldata std:sid="v-data-76efc7e4" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-c7341ba5" class="tit" value="Mon, 21 December, 2026">
+                        <cl:formdata std:sid="f-data-50aea73a" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-79eb3539" class="count" value="1">
+                        <cl:formdata std:sid="f-data-7963f0b9" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-19e3afa3" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-8bd8018c" class="cal-item-btn" value="Universal Robina" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="CD"/>
+                      <cl:verticaldata std:sid="v-data-e5dfd70d" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-d54f8924" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-2880cf0d" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-23"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-7c727a56" width="300px" height="170px" autosize="height"/>
+                    <cl:group std:sid="group-ec2840f2">
+                      <cl:verticaldata std:sid="v-data-2099c3b3" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-3afdad03" class="tit" value="Wed, 23 December, 2026">
+                        <cl:formdata std:sid="f-data-25f26bfe" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-c5814c3b" class="count" value="3">
+                        <cl:formdata std:sid="f-data-f1b4b6ba" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-a1cfbac9" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-665f96cc" class="cal-item-btn" value="Globe Telecom" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRS"/>
+                      <cl:verticaldata std:sid="v-data-7adeb887" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-ffe29aba" class="cal-item-btn" value="Jollibee Foods" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SMD"/>
+                      <cl:verticaldata std:sid="v-data-0ed9e69a" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-dd515cfe" class="cal-item-btn" value="BDO Unibank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRO"/>
+                      <cl:verticaldata std:sid="v-data-ff3f4930" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-dbe4dd1f" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-83fffd06" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-26"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-b6c0c6a5" width="300px" height="170px" autosize="height"/>
+                    <cl:group std:sid="group-9e0758fe">
+                      <cl:verticaldata std:sid="v-data-42bd1784" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-c18c8e01" class="tit" value="Sat, 26 December, 2026">
+                        <cl:formdata std:sid="f-data-e78126ee" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-4bb010d3" class="count" value="3">
+                        <cl:formdata std:sid="f-data-c440ccb8" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-3d04f9cc" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-484247cf" class="cal-item-btn" value="SM Investments" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="WED"/>
+                      <cl:verticaldata std:sid="v-data-7e4d49f8" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-1660a679" class="cal-item-btn" value="Ayala Land" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="SRL"/>
+                      <cl:verticaldata std:sid="v-data-595a0108" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-410c0f77" class="cal-item-btn" value="Security Bank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="PD"/>
+                      <cl:verticaldata std:sid="v-data-b7cd083b" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-7d870594" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:group std:sid="group-0a59714f" class="list cal-date-card">
+                    <cl:attribute name="date" value="2026-12-28"/>
+                    <cl:attribute name="needs-auto-height" value="true"/>
+                    <cl:verticaldata std:sid="v-data-1d0a7169" width="300px" height="170px" autosize="height"/>
+                    <cl:group std:sid="group-103c7672">
+                      <cl:verticaldata std:sid="v-data-e5626beb" width="400px" height="20px" autosize="height"/>
+                      <cl:output std:sid="output-4245bb21" class="tit" value="Mon, 28 December, 2026">
+                        <cl:formdata std:sid="f-data-d0209705" row="0" col="0"/>
+                      </cl:output>
+                      <cl:output std:sid="output-38594825" class="count" value="3">
+                        <cl:formdata std:sid="f-data-fb45c198" row="0" col="1"/>
+                      </cl:output>
+                      <cl:formlayout std:sid="f-layout-f96c841c" scrollable="false" hspace="8px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                        <cl:rows length="1" unit="FRACTION"/>
+                        <cl:columns length="1" unit="FRACTION"/>
+                        <cl:columns length="20" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                      </cl:formlayout>
+                    </cl:group>
+                    <cl:button std:sid="button-d51a7229" class="cal-item-btn" value="Garcia Holdings" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="CDL"/>
+                      <cl:verticaldata std:sid="v-data-9769ac9a" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-015a35fa" class="cal-item-btn" value="Security Bank" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="PD"/>
+                      <cl:verticaldata std:sid="v-data-84c9d649" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:button std:sid="button-2faeb4bf" class="cal-item-btn" value="Manila Electric" displayexp="sstr(userAttr(&quot;code&quot;), &quot;cal-code cal-code-&quot; + userAttr(&quot;code&quot;)) + text">
+                      <cl:attribute name="code" value="OFE"/>
+                      <cl:verticaldata std:sid="v-data-e67d1319" width="100px" height="34px" autosize="none"/>
+                    </cl:button>
+                    <cl:verticallayout std:sid="v-layout-d5185446" scrollable="false" spacing="8" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                  </cl:group>
+                  <cl:verticallayout std:sid="v-layout-e7e4e633" spacing="12" leftmargin="12" rightmargin="12" topmargin="12" bottommargin="12"/>
+                </cl:group>
+                <cl:formlayout std:sid="f-layout-b093ed9f" scrollable="false" hspace="20px" vspace="0px">
+                  <cl:rows length="44" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                  <cl:rows length="1" unit="FRACTION"/>
+                  <cl:columns length="320" unit="PIXEL"/>
+                </cl:formlayout>
+              </cl:group>
+              <cl:formlayout std:sid="f-layout-4c6f58f4" scrollable="false" hspace="20px" vspace="16px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+                <cl:rows length="744" unit="PIXEL"/>
+                <cl:columns length="1" unit="FRACTION"/>
+                <cl:columns length="320" unit="PIXEL"/>
+              </cl:formlayout>
+            </cl:group>
+            <cl:verticallayout std:sid="v-layout-b28ee2ba" spacing="20" topmargin="24"/>
+          </cl:group>
+        </cl:tabitem>
+        <cl:tabitem std:sid="t-item-60d5b9bb" selected="true" text="PDEx">
+          <cl:group std:sid="group-e16a4725">
+            <std:metadata>
+              <std:property key="locked" value="true"/>
+            </std:metadata>
+            <cl:attribute name="mobile-top-margin" value="16"/>
+            <cl:attribute name="mobile-fit" value="true"/>
+            <cl:verticallayout std:sid="v-layout-0acf0fd6" spacing="20" topmargin="24"/>
+          </cl:group>
+        </cl:tabitem>
+      </cl:tabfolder>
+      <cl:group std:sid="group-2a471677" id="grpEvent" class="cal-label-pop" visible="false">
+        <cl:verticaldata std:sid="v-data-c86175e0" width="1040px" height="492px" autosize="none"/>
+        <cl:group std:sid="group-092db982">
+          <cl:formdata std:sid="f-data-0fa03805" width="100" height="-13" row="0" col="0" rowspan="1" colspan="1"/>
+          <cl:group std:sid="group-434c3391">
+            <cl:verticaldata std:sid="v-data-98d02008" width="1006px" height="34px" autosize="height"/>
+            <cl:output std:sid="output-e755d5c6" class="cal-label-title" value="Event Labels">
+              <cl:verticaldata std:sid="v-data-72b12f66" width="1006px" height="16px" autosize="height"/>
+            </cl:output>
+            <cl:output std:sid="output-4f1fa0bc" class="cal-label-desc" value="Deselect a label to hide items from the calendar and list.">
+              <cl:verticaldata std:sid="v-data-fa152cb3" width="1006px" height="14px" autosize="height"/>
+            </cl:output>
+            <cl:verticallayout std:sid="v-layout-9e5bb4b3" spacing="4"/>
+          </cl:group>
+          <cl:checkbox std:sid="c-box-d60afd5b" id="cbxAllLabels" class="cal-label-all" value="true" falsevalue="false" text="Select All">
+            <cl:listener std:sid="listener-77a5bd3b" name="value-change" handler="onCbxAllLabelsValueChange"/>
+            <cl:verticaldata std:sid="v-data-a5266b08" width="1006px" height="16px" autosize="height"/>
+          </cl:checkbox>
+          <cl:verticallayout std:sid="v-layout-3a4a730f" spacing="12"/>
+        </cl:group>
+        <cl:checkboxgroup std:sid="cb-group-897d4407" id="cbgLabels" class="cal-label-list" colcount="2" hspacing="20" vspacing="14" displayexp="sstr(value, &quot;cal-code cal-code-&quot; + value) + label">
+          <cl:listener std:sid="listener-0b9a9506" name="selection-change" handler="onCbgLabelsSelectionChange"/>
+          <cl:formdata std:sid="f-data-e0a42b59" row="1" col="0"/>
+          <cl:item std:sid="item-1e35e64b" label="Analysts' Briefing" value="ABD"/>
+          <cl:item std:sid="item-4a021493" label="Cash Ex-Date" value="CD"/>
+          <cl:item std:sid="item-b76f935e" label="Correspondence Deadline" value="CDL"/>
+          <cl:item std:sid="item-6c8af077" label="ETF Dividend Ex-Date" value="EDD"/>
+          <cl:item std:sid="item-997347c1" label="ETF Offer End" value="EOE"/>
+          <cl:item std:sid="item-e77ffe0b" label="ETF Offer Start" value="EOS"/>
+          <cl:item std:sid="item-c31a7f5a" label="Listing Date" value="LD"/>
+          <cl:item std:sid="item-b3c30f6e" label="Offer End" value="OFE"/>
+          <cl:item std:sid="item-ff49edef" label="Offer Start" value="OFS"/>
+          <cl:item std:sid="item-bbf1c845" label="Property Ex-Date" value="PD"/>
+          <cl:item std:sid="item-864a82e4" label="SRO End" value="SRE"/>
+          <cl:item std:sid="item-3fb5239a" label="SRO Ex-Date" value="SRO"/>
+          <cl:item std:sid="item-364e587c" label="SRO Listing" value="SRL"/>
+          <cl:item std:sid="item-99ee2cfd" label="SRO Start" value="SRS"/>
+          <cl:item std:sid="item-dadb960b" label="Stock Ex-Date" value="STD"/>
+          <cl:item std:sid="item-9d284f28" label="Stockholders' Meeting" value="SMD"/>
+          <cl:item std:sid="item-acff725d" label="Warrant Exp Date" value="WED"/>
+          <cl:value>ABD</cl:value>
+          <cl:value>CD</cl:value>
+          <cl:value>CDL</cl:value>
+          <cl:value>EDD</cl:value>
+          <cl:value>EOE</cl:value>
+          <cl:value>EOS</cl:value>
+          <cl:value>LD</cl:value>
+          <cl:value>OFE</cl:value>
+          <cl:value>OFS</cl:value>
+          <cl:value>PD</cl:value>
+          <cl:value>SRE</cl:value>
+          <cl:value>SRO</cl:value>
+          <cl:value>SRL</cl:value>
+          <cl:value>SRS</cl:value>
+          <cl:value>STD</cl:value>
+          <cl:value>SMD</cl:value>
+          <cl:value>WED</cl:value>
+        </cl:checkboxgroup>
+        <cl:formlayout std:sid="f-layout-c5eba3b5" scrollable="false" hspace="0px" vspace="24px" hseparatorwidth="1" hseparatortype="BY_CLASS">
+          <cl:rows length="62" unit="PIXEL" autoSizing="true" shadetype="NONE" shadecolor="transparent" syncminlength="false"/>
+          <cl:rows length="1" unit="FRACTION"/>
+          <cl:columns length="1" unit="FRACTION"/>
+        </cl:formlayout>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-b6188588" spacing="24"/>
+    </cl:group>
+    <cl:verticallayout std:sid="v-layout-8fb5e4e2"/>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

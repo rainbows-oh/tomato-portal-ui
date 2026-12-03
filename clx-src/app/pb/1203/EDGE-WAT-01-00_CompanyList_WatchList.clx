@@ -1,0 +1,331 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-3575868a" version="1.0.6209">
+  <head std:sid="head-939071ae">
+    <std:metadata>
+      <std:property key="template-file" value="templates/조회+그리드+카드/조회+그리드+카드.clx"/>
+    </std:metadata>
+    <screen std:sid="screen-e3cac8a5" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1040" active="true"/>
+    <screen std:sid="screen-ef17eb5c" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-34e957d6" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-30738bad">
+      <cl:dataset comment="거래정지 기업 목록" std:sid="d-set-724e85e5" id="ds1">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Company Name" std:sid="d-column-3daae1fa" name="companyName"/>
+          <cl:datacolumn comment="Stock Symbol" std:sid="d-column-56f6ffd6" name="stockSymbol"/>
+          <cl:datacolumn comment="Suspension Date" std:sid="d-column-215f03bb" name="suspensionDate"/>
+          <cl:datacolumn comment="Reference" std:sid="d-column-3d349d3c" name="reference"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Visayas Chemical Works, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[VCW]]></cl:datavalue>
+            <cl:datavalue columnname="suspensionDate"><![CDATA[Feb 14, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[C06201-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pampanga Transit Lines, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[PTL]]></cl:datavalue>
+            <cl:datavalue columnname="suspensionDate"><![CDATA[Jan 28, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[C06144-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Bicol Gaming Ventures Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[BGV]]></cl:datavalue>
+            <cl:datavalue columnname="suspensionDate"><![CDATA[Dec 09, 2025]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[C05988-2025]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Davao Microworks Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[DMW]]></cl:datavalue>
+            <cl:datavalue columnname="suspensionDate"><![CDATA[Nov 18, 2025]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[C05872-2025]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Sulu Basin Energy, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[SBE]]></cl:datavalue>
+            <cl:datavalue columnname="suspensionDate"><![CDATA[Oct 03, 2025]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[C05741-2025]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Iloilo Retail Commons, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[IRC]]></cl:datavalue>
+            <cl:datavalue columnname="suspensionDate"><![CDATA[Aug 21, 2025]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[C05603-2025]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+      <cl:dataset comment="회생절차 기업 목록" std:sid="d-set-ccfb3dd7" id="ds2">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Company Name" std:sid="d-column-df898c94" name="companyName"/>
+          <cl:datacolumn comment="Stock Symbol" std:sid="d-column-38ebc5b4" name="stockSymbol"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Cebu Span Construction Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[CSC]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Metrovolt Components Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[MVC]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Palawan Reef Resorts Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[PRR]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Cordillera Minerals, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[CMI]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Harborlight Media Group, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[HMG]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+      <cl:dataset comment="자본잠식 기업 목록" std:sid="d-set-dd8c03d0" id="ds3">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Company Name" std:sid="d-column-b2307103" name="companyName"/>
+          <cl:datacolumn comment="Stock Symbol" std:sid="d-column-2c97d2dc" name="stockSymbol"/>
+          <cl:datacolumn comment="Reference" std:sid="d-column-bf03aa63" name="reference"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Batangas Harvest Foods, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[BHF]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[FY2025 Audit Report]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Ortigas Vista Estates, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[OVE]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[Annual Report 2025]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Quezon Cloud Systems, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[QCS]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[17-A Filing]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Archipelago Telecom Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[ATC]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[FY2025 Financial Statements]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Pearl Archipelago Holdings, Inc.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[PAH]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[Annual Report 2025]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Laguna Power & Water Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[LPW]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[17-A Filing]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="companyName"><![CDATA[Mayon Capital Holdings Corp.]]></cl:datavalue>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[MCH]]></cl:datavalue>
+            <cl:datavalue columnname="reference"><![CDATA[FY2025 Audit Report]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+    </cl:model>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-e21b05dd">
+    <cl:group std:sid="group-6fc3dded" id="grpSections">
+      <cl:attribute name="mobile-fit" value="true"/>
+      <cl:attribute name="mobile-spacing" value="16"/>
+      <cl:verticaldata std:sid="v-data-6f30ba32" width="1040px" height="1213px" autosize="height"/>
+      <cl:group std:sid="group-20966a5d" id="grpSectionHeader" class="section-wrap">
+        <cl:verticaldata std:sid="v-data-78747074" width="1040px" height="36px" autosize="height"/>
+        <cl:udc std:sid="ud-control-c823f4b3" type="udc.pse.com.udcComAppHeader">
+          <cl:verticaldata std:sid="v-data-579ff230" width="872px" height="36px" autosize="height"/>
+          <cl:property name="title" value="Watch List" type="string"/>
+        </cl:udc>
+        <cl:verticallayout std:sid="v-layout-d33bac2a"/>
+      </cl:group>
+      <cl:group std:sid="group-2c9bf7a7" id="grpSectionBody">
+        <cl:attribute name="mobile-fit" value="true"/>
+        <cl:attribute name="mobile-spacing" value="16"/>
+        <cl:verticaldata std:sid="v-data-039ea527" width="1040px" height="1153px" autosize="height"/>
+        <cl:group std:sid="group-a0f9fb55" class="card" clipcontent="false">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-top-margin" value="20"/>
+          <cl:attribute name="mobile-left-margin" value="16"/>
+          <cl:attribute name="mobile-right-margin" value="16"/>
+          <cl:attribute name="mobile-bottom-margin" value="20"/>
+          <cl:verticaldata std:sid="v-data-40262958" width="1040px" height="298px" autosize="height"/>
+          <cl:group std:sid="group-64aadd39">
+            <cl:attribute name="needs-auto-height" value="true"/>
+            <cl:attribute name="mobile-column-count" value="1"/>
+            <cl:verticaldata std:sid="v-data-0ec3cb2e" width="1040px" height="32px" autosize="height"/>
+            <cl:output std:sid="output-37de7cfb" class="grd-tit" accesskey="sub-tit" value="List of Suspended Companies">
+              <cl:attribute name="needs-auto-height" value="true"/>
+              <cl:formdata std:sid="f-data-292f7849" row="0" col="0"/>
+            </cl:output>
+            <cl:formlayout std:sid="f-layout-3c3f0541" scrollable="false" hspace="8px" vspace="8px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+              <cl:rows length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION" autoSizing="true" shadetype="NONE" shadecolor="transparent" syncminlength="false"/>
+            </cl:formlayout>
+          </cl:group>
+          <cl:grid std:sid="grid-fd920bfb" datasetid="ds1" autofit="0, 1, 2, 3">
+            <cl:verticaldata std:sid="v-data-c39da807" width="1040px" height="200px" autosize="height"/>
+            <cl:gridcolumn std:sid="g-column-016627a1" width="200px"/>
+            <cl:gridcolumn std:sid="g-column-c7b3a1ee" width="100px"/>
+            <cl:gridcolumn std:sid="g-column-13de4228" width="130px"/>
+            <cl:gridcolumn std:sid="g-column-d4752b7b" width="130px"/>
+            <cl:gridheader std:sid="gh-band-bc814fac">
+              <cl:gridrow std:sid="g-row-22749af2" height="33px"/>
+              <cl:gridcell std:sid="gh-cell-80c26adc" rowindex="0" colindex="0" targetcolumnname="companyName" sortable="false" filterable="false" text="Company Name"/>
+              <cl:gridcell std:sid="gh-cell-952a2582" rowindex="0" colindex="1" targetcolumnname="stockSymbol" sortable="false" filterable="false" text="Stock Symbol"/>
+              <cl:gridcell std:sid="gh-cell-93b665cd" rowindex="0" colindex="2" targetcolumnname="suspensionDate" sortable="false" filterable="false" text="Suspension Date"/>
+              <cl:gridcell std:sid="gh-cell-b987e380" rowindex="0" colindex="3" targetcolumnname="reference" sortable="false" filterable="false" text="Reference"/>
+            </cl:gridheader>
+            <cl:griddetail std:sid="gd-band-98c64188">
+              <cl:gridrow std:sid="g-row-c3cb95a2" height="45px"/>
+              <cl:gridcell std:sid="gd-cell-fd089be0" rowindex="0" colindex="0" columnname="companyName">
+                <cl:button std:sid="button-084e1c51" class="btn-link">
+                  <cl:expbind property="value" category="PROPERTY" expression="companyName"/>
+                  <cl:celldata std:sid="c-data-6ee91975"/>
+                </cl:button>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-4791cc4a" rowindex="0" colindex="1" columnname="stockSymbol">
+                <cl:output std:sid="output-33cb7673">
+                  <cl:celldata std:sid="c-data-19fee8ee"/>
+                </cl:output>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-6b7618ae" rowindex="0" colindex="2" columnname="suspensionDate">
+                <cl:output std:sid="output-e8609fb5">
+                  <cl:celldata std:sid="c-data-ced01aad"/>
+                </cl:output>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-e67f710c" rowindex="0" colindex="3" columnname="reference">
+                <cl:output std:sid="output-45de37b0">
+                  <cl:celldata std:sid="c-data-337e4eae"/>
+                </cl:output>
+              </cl:gridcell>
+            </cl:griddetail>
+          </cl:grid>
+          <cl:verticallayout std:sid="v-layout-789065a9" spacing="16" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+        </cl:group>
+        <cl:group std:sid="group-09bbfa03" class="card" clipcontent="false">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-top-margin" value="20"/>
+          <cl:attribute name="mobile-left-margin" value="16"/>
+          <cl:attribute name="mobile-right-margin" value="16"/>
+          <cl:attribute name="mobile-bottom-margin" value="20"/>
+          <cl:verticaldata std:sid="v-data-c4adfd02" width="1040px" height="298px" autosize="height"/>
+          <cl:group std:sid="group-1aa929d9">
+            <cl:attribute name="needs-auto-height" value="true"/>
+            <cl:attribute name="mobile-column-count" value="1"/>
+            <cl:verticaldata std:sid="v-data-40d5a29c" width="1040px" height="32px" autosize="height"/>
+            <cl:output std:sid="output-b20f4d7d" class="grd-tit" accesskey="sub-tit" value="List of Companies Under Rehabilitation">
+              <cl:attribute name="needs-auto-height" value="true"/>
+              <cl:formdata std:sid="f-data-4af7d5cc" row="0" col="0"/>
+            </cl:output>
+            <cl:formlayout std:sid="f-layout-33e1fa21" scrollable="false" hspace="8px" vspace="8px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+              <cl:rows length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION" autoSizing="true" shadetype="NONE" shadecolor="transparent" syncminlength="false"/>
+            </cl:formlayout>
+          </cl:group>
+          <cl:grid std:sid="grid-fd1e3512" datasetid="ds2" autofit="0, 1">
+            <cl:verticaldata std:sid="v-data-11b936bd" width="1040px" height="200px" autosize="height"/>
+            <cl:gridcolumn std:sid="g-column-0c375546" width="200px"/>
+            <cl:gridcolumn std:sid="g-column-1a639da7" width="100px"/>
+            <cl:gridheader std:sid="gh-band-a2ba7909">
+              <cl:gridrow std:sid="g-row-7ba1628f" height="33px"/>
+              <cl:gridcell std:sid="gh-cell-7536d124" rowindex="0" colindex="0" targetcolumnname="companyName" sortable="false" filterable="false" text="Company Name"/>
+              <cl:gridcell std:sid="gh-cell-7cb6f25e" rowindex="0" colindex="1" targetcolumnname="stockSymbol" sortable="false" filterable="false" text="Stock Symbol"/>
+            </cl:gridheader>
+            <cl:griddetail std:sid="gd-band-e5d436fc">
+              <cl:gridrow std:sid="g-row-24310cdf" height="45px"/>
+              <cl:gridcell std:sid="gd-cell-ac8d607c" rowindex="0" colindex="0" columnname="companyName">
+                <cl:button std:sid="button-917b1831" class="btn-link">
+                  <cl:expbind property="value" category="PROPERTY" expression="companyName"/>
+                  <cl:celldata std:sid="c-data-75f52141"/>
+                </cl:button>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-a9f1e707" rowindex="0" colindex="1" columnname="stockSymbol">
+                <cl:output std:sid="output-41447e37">
+                  <cl:celldata std:sid="c-data-c18b6886"/>
+                </cl:output>
+              </cl:gridcell>
+            </cl:griddetail>
+          </cl:grid>
+          <cl:verticallayout std:sid="v-layout-811ff678" spacing="16" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+        </cl:group>
+        <cl:group std:sid="group-d32014ed" class="card" clipcontent="false">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-top-margin" value="20"/>
+          <cl:attribute name="mobile-left-margin" value="16"/>
+          <cl:attribute name="mobile-right-margin" value="16"/>
+          <cl:attribute name="mobile-bottom-margin" value="20"/>
+          <cl:verticaldata std:sid="v-data-625aa8c1" width="1040px" height="298px" autosize="height"/>
+          <cl:group std:sid="group-741cf818">
+            <cl:attribute name="needs-auto-height" value="true"/>
+            <cl:attribute name="mobile-column-count" value="1"/>
+            <cl:verticaldata std:sid="v-data-0da9562b" width="1040px" height="32px" autosize="height"/>
+            <cl:output std:sid="output-62a83cc2" class="grd-tit" accesskey="sub-tit" value="List of Companies with Negative Stockholders' Equity">
+              <cl:attribute name="needs-auto-height" value="true"/>
+              <cl:formdata std:sid="f-data-2e3b262e" row="0" col="0"/>
+            </cl:output>
+            <cl:formlayout std:sid="f-layout-db4dd198" scrollable="false" hspace="8px" vspace="8px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+              <cl:rows length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION" autoSizing="true" shadetype="NONE" shadecolor="transparent" syncminlength="false"/>
+            </cl:formlayout>
+          </cl:group>
+          <cl:grid std:sid="grid-36664a09" datasetid="ds3" autofit="0, 1, 2">
+            <cl:verticaldata std:sid="v-data-ccf8f651" width="1040px" height="200px" autosize="height"/>
+            <cl:gridcolumn std:sid="g-column-97be36a8" width="200px"/>
+            <cl:gridcolumn std:sid="g-column-99b6fdc7" width="100px"/>
+            <cl:gridcolumn std:sid="g-column-65c5d706" width="120px"/>
+            <cl:gridheader std:sid="gh-band-d423f942">
+              <cl:gridrow std:sid="g-row-f75d0855" height="33px"/>
+              <cl:gridcell std:sid="gh-cell-60e05c2e" rowindex="0" colindex="0" targetcolumnname="companyName" sortable="false" filterable="false" text="Company Name"/>
+              <cl:gridcell std:sid="gh-cell-cb3fcf36" rowindex="0" colindex="1" targetcolumnname="stockSymbol" sortable="false" filterable="false" text="Stock Symbol"/>
+              <cl:gridcell std:sid="gh-cell-c8c114a1" rowindex="0" colindex="2" targetcolumnname="reference" sortable="false" filterable="false" text="Reference"/>
+            </cl:gridheader>
+            <cl:griddetail std:sid="gd-band-f950c84e">
+              <cl:gridrow std:sid="g-row-4e6e395b" height="45px"/>
+              <cl:gridcell std:sid="gd-cell-c4a709de" rowindex="0" colindex="0" columnname="companyName">
+                <cl:button std:sid="button-f679ee4b" class="btn-link">
+                  <cl:expbind property="value" category="PROPERTY" expression="companyName"/>
+                  <cl:celldata std:sid="c-data-01aff68f"/>
+                </cl:button>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-27cf0228" rowindex="0" colindex="1" columnname="stockSymbol">
+                <cl:output std:sid="output-b06ff3a2">
+                  <cl:celldata std:sid="c-data-997d435f"/>
+                </cl:output>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-e4d3554b" rowindex="0" colindex="2" columnname="reference">
+                <cl:output std:sid="output-335b14dd">
+                  <cl:celldata std:sid="c-data-b65b3865"/>
+                </cl:output>
+              </cl:gridcell>
+            </cl:griddetail>
+          </cl:grid>
+          <cl:verticallayout std:sid="v-layout-e142d07c" spacing="16" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+        </cl:group>
+        <cl:group std:sid="group-c43f33a8" class="disclaimer">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-left-margin" value="16"/>
+          <cl:attribute name="mobile-right-margin" value="16"/>
+          <cl:verticaldata std:sid="v-data-24b797c9" width="1040px" height="187px" autosize="height"/>
+          <cl:output std:sid="output-af272294" class="tit" value="DISCLAIMER">
+            <cl:verticaldata std:sid="v-data-115cab02" width="100px" height="20px" autosize="height"/>
+          </cl:output>
+          <cl:htmlsnippet std:sid="htmlsnippet-9df45b8c" value="The data, information and other contents (the &quot;Contents&quot;) appearing on or accessible through http://www.exchange.com may not have been prepared by the Exchange but is made available without any responsibility on the part of the PSE, or even if prepared by the PSE, is provided on an as is or as available basis. The PSE does not guarantee the accuracy, timeliness, completeness, performance or fitness for a particular purpose of any and all Contents of this page. Your access to and use of this page and its Contents is subject to all applicable international and local laws and regulations and the terms and conditions imposed by the PSE under our &lt;a href=&quot;&quot; style=&quot;color: #0369A1; text-decoration: underline;&quot;>Disclaimer and Access and Usage Restrictions.&lt;/a> By continuing to access and use this page and its Contents, you shall be deemed to have read, understood, and agreed to, said terms and conditions.">
+            <cl:verticaldata std:sid="v-data-01de3728" width="100px" height="109px" autosize="height"/>
+          </cl:htmlsnippet>
+          <cl:verticallayout std:sid="v-layout-2bc92d8d" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+        </cl:group>
+        <cl:verticallayout std:sid="v-layout-961ee337" spacing="24"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-29571369" spacing="24"/>
+    </cl:group>
+    <cl:verticallayout std:sid="v-layout-8fb5e4e2"/>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

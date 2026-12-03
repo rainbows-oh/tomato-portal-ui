@@ -1,0 +1,253 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-3575868a" version="1.0.6209">
+  <head std:sid="head-939071ae">
+    <std:metadata>
+      <std:property key="template-file" value="templates/조회+그리드+카드/조회+그리드+카드.clx"/>
+    </std:metadata>
+    <screen std:sid="screen-e3cac8a5" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1040" active="true"/>
+    <screen std:sid="screen-ef17eb5c" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-34e957d6" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-30738bad">
+      <cl:dataset comment="시장 조치 목록" std:sid="d-set-682d196e" id="ds1">
+        <cl:datacolumnlist>
+          <cl:datacolumn comment="Stock Symbol" std:sid="d-column-05c4deb0" name="stockSymbol"/>
+          <cl:datacolumn comment="Market Action" std:sid="d-column-488deff5" name="marketAction"/>
+          <cl:datacolumn comment="Execution Date" std:sid="d-column-927964d2" name="executionDate"/>
+          <cl:datacolumn comment="Execution Time" std:sid="d-column-c46374b5" name="executionTime"/>
+          <cl:datacolumn comment="Lifting Date" std:sid="d-column-e3752efa" name="liftingDate"/>
+          <cl:datacolumn comment="Lifting Time" std:sid="d-column-d2baeed1" name="liftingTime"/>
+          <cl:datacolumn comment="Circular or Notice Number" std:sid="d-column-11b95291" name="noticeNo"/>
+        </cl:datacolumnlist>
+        <cl:datarowlist>
+          <cl:datarow>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[PRB]]></cl:datavalue>
+            <cl:datavalue columnname="marketAction"><![CDATA[Halt]]></cl:datavalue>
+            <cl:datavalue columnname="executionDate"><![CDATA[Aug 26, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="executionTime"><![CDATA[9:30 AM]]></cl:datavalue>
+            <cl:datavalue columnname="liftingDate"><![CDATA[TBA]]></cl:datavalue>
+            <cl:datavalue columnname="liftingTime"><![CDATA[TBA]]></cl:datavalue>
+            <cl:datavalue columnname="noticeNo"><![CDATA[DN00144-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[LPW]]></cl:datavalue>
+            <cl:datavalue columnname="marketAction"><![CDATA[Suspension]]></cl:datavalue>
+            <cl:datavalue columnname="executionDate"><![CDATA[Aug 25, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="executionTime"><![CDATA[10:15 AM]]></cl:datavalue>
+            <cl:datavalue columnname="liftingDate"><![CDATA[Aug 28, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="liftingTime"><![CDATA[1:00 PM]]></cl:datavalue>
+            <cl:datavalue columnname="noticeNo"><![CDATA[DN00141-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[CSC]]></cl:datavalue>
+            <cl:datavalue columnname="marketAction"><![CDATA[Halt]]></cl:datavalue>
+            <cl:datavalue columnname="executionDate"><![CDATA[Aug 22, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="executionTime"><![CDATA[9:00 AM]]></cl:datavalue>
+            <cl:datavalue columnname="liftingDate"><![CDATA[TBA]]></cl:datavalue>
+            <cl:datavalue columnname="liftingTime"><![CDATA[TBA]]></cl:datavalue>
+            <cl:datavalue columnname="noticeNo"><![CDATA[DN00138-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[MCH]]></cl:datavalue>
+            <cl:datavalue columnname="marketAction"><![CDATA[Halt]]></cl:datavalue>
+            <cl:datavalue columnname="executionDate"><![CDATA[Aug 21, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="executionTime"><![CDATA[2:45 PM]]></cl:datavalue>
+            <cl:datavalue columnname="liftingDate"><![CDATA[Aug 21, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="liftingTime"><![CDATA[3:30 PM]]></cl:datavalue>
+            <cl:datavalue columnname="noticeNo"><![CDATA[DN00135-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[PAH]]></cl:datavalue>
+            <cl:datavalue columnname="marketAction"><![CDATA[Suspension]]></cl:datavalue>
+            <cl:datavalue columnname="executionDate"><![CDATA[Aug 20, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="executionTime"><![CDATA[9:30 AM]]></cl:datavalue>
+            <cl:datavalue columnname="liftingDate"><![CDATA[TBA]]></cl:datavalue>
+            <cl:datavalue columnname="liftingTime"><![CDATA[TBA]]></cl:datavalue>
+            <cl:datavalue columnname="noticeNo"><![CDATA[DN00132-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[HMG]]></cl:datavalue>
+            <cl:datavalue columnname="marketAction"><![CDATA[Halt]]></cl:datavalue>
+            <cl:datavalue columnname="executionDate"><![CDATA[Aug 19, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="executionTime"><![CDATA[11:00 AM]]></cl:datavalue>
+            <cl:datavalue columnname="liftingDate"><![CDATA[Aug 20, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="liftingTime"><![CDATA[9:30 AM]]></cl:datavalue>
+            <cl:datavalue columnname="noticeNo"><![CDATA[DN00129-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[BHF]]></cl:datavalue>
+            <cl:datavalue columnname="marketAction"><![CDATA[Suspension]]></cl:datavalue>
+            <cl:datavalue columnname="executionDate"><![CDATA[Aug 18, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="executionTime"><![CDATA[1:20 PM]]></cl:datavalue>
+            <cl:datavalue columnname="liftingDate"><![CDATA[TBA]]></cl:datavalue>
+            <cl:datavalue columnname="liftingTime"><![CDATA[TBA]]></cl:datavalue>
+            <cl:datavalue columnname="noticeNo"><![CDATA[DN00126-2026]]></cl:datavalue>
+          </cl:datarow>
+          <cl:datarow>
+            <cl:datavalue columnname="stockSymbol"><![CDATA[QCS]]></cl:datavalue>
+            <cl:datavalue columnname="marketAction"><![CDATA[Halt]]></cl:datavalue>
+            <cl:datavalue columnname="executionDate"><![CDATA[Aug 15, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="executionTime"><![CDATA[9:30 AM]]></cl:datavalue>
+            <cl:datavalue columnname="liftingDate"><![CDATA[Aug 15, 2026]]></cl:datavalue>
+            <cl:datavalue columnname="liftingTime"><![CDATA[10:45 AM]]></cl:datavalue>
+            <cl:datavalue columnname="noticeNo"><![CDATA[DN00122-2026]]></cl:datavalue>
+          </cl:datarow>
+        </cl:datarowlist>
+      </cl:dataset>
+    </cl:model>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-e21b05dd">
+    <cl:group std:sid="group-6fc3dded" id="grpSections">
+      <cl:attribute name="mobile-fit" value="true"/>
+      <cl:attribute name="mobile-spacing" value="16"/>
+      <cl:verticaldata std:sid="v-data-6f30ba32" width="1040px" height="946px" autosize="height"/>
+      <cl:group std:sid="group-20966a5d" id="grpSectionHeader" class="section-wrap">
+        <cl:verticaldata std:sid="v-data-78747074" width="1040px" height="36px" autosize="height"/>
+        <cl:udc std:sid="ud-control-c823f4b3" type="udc.pse.com.udcComAppHeader">
+          <cl:verticaldata std:sid="v-data-579ff230" width="872px" height="36px" autosize="height"/>
+          <cl:property name="title" value="Market Actions" type="string"/>
+        </cl:udc>
+        <cl:verticallayout std:sid="v-layout-d33bac2a"/>
+      </cl:group>
+      <cl:group std:sid="group-2c9bf7a7" id="grpSectionBody">
+        <cl:attribute name="mobile-fit" value="true"/>
+        <cl:attribute name="mobile-spacing" value="16"/>
+        <cl:verticaldata std:sid="v-data-039ea527" width="1040px" height="886px" autosize="height"/>
+        <cl:group std:sid="group-a0f9fb55" class="card" clipcontent="false">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-top-margin" value="20"/>
+          <cl:attribute name="mobile-left-margin" value="16"/>
+          <cl:attribute name="mobile-right-margin" value="16"/>
+          <cl:attribute name="mobile-bottom-margin" value="20"/>
+          <cl:verticaldata std:sid="v-data-40262958" width="1040px" height="675px" autosize="height"/>
+          <cl:group std:sid="group-64aadd39">
+            <cl:attribute name="needs-auto-height" value="true"/>
+            <cl:attribute name="mobile-column-count" value="1"/>
+            <cl:verticaldata std:sid="v-data-0ec3cb2e" width="1040px" height="32px" autosize="height"/>
+            <cl:output std:sid="output-37de7cfb" class="grd-tit" accesskey="sub-tit" value="18" displayexp="&quot;Total : [&quot;+text+&quot;]&quot;">
+              <cl:attribute name="needs-auto-height" value="true"/>
+              <cl:formdata std:sid="f-data-292f7849" row="0" col="0"/>
+            </cl:output>
+            <cl:udc std:sid="ud-control-fadedeb7" type="udc.pse.com.udcComResultToolbar">
+              <cl:attribute name="needs-auto-height" value="true"/>
+              <cl:formdata std:sid="f-data-260bedf1" row="0" col="1"/>
+              <cl:property name="targetGrid" value="grpGridSection" type="control"/>
+              <cl:property name="targetCard" value="grpCardSection" type="control"/>
+              <cl:property name="dateText" value="Date" type="string"/>
+              <cl:property name="companyNameText" value="Symbol" type="string"/>
+            </cl:udc>
+            <cl:formlayout std:sid="f-layout-3c3f0541" scrollable="false" hspace="8px" vspace="8px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+              <cl:rows length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION" autoSizing="true" shadetype="NONE" shadecolor="transparent" syncminlength="false"/>
+              <cl:columns length="300" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+            </cl:formlayout>
+          </cl:group>
+          <cl:grid std:sid="grid-fd920bfb" id="grpGridSection" datasetid="ds1" autofit="0, 1, 2, 3, 4, 5, 6">
+            <cl:verticaldata std:sid="v-data-c39da807" width="1040px" height="200px" autosize="height"/>
+            <cl:gridcolumn std:sid="g-column-48609b1f" width="120px"/>
+            <cl:gridcolumn std:sid="g-column-33d94c9a" width="120px"/>
+            <cl:gridcolumn std:sid="g-column-3a716ea6" width="130px"/>
+            <cl:gridcolumn std:sid="g-column-83fbd1ec" width="120px"/>
+            <cl:gridcolumn std:sid="g-column-9621a7eb" width="140px"/>
+            <cl:gridcolumn std:sid="g-column-7028c3be" width="115px"/>
+            <cl:gridcolumn std:sid="g-column-a791f27b" width="180px"/>
+            <cl:gridheader std:sid="gh-band-f72395e0">
+              <cl:gridrow std:sid="g-row-8361a43f" height="33px"/>
+              <cl:gridcell std:sid="gh-cell-ebe19c71" rowindex="0" colindex="0" targetcolumnname="stockSymbol" sortable="false" filterable="false" text="Stock Symbol"/>
+              <cl:gridcell std:sid="gh-cell-a36f6375" rowindex="0" colindex="1" targetcolumnname="marketAction" sortable="false" filterable="false" text="Market Action"/>
+              <cl:gridcell std:sid="gh-cell-90ae85af" rowindex="0" colindex="2" targetcolumnname="executionDate" sortable="false" filterable="false" text="Execution Date"/>
+              <cl:gridcell std:sid="gh-cell-87ae88b2" rowindex="0" colindex="3" targetcolumnname="executionTime" sortable="false" filterable="false" text="Execution Time"/>
+              <cl:gridcell std:sid="gh-cell-d8fb7800" rowindex="0" colindex="4" targetcolumnname="liftingDate" sortable="false" filterable="false" text="Lifting Date"/>
+              <cl:gridcell std:sid="gh-cell-beeae1ba" rowindex="0" colindex="5" targetcolumnname="liftingTime" sortable="false" filterable="false" text="Lifting Time"/>
+              <cl:gridcell std:sid="gh-cell-5b5afe3e" rowindex="0" colindex="6" targetcolumnname="noticeNo" sortable="false" filterable="false" text="Circular or Notice Number"/>
+            </cl:gridheader>
+            <cl:griddetail std:sid="gd-band-cfc90af7">
+              <cl:gridrow std:sid="g-row-0e0ff523" height="45px"/>
+              <cl:gridcell std:sid="gd-cell-d9d4d1b0" rowindex="0" colindex="0" columnname="stockSymbol">
+                <cl:button std:sid="button-a490fc53" class="btn-link">
+                  <cl:expbind property="value" category="PROPERTY" expression="stockSymbol"/>
+                  <cl:celldata std:sid="c-data-9341bd8f"/>
+                </cl:button>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-ad7870c7" rowindex="0" colindex="1" columnname="marketAction">
+                <cl:output std:sid="output-cc7d94f1">
+                  <cl:celldata std:sid="c-data-111161d7"/>
+                </cl:output>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-24c49821" rowindex="0" colindex="2" columnname="executionDate">
+                <cl:output std:sid="output-9e4a0c92">
+                  <cl:celldata std:sid="c-data-95469c3d"/>
+                </cl:output>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-37c32baa" rowindex="0" colindex="3" columnname="executionTime">
+                <cl:output std:sid="output-25f60a67">
+                  <cl:celldata std:sid="c-data-49f33074"/>
+                </cl:output>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-004419c3" rowindex="0" colindex="4" columnname="liftingDate">
+                <cl:output std:sid="output-fc9f2164">
+                  <cl:celldata std:sid="c-data-9efd06f7"/>
+                </cl:output>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-f41d0ecb" rowindex="0" colindex="5" columnname="liftingTime">
+                <cl:output std:sid="output-5b7df050">
+                  <cl:celldata std:sid="c-data-1cfe129e"/>
+                </cl:output>
+              </cl:gridcell>
+              <cl:gridcell std:sid="gd-cell-c5129f35" rowindex="0" colindex="6" columnname="noticeNo">
+                <cl:output std:sid="output-e3691ae0">
+                  <cl:celldata std:sid="c-data-7f2adab8"/>
+                </cl:output>
+              </cl:gridcell>
+            </cl:griddetail>
+          </cl:grid>
+          <cl:group std:sid="group-1b791d41" id="grpCardSection" class="card-section" visible="false">
+            <cl:attribute name="mobile-column-count" value="1"/>
+            <cl:attribute name="mobile-v-spacing" value="12"/>
+            <cl:attribute name="mobile-h-spacing" value="12"/>
+            <cl:verticaldata std:sid="v-data-c174a6fd" width="1038px" height="313px" autosize="height"/>
+            <cl:udc std:sid="ud-control-354fcddd" type="udc.pse.card.UdcDiscloMarketActionsCard">
+              <cl:formdata std:sid="f-data-9821ab57" row="0" col="0"/>
+            </cl:udc>
+            <cl:udc std:sid="ud-control-27a6e781" type="udc.pse.card.UdcDiscloMarketActionsCard">
+              <cl:formdata std:sid="f-data-ad64269a" row="0" col="1"/>
+            </cl:udc>
+            <cl:udc std:sid="ud-control-9c7813d3" type="udc.pse.card.UdcDiscloMarketActionsCard">
+              <cl:formdata std:sid="f-data-460c85bb" row="0" col="2"/>
+            </cl:udc>
+            <cl:formlayout std:sid="f-layout-9ec8d59e" scrollable="false" hspace="16px" vspace="16px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+              <cl:rows length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION"/>
+              <cl:columns length="1" unit="FRACTION"/>
+            </cl:formlayout>
+          </cl:group>
+          <cl:udc std:sid="ud-control-d5a9ac7a" type="udc.pse.com.udcComPagination">
+            <cl:verticaldata std:sid="v-data-ebb3bd0c" width="1024px" height="32px" autosize="height"/>
+          </cl:udc>
+          <cl:verticallayout std:sid="v-layout-789065a9" spacing="16" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+        </cl:group>
+        <cl:group std:sid="group-c43f33a8" class="disclaimer">
+          <cl:attribute name="mobile-fit" value="true"/>
+          <cl:attribute name="mobile-left-margin" value="16"/>
+          <cl:attribute name="mobile-right-margin" value="16"/>
+          <cl:verticaldata std:sid="v-data-24b797c9" width="1040px" height="187px" autosize="height"/>
+          <cl:output std:sid="output-af272294" class="tit" value="DISCLAIMER">
+            <cl:verticaldata std:sid="v-data-115cab02" width="100px" height="20px" autosize="height"/>
+          </cl:output>
+          <cl:htmlsnippet std:sid="htmlsnippet-9df45b8c" value="The data, information and other contents (the &quot;Contents&quot;) appearing on or accessible through http://www.exchange.com may not have been prepared by the Exchange but is made available without any responsibility on the part of the PSE, or even if prepared by the PSE, is provided on an as is or as available basis. The PSE does not guarantee the accuracy, timeliness, completeness, performance or fitness for a particular purpose of any and all Contents of this page. Your access to and use of this page and its Contents is subject to all applicable international and local laws and regulations and the terms and conditions imposed by the PSE under our &lt;a href=&quot;&quot; style=&quot;color: #0369A1; text-decoration: underline;&quot;>Disclaimer and Access and Usage Restrictions.&lt;/a> By continuing to access and use this page and its Contents, you shall be deemed to have read, understood, and agreed to, said terms and conditions.">
+            <cl:verticaldata std:sid="v-data-01de3728" width="100px" height="109px" autosize="height"/>
+          </cl:htmlsnippet>
+          <cl:verticallayout std:sid="v-layout-2bc92d8d" leftmargin="24" rightmargin="24" topmargin="24" bottommargin="24"/>
+        </cl:group>
+        <cl:verticallayout std:sid="v-layout-961ee337" spacing="24"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-29571369" spacing="24"/>
+    </cl:group>
+    <cl:verticallayout std:sid="v-layout-8fb5e4e2"/>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

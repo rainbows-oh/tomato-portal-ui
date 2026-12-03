@@ -1,0 +1,67 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-cc17ab72" version="1.0.6209">
+  <head std:sid="head-08bcaa8e">
+    <screen std:sid="screen-9eaa5d46" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1920"/>
+    <screen std:sid="screen-ab9ae158" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-4469688d" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-220892be"/>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-c8bf73ca" style="top:0px; left:0px; width:300px; height:300px;">
+    <cl:group std:sid="group-c69df9e3" class="toggle-card">
+      <cl:formdata std:sid="f-data-a19a59cd" row="0" col="0"/>
+      <cl:button std:sid="button-c699860a" class="btn-link ellipsis-2" value="Ortigas Vista Estates, Inc." ariabuttontype="link">
+        <cl:verticaldata std:sid="v-data-618c1a23" width="300px" height="20px" autosize="height"/>
+      </cl:button>
+      <cl:group std:sid="group-0eecc4a2">
+        <cl:verticaldata std:sid="v-data-1c3ee2c4" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-415b6175" class="font-micro" value="Template Name">
+          <cl:verticaldata std:sid="v-data-6cb119af" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:button std:sid="button-db27a8e3" class="btn-link ellipsis-2" value="Structured Warrant Settlement Notice" ariabuttontype="link">
+          <cl:verticaldata std:sid="v-data-fdf8eadb" width="353px" height="20px" autosize="height"/>
+        </cl:button>
+        <cl:verticallayout std:sid="v-layout-5db8a5d8" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-2915d293">
+        <cl:verticaldata std:sid="v-data-4ac54797" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-c381e984" class="font-micro" value="PSE Form Number">
+          <cl:verticaldata std:sid="v-data-409dd722" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-1a92eb64" class="font-body-s" value="4-31">
+          <cl:verticaldata std:sid="v-data-7a3e8bd0" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-c38c6416" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-9db314d0">
+        <cl:verticaldata std:sid="v-data-94f616f4" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-b673105c" class="font-micro" value="Date and Time">
+          <cl:verticaldata std:sid="v-data-2a3ad740" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-d3dbe7fc" class="font-body-s" value="Jul 28, 2026 01:34 PM">
+          <cl:verticaldata std:sid="v-data-23913e8d" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-1d4b3ac5" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-9f978601">
+        <cl:verticaldata std:sid="v-data-d74f0538" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-851e0707" class="font-micro" value="Circular Number">
+          <cl:verticaldata std:sid="v-data-55f4f71b" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-39d3c6f4" class="font-body-s" value="C64636-2026">
+          <cl:verticaldata std:sid="v-data-e253433a" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-eb541eb2" spacing="2"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-796dfd79" spacing="8"/>
+    </cl:group>
+    <cl:formlayout std:sid="f-layout-34e37434" scrollable="false" hspace="0px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+      <cl:rows length="1" unit="FRACTION"/>
+      <cl:columns length="1" unit="FRACTION"/>
+    </cl:formlayout>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

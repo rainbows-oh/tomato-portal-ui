@@ -1,0 +1,87 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-b5aae073" version="1.0.6209">
+  <head std:sid="head-b037d9c4">
+    <screen std:sid="screen-b7ca2e9b" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1920"/>
+    <screen std:sid="screen-5216a188" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-65045f97" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-cb8859bd"/>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-6ec0a905" style="top:0px; left:0px; width:300px; height:300px;">
+    <cl:group std:sid="group-6b2db096" class="toggle-card">
+      <cl:formdata std:sid="f-data-784e1621" row="0" col="0"/>
+      <cl:button std:sid="button-790e8854" class="btn-link ellipsis-2" value="PRB" ariabuttontype="link">
+        <cl:verticaldata std:sid="v-data-a922dc3e" width="300px" height="20px" autosize="height"/>
+      </cl:button>
+      <cl:group std:sid="group-b88ee123">
+        <cl:verticaldata std:sid="v-data-1433026f" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-6ed8ca9d" class="font-micro" value="Market Action">
+          <cl:verticaldata std:sid="v-data-82615e77" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-67df5698" class="font-body-s" value="Halt">
+          <cl:verticaldata std:sid="v-data-3c121ce0" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-cf345f33" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-edee8615">
+        <cl:verticaldata std:sid="v-data-63d2632b" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-fb1a3117" class="font-micro" value="Execution Date">
+          <cl:verticaldata std:sid="v-data-9be3fc5c" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-2cca80d2" class="font-body-s" value="Aug 26, 2026">
+          <cl:verticaldata std:sid="v-data-abd20107" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-b20948f5" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-39e6f6c8">
+        <cl:verticaldata std:sid="v-data-e28653a4" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-eff54c68" class="font-micro" value="Execution Time">
+          <cl:verticaldata std:sid="v-data-495791d9" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-429c61e1" class="font-body-s" value="9:30 AM">
+          <cl:verticaldata std:sid="v-data-2fd41d52" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-4364fcf8" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-873aff63">
+        <cl:verticaldata std:sid="v-data-b525efae" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-80165f9d" class="font-micro" value="Lifting Date">
+          <cl:verticaldata std:sid="v-data-db48d7ad" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-2192e970" class="font-body-s" value="TBA">
+          <cl:verticaldata std:sid="v-data-522624eb" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-6c7df469" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-c9c41a2a">
+        <cl:verticaldata std:sid="v-data-3e7cfe3f" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-3d514648" class="font-micro" value="Lifting Time">
+          <cl:verticaldata std:sid="v-data-f86e5ed3" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-2e7b17d6" class="font-body-s" value="TBA">
+          <cl:verticaldata std:sid="v-data-bc445fc7" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-f809209a" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-a8a7a936">
+        <cl:verticaldata std:sid="v-data-e80389fc" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-f11bce51" class="font-micro" value="Circular or Notice Number">
+          <cl:verticaldata std:sid="v-data-8d4ab6b7" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-a3364942" class="font-body-s" value="DN00144-2026">
+          <cl:verticaldata std:sid="v-data-00df3f65" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-bc11a3bf" spacing="2"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-413615a0" spacing="8"/>
+    </cl:group>
+    <cl:formlayout std:sid="f-layout-0cb226b4" scrollable="false" hspace="0px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+      <cl:rows length="1" unit="FRACTION"/>
+      <cl:columns length="1" unit="FRACTION"/>
+    </cl:formlayout>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

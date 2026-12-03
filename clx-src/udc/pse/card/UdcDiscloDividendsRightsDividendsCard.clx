@@ -1,0 +1,107 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-a758c617" version="1.0.6209">
+  <head std:sid="head-2d45cb81">
+    <screen std:sid="screen-09d87c03" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1920" active="true"/>
+    <screen std:sid="screen-fa57b446" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-ec9856c1" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-5ade7c15"/>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-2bca0504" style="top:0px; left:0px; width:300px; height:600px;">
+    <cl:group std:sid="group-b315f665" class="toggle-card">
+      <cl:formdata std:sid="f-data-7b62ae92" row="0" col="0"/>
+      <cl:button std:sid="button-3667d8ac" class="btn-link ellipsis-2" value="Pasig River Bank, Inc." ariabuttontype="link">
+        <cl:verticaldata std:sid="v-data-69a31543" width="300px" height="20px" autosize="height"/>
+      </cl:button>
+      <cl:group std:sid="group-a9df3c12">
+        <cl:verticaldata std:sid="v-data-3621bd26" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-fd2f19d7" class="font-micro" value="Type of Security">
+          <cl:verticaldata std:sid="v-data-9d4bdb33" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-f8e02bbf" class="font-body-s" value="Common">
+          <cl:verticaldata std:sid="v-data-c674b76f" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-80f9d8d6" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-f7551f2c">
+        <cl:verticaldata std:sid="v-data-421e919f" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-20fd0f72" class="font-micro" value="Stock Symbol">
+          <cl:verticaldata std:sid="v-data-895d8182" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-5b02a461" class="font-body-s" value="PRB">
+          <cl:verticaldata std:sid="v-data-a99ec602" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-b4655606" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-fd7bbcec">
+        <cl:verticaldata std:sid="v-data-5d38caac" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-ee61207e" class="font-micro" value="Type of Dividend">
+          <cl:verticaldata std:sid="v-data-d4cf3573" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-75ba6dfa" class="font-body-s" value="Cash">
+          <cl:verticaldata std:sid="v-data-c5cc3ac1" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-1e1c0189" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-837346ce">
+        <cl:verticaldata std:sid="v-data-fe071f8b" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-76c395e5" class="font-micro" value="Dividend Rate">
+          <cl:verticaldata std:sid="v-data-8b16e3bc" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-21007871" class="font-body-s" value="PHP 0.25">
+          <cl:verticaldata std:sid="v-data-aeafa261" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-062ee593" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-495fb97c">
+        <cl:verticaldata std:sid="v-data-b0b91ab1" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-b74cf60d" class="font-micro" value="Ex-Dividend Date">
+          <cl:verticaldata std:sid="v-data-01ced5ad" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-66d3b01d" class="font-body-s" value="Mar 12, 2026">
+          <cl:verticaldata std:sid="v-data-b7227220" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-f5470bef" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-30bb463c">
+        <cl:verticaldata std:sid="v-data-032ab336" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-349fc618" class="font-micro" value="Record Date">
+          <cl:verticaldata std:sid="v-data-d013aec7" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-bc13258f" class="font-body-s" value="Mar 14, 2026">
+          <cl:verticaldata std:sid="v-data-8f928f85" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-bbb258dd" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-1365fe84">
+        <cl:verticaldata std:sid="v-data-9bf60a3c" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-f61d9c2d" class="font-micro" value="Payment Date">
+          <cl:verticaldata std:sid="v-data-945c9b32" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-592b9874" class="font-body-s" value="Apr 10, 2026">
+          <cl:verticaldata std:sid="v-data-ffaede1e" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-7945f0d3" spacing="2"/>
+      </cl:group>
+      <cl:group std:sid="group-25a61a66">
+        <cl:verticaldata std:sid="v-data-9b562cb6" width="390px" height="42px" autosize="height"/>
+        <cl:output std:sid="output-06e6a07d" class="font-micro" value="Circular Number">
+          <cl:verticaldata std:sid="v-data-9fab8458" width="100px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:output std:sid="output-2cabec68" class="font-body-s" value="C06100-2026">
+          <cl:verticaldata std:sid="v-data-164d01f9" width="353px" height="20px" autosize="height"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-c2f15c6f" spacing="2"/>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-cef2bf12" spacing="8"/>
+    </cl:group>
+    <cl:formlayout std:sid="f-layout-c0fc1bf3" scrollable="false" hspace="0px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+      <cl:rows length="1" unit="FRACTION"/>
+      <cl:columns length="1" unit="FRACTION"/>
+    </cl:formlayout>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>
