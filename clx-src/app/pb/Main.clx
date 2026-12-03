@@ -343,11 +343,11 @@
           </cl:group>
           <cl:group std:sid="group-1cd6231b" class="f-b-right">
             <cl:attribute name="needs-auto-height" value="true"/>
-            <cl:formdata std:sid="f-data-4c916444" row="0" col="1"/>
-            <cl:button std:sid="button-6a74ce2b" class="btn-sns fb icon" fieldLabel="Facebook" value="Contact Us" icon="0">
+            <cl:formdata std:sid="f-data-f296c3a7" row="0" col="1"/>
+            <cl:button std:sid="button-6a74ce2b" class="btn-store type01 icon" fieldLabel="google paly store" value="google paly store" icon="0">
               <cl:flowlayoutdata std:sid="f-data-3fe3c495" width="24px" height="24px" autosize="both"/>
             </cl:button>
-            <cl:button std:sid="button-abd2344e" class="btn-sns tw icon" fieldLabel="Twitter" value="FAQs" icon="0">
+            <cl:button std:sid="button-abd2344e" class="btn-store type02 icon" fieldLabel="apple store" value="apple store" icon="0">
               <cl:flowlayoutdata std:sid="f-data-21e6818b" width="24px" height="24px" autosize="both"/>
             </cl:button>
             <cl:flowlayout std:sid="f-layout-eabd1b9f" hspacing="12"/>
