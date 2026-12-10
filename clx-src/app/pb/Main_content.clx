@@ -3,7 +3,7 @@
   <head std:sid="head-8ac89c74">
     <screen std:sid="screen-ed5715f2" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="true" customHeight="2000" customWidth="1920" active="true"/>
     <screen std:sid="screen-1f252e92" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" customWidth="1024"/>
-    <screen std:sid="screen-a64c041d" id="mobile" name="mobile" width="375px" height="525px"/>
+    <screen std:sid="screen-a64c041d" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" customWidth="375"/>
     <cl:model std:sid="model-3ad4a476">
       <cl:dataset std:sid="d-set-2e14487a" id="dsDividend">
         <cl:datacolumnlist>
@@ -313,9 +313,9 @@
     </cl:group>
     <cl:group std:sid="group-d27bba1d" id="grpContent" class="content-wrap">
       <cl:attribute name="tablet-bottom-margin" value=""/>
-      <cl:verticaldata std:sid="v-data-6aa7d5f6" width="1920px" height="1566px" autosize="height"/>
-      <cl:tabfolder std:sid="t-folder-ff60346f" fieldLabel="2 tabs" class="fill" childcombinatorclass="tablist" item-align="center">
-        <cl:verticaldata std:sid="v-data-0e4e248c" width="1320px" height="1366px" autosize="height"/>
+      <cl:verticaldata std:sid="v-data-6aa7d5f6" width="1920px" height="1748px" autosize="height"/>
+      <cl:tabfolder std:sid="t-folder-ff60346f" class="fill" fieldLabel="2 tabs" childcombinatorclass="tablist" item-align="center">
+        <cl:verticaldata std:sid="v-data-0e4e248c" width="1320px" height="1548px" autosize="height"/>
         <cl:tabitem std:sid="t-item-7f5ae9e8" selected="true" text="PSE">
           <std:metadata>
             <std:property key="is-active-item" value="true"/>
@@ -330,7 +330,7 @@
               <cl:attribute name="mobile-column-count" value="1"/>
               <cl:attribute name="needs-auto-height" value="true"/>
               <cl:attribute name="tablet-column-count" value="1"/>
-              <cl:verticaldata std:sid="v-data-bcdfc89a" width="1320px" height="1296px" autosize="height"/>
+              <cl:verticaldata std:sid="v-data-bcdfc89a" width="1320px" height="1478px" autosize="height"/>
               <cl:group std:sid="group-30055b6e" class="dashboard-main">
                 <cl:attribute name="mobile-column-count" value="1"/>
                 <cl:attribute name="needs-auto-height" value="true"/>
@@ -1120,7 +1120,7 @@
                 </cl:formlayout>
               </cl:group>
               <cl:group std:sid="group-b89d64e4" class="dashboard-aside">
-                <cl:formdata std:sid="f-data-f84cc651" width="100" height="155" row="0" col="1"/>
+                <cl:formdata std:sid="f-data-f84cc651" width="100" height="337" row="0" col="1"/>
                 <cl:group std:sid="group-ca659406" class="ranking-card">
                   <cl:formdata std:sid="f-data-3c2547fe" width="100" height="67" row="0" col="0"/>
                   <cl:group std:sid="group-8df2d217" class="ranking-group">
@@ -1539,16 +1539,20 @@
                     <cl:columns length="1" unit="FRACTION"/>
                   </cl:formlayout>
                 </cl:group>
-                <cl:button std:sid="button-7589739b" class="promo-banner orange" value="Philippine Mineral Reporting Code (PMRC)" displayexp="text + &quot;\n&quot; + sstr(&quot;Browse mineral resource and ore reserve  disclosures filed under the PMRC framework.&quot;, [&quot;info&quot;])">
+                <cl:button std:sid="button-7589739b" class="promo-banner orange" value="Philippine Mineral Reporting Code (PMRC)" displayexp="text + &quot;\n&quot; + sstr(&quot;Browse mineral resource and ore reserve\ndisclosures filed under the PMRC framework.&quot;, [&quot;info&quot;])">
                   <cl:formdata std:sid="f-data-f5f5d1ee" row="3" col="0"/>
                 </cl:button>
-                <cl:button std:sid="button-509f1792" class="promo-banner green" value="Philippine Green Equity Label" displayexp="text + &quot;\n&quot; + sstr(&quot;Discover listed companies recognized for meeting PSE green equity criteria.&quot;, [&quot;info&quot;])">
+                <cl:button std:sid="button-509f1792" class="promo-banner green" value="Philippine Green Equity Label" displayexp="text + &quot;\n&quot; + sstr(&quot;Discover listed companies recognized\nfor meeting PSE green equity criteria.&quot;, [&quot;info&quot;])">
                   <cl:formdata std:sid="f-data-667a80de" row="4" col="0"/>
+                </cl:button>
+                <cl:button std:sid="button-3ca98355" class="promo-banner blue" value="Philippine Green Equity Label" displayexp="text + &quot;\n&quot; + sstr(&quot;Discover listed companies recognized\nfor meeting PSE green equity criteria.&quot;, [&quot;info&quot;])">
+                  <cl:formdata std:sid="f-data-60d50c12" row="5" col="0"/>
                 </cl:button>
                 <cl:formlayout std:sid="f-layout-4d9b5369" scrollable="false" hspace="0px" vspace="16px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
                   <cl:rows length="342" unit="PIXEL" autoSizing="true" syncminlength="false"/>
                   <cl:rows length="170" unit="PIXEL" autoSizing="false" syncminlength="true"/>
                   <cl:rows length="388" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+                  <cl:rows length="1" unit="FRACTION"/>
                   <cl:rows length="1" unit="FRACTION"/>
                   <cl:rows length="1" unit="FRACTION"/>
                   <cl:columns length="1" unit="FRACTION"/>

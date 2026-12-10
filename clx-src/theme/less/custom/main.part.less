@@ -542,10 +542,11 @@ html.page-scroll-lock body {
 				border: none;
 				border-radius: 6px;
 				background-repeat:  no-repeat;
-				background-position: right 0px bottom 8px, 0 0; // 이미지, 그라데이션 순서
+				background-position: right 20px bottom 10px, 0 0;
 				
 				&.orange {
-					background-image: url("../../img/main/ico_banner1.svg"), linear-gradient(90deg, #FFEDD5 0%, #FFCD93 100%); // 앞쪽 레이어가 위에 표시
+					background-image: url("../../img/main/ico_banner1.svg"), linear-gradient(90deg, #FFEDD5 0%, #FFCD93 100%);
+					background-size: 48px 66px, 100% 100%;
 					color: #7C2D12;
 					font-size: 14px;
 					font-weight: 700;
@@ -555,8 +556,23 @@ html.page-scroll-lock body {
 						font-weight: 400;
 					}
 				}
+				
 				&.green {
-					background-image: url("../../img/main/ico_banner2.svg"), linear-gradient(90deg, #C2EFE4 0%, #72DAB6 100%); // 앞쪽 레이어가 위에 표시
+					background-image: url("../../img/main/ico_banner2.svg"), linear-gradient(90deg, #C2EFE4 0%, #72DAB6 100%);
+					background-size: 63px 69px, 100% 100%;
+					color: #0C4A6E;
+					font-size: 14px;
+					font-weight: 700;
+					
+					.info {
+						font-size: 13px;
+						font-weight: 400;
+					}
+				}
+				
+				&.blue {
+					background-image: url("../../img/main/ico_banner3.svg"), linear-gradient(90deg, #DBEAFE 0%, #93C5FD 100%);
+					background-size: 68px 64px, 100% 100%;
 					color: #0C4A6E;
 					font-size: 14px;
 					font-weight: 700;
