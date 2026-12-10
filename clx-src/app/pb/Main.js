@@ -55,6 +55,35 @@ var BANNER_MOBILE_TEXT = "This site uses your personal data per our <a href=\"ht
 /** 화면 하단에 띄우는 개인정보 동의 배너 ID */
 var BANNER_ID = "grpPrivacyConsentBanner";
 
+/** 화면 우측 하단에 띄우는 챗봇 영역 ID / 너비 (높이는 지정하지 않는다: clx 의 자동 높이로 내용에 맞춰짐) */
+var CHATBOT_ID = "grpChatBot";
+var CHATBOT_WIDTH = "200px";
+/** PC/태블릿: 우측에서 떨어진 거리(px) / 모바일: 우측에서 떨어진 거리(px) */
+var CHATBOT_RIGHT = 20;
+var CHATBOT_M_RIGHT = 16;
+/** 챗봇 아래에 있는 떠 있는 영역(모바일 푸터, 개인정보 동의 배너)의 위쪽 끝, 없으면 화면 최하단에서 떨어진 거리(px) */
+var CHATBOT_GAP = 20;
+/** 마지막으로 적용한 챗봇 위치 키 (같은 위치면 다시 띄우지 않기 위함) */
+var msChatBotKey = "";
+/** 챗봇 툴팁 영역 ID / 챗봇 열기 버튼 ID */
+var CHAT_TOOLTIP_ID = "grpTooltip";
+var CHAT_OPEN_ID = "btnOpenChat";
+/** 챗봇 툴팁 닫기 버튼 ID */
+var CHAT_TOOLTIP_CLOSE_ID = "btnTooltipClose";
+/**
+ * 툴팁 닫기 버튼으로 닫았는지
+ *  - PC/태블릿 : btnOpenChat 에 다시 마우스를 올리거나, 포커스가 버튼을 떠났다가 다시 오면 다시 보임
+ *  - 모바일     : 화면을 새로 열기 전까지 다시 보이지 않음
+ */
+var mbChatTooltipClosed = false;
+/** 마우스·포커스가 벗어난 뒤 툴팁을 숨기기까지 기다리는 시간(ms). 버튼과 툴팁 사이 빈 간격을 지나는 동안 사라지지 않도록 */
+var CHAT_TOOLTIP_HIDE_DELAY = 300;
+/** 챗봇 영역에 마우스가 올라가 있는지 / 챗봇 안 버튼에 키보드 포커스가 있는지 */
+var mbChatHover = false;
+var mbChatFocus = false;
+/** 툴팁 숨김 대기 타이머 */
+var mnChatTooltipTimer = null;
+
 /*
  * 루트 컨테이너에서 load 이벤트 발생 시 호출.
  * 앱이 최초 구성된후 최초 랜더링 직후에 발생하는 이벤트 입니다.
@@ -64,6 +93,8 @@ function onBodyLoad(/* cpr.events.CEvent */ e){
 	applyMobileFooter(app.targetScreen.name);
 	applyBannerText(app.targetScreen.name);
 	floatBanner();
+	floatChatBot(app.targetScreen.name);
+	initChatTooltip();
 
 	// 화면 폭에 따라 고정 폭(1320px) 영역을 가변으로 전환
 	applyFluidWidth();
@@ -73,6 +104,8 @@ function onBodyLoad(/* cpr.events.CEvent */ e){
 		vnTimer = setTimeout(function() {
 			applyFluidWidth();
 			applyMobileOnlyButtons(app.targetScreen.name);
+			// 폭이 바뀌면 배너 문구 줄바꿈으로 높이가 달라질 수 있다
+			applyChatBotPosition(app.targetScreen.name);
 		}, 100);
 	};
 	window.addEventListener("resize", mfnFluidResize);
@@ -90,6 +123,8 @@ function onBodyScreenChange(/* cpr.events.CScreenChangeEvent */ e){
 	applyMobileOnlyButtons(e.screen.name);
 	applyMobileFooter(e.screen.name);
 	applyBannerText(e.screen.name);
+	scheduleChatBotPosition(e.screen.name);
+	applyChatTooltip(e.screen.name);
 
 	// PC 로 돌아오면 떠 있는 모바일 메뉴를 닫는다 (PC 에서는 GNB 사용)
 	if (moFloatPanel && moFloatPanel.id == MOBILE_MENU_ID && AppProperties.SCREEN_DEFAULT_NM.indexOf(e.screen.name) != -1) {
@@ -201,8 +236,214 @@ function onBtnBannerAcceptClick(/* cpr.events.CMouseEvent */ e){
 	if (vcBanner) {
 		vcBanner.visible = false;
 	}
+	// 배너가 없어지면 그 높이만큼 챗봇이 내려온다
+	applyChatBotPosition(app.targetScreen.name);
 }
 
+/**
+ * 떠 있는 컨트롤이 화면 하단을 차지하는 높이(px)를 구한다. (없거나 숨김이면 0)
+ * @param {cpr.controls.UIControl} pcCtrl 대상 컨트롤
+ * @return {Number}
+ */
+function getFloatedHeight(pcCtrl) {
+	if (!pcCtrl || !pcCtrl.visible || !pcCtrl.isFloated()) return 0;
+	var voRect = pcCtrl.getActualRect();
+	return voRect ? Math.round(voRect.height) : 0;
+}
+
+/**
+ * 스크린과 배너·모바일 푸터 상태에 맞는 챗봇 위치(XY 제약)를 구한다.
+ * 화면 최하단에서 CHATBOT_GAP 만큼 떨어진 곳이 기준이고, 최하단에 떠 있는 영역(모바일 푸터, 개인정보 동의 배너)이 있으면
+ * 그 영역들의 높이만큼 위로 올라간다. (영역이 없어지면 그 높이만큼 내려간다)
+ * @param {String} psScreenName 스크린 명
+ * @return {Object}
+ */
+function getChatBotConstraint(psScreenName) {
+	var vbMobile = AppProperties.SCREEN_MOBILE_NM.indexOf(psScreenName) != -1;
+	var vnRight = vbMobile ? CHATBOT_M_RIGHT : CHATBOT_RIGHT;
+	var vnBottom = CHATBOT_GAP
+		+ getFloatedHeight(moMobileFooter)
+		+ getFloatedHeight(app.lookup(BANNER_ID));
+	return {
+		right: vnRight + "px",
+		bottom: vnBottom + "px",
+		width: CHATBOT_WIDTH
+	};
+}
+/**
+ * 챗봇 영역을 화면 우측 하단에 띄워 스크롤과 관계없이 보이게 한다.
+ * @param {String} psScreenName 스크린 명
+ */
+function floatChatBot(psScreenName) {
+	var vcChat = app.lookup(CHATBOT_ID);
+	if (!vcChat || vcChat.isFloated()) return;
+
+	vcChat.visible = true;
+	var voConstraint = getChatBotConstraint(psScreenName);
+	msChatBotKey = voConstraint.right + "/" + voConstraint.bottom;
+	app.floatControl(vcChat, voConstraint);
+	// 배너 등이 아직 그려지기 전이면 높이를 몰랐으므로, 그려진 뒤 다시 맞춘다
+	scheduleChatBotPosition(psScreenName);
+}
+
+/**
+ * 떠 있는 챗봇의 위치를 현재 스크린·배너·모바일 푸터 상태에 맞게 다시 맞춘다. (아직 안 떠 있거나 위치가 같으면 아무것도 하지 않음)
+ * @param {String} psScreenName 스크린 명
+ */
+function applyChatBotPosition(psScreenName) {
+	var vcChat = app.lookup(CHATBOT_ID);
+	if (!vcChat || !vcChat.isFloated()) return;
+
+	var voConstraint = getChatBotConstraint(psScreenName);
+	var vsKey = voConstraint.right + "/" + voConstraint.bottom;
+	if (vsKey == msChatBotKey) return;
+	msChatBotKey = vsKey;
+
+	// 떠 있는 컨트롤은 updateConstraint 로 위치가 바뀌지 않으므로, 꺼냈다가(삭제하지 않음) 새 위치로 다시 띄운다
+	// (루트 컨테이너로 다시 띄우면 position:absolute 가 되어 화면을 따라다니지 않으므로, 현재 부모에서 꺼내고 app.floatControl 로 띄운다)
+	var vcParent = vcChat.getParent();
+	if (vcParent) {
+		vcParent.removeChild(vcChat, false);
+	}
+	app.floatControl(vcChat, voConstraint);
+}
+
+/**
+ * 레이아웃이 다 그려진 뒤(배너 높이가 확정된 뒤)에 챗봇 위치를 맞춘다.
+ * @param {String} psScreenName 스크린 명
+ */
+function scheduleChatBotPosition(psScreenName) {
+	cpr.core.DeferredUpdateManager.INSTANCE.asyncExec(function() {
+		applyChatBotPosition(psScreenName);
+	});
+	setTimeout(function() {
+		applyChatBotPosition(psScreenName);
+	}, 300);
+}
+
+/************************************************
+ * 챗봇 툴팁 (grpTooltip)
+ *  - PC/태블릿 : 챗봇 열기 버튼(btnOpenChat)에 마우스를 올리거나 키보드 포커스가 가면 보이고, 벗어나면 숨김
+ *  - 모바일     : 호버가 없으므로 처음부터 보임
+ ************************************************/
+
+/**
+ * 챗봇 툴팁의 표시 상태를 이벤트로 연결한다. (onBodyLoad 에서 한 번 호출)
+ * (btnOpenChat 의 focus 는 clx 에 연결되어 있음)
+ */
+function initChatTooltip() {
+	var vcChat = app.lookup(CHATBOT_ID);
+	var vcTooltip = app.lookup(CHAT_TOOLTIP_ID);
+	var vcOpen = app.lookup(CHAT_OPEN_ID);
+	if (!vcChat || !vcTooltip || !vcOpen) return;
+
+	vcOpen.addEventListener("mouseenter", function() {
+		// 닫은 뒤라도 버튼에 다시 마우스를 올리면 다시 보인다
+		resetChatTooltipClosed();
+		setChatTooltipState("hover", true);
+	});
+	vcOpen.addEventListener("blur", function() {
+		// 닫은 뒤 포커스가 버튼을 떠나면, 다음에 포커스가 올 때 다시 보인다
+		resetChatTooltipClosed();
+		setChatTooltipState("focus", false);
+	});
+	// 툴팁 안(닫기 버튼 등)으로 마우스·포커스가 옮겨가도 유지
+	vcTooltip.addEventListener("mouseenter", function() {
+		setChatTooltipState("hover", true);
+	});
+	vcTooltip.getChildren().forEach(function(vcChild) {
+		if (vcChild instanceof cpr.controls.Button) {
+			vcChild.addEventListener("focus", function() {
+				setChatTooltipState("focus", true);
+			});
+			vcChild.addEventListener("blur", function() {
+				setChatTooltipState("focus", false);
+			});
+		}
+	});
+	// 챗봇 영역(버튼 + 툴팁)을 완전히 벗어나면 숨김
+	vcChat.addEventListener("mouseleave", function() {
+		setChatTooltipState("hover", false);
+	});
+	// 닫기 버튼을 누르면 툴팁을 닫는다
+	var vcClose = app.lookup(CHAT_TOOLTIP_CLOSE_ID);
+	if (vcClose) {
+		vcClose.addEventListener("click", closeChatTooltip);
+	}
+
+	applyChatTooltip(app.targetScreen.name);
+}
+
+/*
+ * 챗봇 열기 버튼(btnOpenChat)에서 focus 이벤트 발생 시 호출.
+ * 키보드로 포커스가 오면 툴팁을 보인다.
+ */
+function onBtnOpenChatFocus(e) {
+	setChatTooltipState("focus", true);
+}
+
+/**
+ * 호버/포커스 상태를 바꾸고 툴팁 표시를 갱신한다.
+ * 보일 때는 바로, 숨길 때는 CHAT_TOOLTIP_HIDE_DELAY 뒤에 숨긴다. (버튼 → 툴팁 사이 빈 간격을 지나는 동안 사라지지 않도록)
+ * @param {String} psKind "hover" | "focus"
+ * @param {Boolean} pbOn 상태
+ */
+function setChatTooltipState(psKind, pbOn) {
+	if (psKind == "hover") {
+		mbChatHover = pbOn;
+	} else {
+		mbChatFocus = pbOn;
+	}
+
+	clearTimeout(mnChatTooltipTimer);
+	if (pbOn) {
+		applyChatTooltip(app.targetScreen.name);
+	} else {
+		mnChatTooltipTimer = setTimeout(function() {
+			applyChatTooltip(app.targetScreen.name);
+		}, CHAT_TOOLTIP_HIDE_DELAY);
+	}
+}
+
+/**
+ * 툴팁을 닫는다. (닫기 버튼 btnTooltipClose 클릭)
+ * 닫기 버튼이 사라지면 키보드 포커스가 갈 곳이 없어지므로 챗봇 열기 버튼으로 포커스를 옮긴다.
+ */
+function closeChatTooltip() {
+	mbChatTooltipClosed = true;
+	clearTimeout(mnChatTooltipTimer);
+	applyChatTooltip(app.targetScreen.name);
+
+	var vcOpen = app.lookup(CHAT_OPEN_ID);
+	if (vcOpen) {
+		vcOpen.focus();
+	}
+}
+
+/**
+ * 닫기 버튼으로 닫은 상태를 풀어, 다음 호버/포커스 때 툴팁이 다시 보이게 한다.
+ * 모바일은 호버가 없고 툴팁이 항상 보이는 방식이므로, 닫은 상태를 유지한다.
+ */
+function resetChatTooltipClosed() {
+	if (AppProperties.SCREEN_MOBILE_NM.indexOf(app.targetScreen.name) != -1) return;
+	mbChatTooltipClosed = false;
+}
+
+/**
+ * 스크린과 호버/포커스 상태에 맞게 툴팁을 보이거나 숨긴다. (모바일은 항상 보임)
+ * 툴팁이 보이고 숨겨지면 챗봇 높이가 바뀌지만, 바닥 기준으로 떠 있으므로 위로만 늘고 줄어든다.
+ * @param {String} psScreenName 스크린 명
+ */
+function applyChatTooltip(psScreenName) {
+	var vcTooltip = app.lookup(CHAT_TOOLTIP_ID);
+	if (!vcTooltip) return;
+
+	var vbMobile = AppProperties.SCREEN_MOBILE_NM.indexOf(psScreenName) != -1;
+	var vbVisible = !mbChatTooltipClosed && (vbMobile || mbChatHover || mbChatFocus);
+	if (vcTooltip.visible !== vbVisible) {
+		vcTooltip.visible = vbVisible;
+	}
+}
 /**
  * 모바일 스크린이면 배너 문구를 짧은 문구로 바꾸고, 그 외에는 원래 문구로 되돌린다.
  * (원래 문구는 clx 의 값을 그대로 쓰며, 최초 호출 시 userData 에 보관)

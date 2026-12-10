@@ -343,11 +343,13 @@
           </cl:group>
           <cl:group std:sid="group-1cd6231b" class="f-b-right">
             <cl:attribute name="needs-auto-height" value="true"/>
-            <cl:formdata std:sid="f-data-f296c3a7" row="0" col="1"/>
+            <cl:formdata std:sid="f-data-4c916444" row="0" col="1"/>
             <cl:button std:sid="button-6a74ce2b" class="btn-store type01 icon" fieldLabel="google paly store" value="google paly store" icon="0">
+              <cl:listener std:sid="listener-42727670" name="click" handler="onButtonClick"/>
               <cl:flowlayoutdata std:sid="f-data-3fe3c495" width="24px" height="24px" autosize="both"/>
             </cl:button>
             <cl:button std:sid="button-abd2344e" class="btn-store type02 icon" fieldLabel="apple store" value="apple store" icon="0">
+              <cl:listener std:sid="listener-993714e2" name="click" handler="onButtonClick2"/>
               <cl:flowlayoutdata std:sid="f-data-21e6818b" width="24px" height="24px" autosize="both"/>
             </cl:button>
             <cl:flowlayout std:sid="f-layout-eabd1b9f" hspacing="12"/>
@@ -462,6 +464,24 @@
         </cl:formlayout>
       </cl:group>
       <cl:verticallayout std:sid="v-layout-6882c736" distribution="center" spacing="0"/>
+    </cl:group>
+    <cl:group std:sid="group-b632d3af" id="grpChatBot" class="chatbot-floating" visible="false" clipcontent="false">
+      <cl:verticaldata std:sid="v-data-ab36a249" width="1920px" height="142px" autosize="height"/>
+      <cl:group std:sid="group-7c5c2c4e" id="grpTooltip" visible="false" clipcontent="false">
+        <cl:verticaldata std:sid="v-data-58d8d81e" width="200px" height="70px" autosize="both"/>
+        <cl:button std:sid="button-e9a06b58" id="btnTooltipClose" class="chatbot-close icon" fieldLabel="close tooltip" value="close tooltip" icon="0">
+          <cl:verticaldata std:sid="v-data-4c3c63cc" width="24px" height="24px" autosize="none"/>
+        </cl:button>
+        <cl:output std:sid="output-ff97944d" class="chatbot-tooltip" value="Do you need assistance?">
+          <cl:verticaldata std:sid="v-data-064883b0" width="200px" height="40px" autosize="both"/>
+        </cl:output>
+        <cl:verticallayout std:sid="v-layout-1f5e9f9f" scrollable="false" distribution="trailing" spacing="6"/>
+      </cl:group>
+      <cl:button std:sid="button-fc5d0df1" id="btnOpenChat" class="chatbot-open icon" fieldLabel="open chat" value="open chat" icon="0">
+        <cl:listener std:sid="listener-8bc7f9d8" name="focus" handler="onBtnOpenChatFocus"/>
+        <cl:verticaldata std:sid="v-data-b594d5db" width="60px" height="60px" autosize="none"/>
+      </cl:button>
+      <cl:verticallayout std:sid="v-layout-841de1d5" scrollable="false" distribution="trailing" spacing="12"/>
     </cl:group>
     <cl:verticallayout std:sid="v-layout-ae1cafcf" spacing="0"/>
   </body>

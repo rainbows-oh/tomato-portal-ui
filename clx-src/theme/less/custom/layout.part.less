@@ -528,3 +528,48 @@
 		}
 	}
 }
+
+.cl-container.chatbot-floating {
+	background-color: transparent;
+	pointer-events: none;
+
+	.cl-button.chatbot-close,
+	.cl-output.chatbot-tooltip,
+	.cl-button.chatbot-open {
+		pointer-events: auto;
+	}
+
+	.cl-button.chatbot-close {
+		border: none;
+		border-radius: 999px;
+		background: rgba(255, 255, 255, 0.40);
+		box-shadow: 0 2px 8px 0 rgba(15, 23, 42, 0.14);
+		
+		.cl-icon {
+			background-image: url("../../img/main/ico_chat_close.svg") !important;
+			width: 14px;
+			height: 14px;
+		}
+	}
+	
+	.cl-output.chatbot-tooltip {
+		border-radius: 8px;
+		background: @primary-60;
+		box-shadow: 0 4px 16px 0 rgba(15, 23, 42, 0.14);
+		padding: 10px 16px;
+		color: @white;
+		font-weight: 700;
+	}
+	
+	.cl-button.chatbot-open {
+		border-radius: 999px;
+		background: @white;
+		box-shadow: 0 4px 16px 0 rgba(15, 23, 42, 0.14);
+		
+		.cl-icon {
+			background-image: url("../../img/main/ico_PSESymbol.svg") !important;
+			width: 18px;
+			height: 38px;
+		}
+	}
+}
