@@ -73,6 +73,24 @@ html.page-scroll-lock body {
 		}
 	}
 	
+	/* 모바일 검색창 (btnMSearch 로 헤더 아래에 펼침) — 헤더 검색창(header-utils)과 같은 모양 */
+	.cl-container.header-wrap .cl-container.m-search {
+		.cl-searchinput {
+			border-radius: @border-radius-full;
+			background-color: #E9EEF4;
+			border: none;
+
+			.cl-text {
+				padding: 0px 12px 0px 4px;
+			}
+
+			.cl-searchinput-search.cl-left {
+				margin-left: 12px;
+				margin-right: 0;
+			}
+		}
+	}
+
 	/* 구조: header-wrap > header(grpHeader) > left / header-utils */
 	.cl-container.header-wrap {
 		.cl-container.header {
@@ -131,6 +149,11 @@ html.page-scroll-lock body {
 						background-image: url("../../img/main/ico_main_h_search_mo.svg") !important;
 						width: 30px;
 						height: 30px;
+					}
+
+					/* 검색창이 열려 있을 때(Main.js 의 toggleMobileSearch)는 X 아이콘 */
+					&.opened .cl-icon {
+						background-image: url("../../img/main/ico_main_h_close_mo.svg") !important;
 					}
 				}
 				

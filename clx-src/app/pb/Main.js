@@ -15,6 +15,14 @@ var MOBILE_HIDE_IDS = ["iptSearch", "btnAdvSearch"];
 var NOT_PC_SHOW_IDS = ["btnMMenu"];
 /** 태블릿부터(PC가 아닐 때) 숨기는 컨트롤 ID (PC에서는 보임) */
 var NOT_PC_HIDE_IDS = ["udcComGnb1"];
+/** 모바일 검색 버튼(btnMSearch) / 버튼을 누르면 헤더 아래에 펼쳐지는 검색창 영역 ID / 그 안의 서치인풋 ID */
+var MSEARCH_BUTTON_ID = "btnMSearch";
+var MSEARCH_PANEL_ID = "grpMSearch";
+var MSEARCH_INPUT_ID = "iptMSearch";
+/** 검색창이 열려 있을 때 모바일 검색 버튼에 붙이는 클래스 (아이콘이 X 로 바뀜 — main.part.less) / 버튼 접근성 라벨 */
+var MSEARCH_OPENED_CLASS = "opened";
+var MSEARCH_LABEL_OPEN = "Open search";
+var MSEARCH_LABEL_CLOSE = "Close search";
 
 /**
  * 화면 폭이 이 값 이하이면 1320px 고정 폭 영역(grpHeader, grpFooter, grpBannerWrap)을 가변 폭(100%)으로 전환
@@ -155,6 +163,11 @@ function applyMobileOnlyButtons(psScreenName) {
 	setVisibleByIds(MOBILE_HIDE_IDS, !vbMobile);
 	setVisibleByIds(NOT_PC_SHOW_IDS, vbNotPc);
 	setVisibleByIds(NOT_PC_HIDE_IDS, !vbNotPc);
+
+	// 모바일 검색 버튼이 사라지는 폭(768px 이상)이 되면 펼쳐진 검색창도 닫는다
+	if (!vbMobile) {
+		setMobileSearchOpen(false);
+	}
 }
 
 /**
@@ -670,3 +683,49 @@ function openAdvSearch(pbFull) {
 }
 /** 고급 검색 화면(임베디드 앱 AdvancedSearch)의 닫기 버튼에서 callAppMethod("closeAdvSearch") 로 호출된다. */
 exports.closeAdvSearch = closeFloatPanel;
+
+/************************************************
+ * 모바일 검색창 (btnMSearch)
+ *  - 돋보기 버튼을 누르면 헤더 아래에 서치인풋이 펼쳐지고(아래 콘텐츠는 그만큼 밀려 내려감), 버튼은 X 로 바뀐다.
+ *  - X 를 누르면 검색창이 접히고 다시 돋보기가 된다.
+ ************************************************/
+
+/**
+ * 모바일 검색창을 열거나 닫는다. (이미 같은 상태면 아무것도 하지 않음)
+ * 열 때는 서치인풋으로 포커스를 옮기고, 버튼의 아이콘(X)·접근성 라벨을 바꾼다.
+ * @param {Boolean} pbOpen true: 열기, false: 닫기
+ */
+function setMobileSearchOpen(pbOpen) {
+	var vcPanel = app.lookup(MSEARCH_PANEL_ID);
+	var vcButton = app.lookup(MSEARCH_BUTTON_ID);
+	if (!vcPanel || !vcButton || vcPanel.visible === pbOpen) return;
+
+	vcPanel.visible = pbOpen;
+	if (pbOpen) {
+		vcButton.style.addClass(MSEARCH_OPENED_CLASS);
+	} else {
+		vcButton.style.removeClass(MSEARCH_OPENED_CLASS);
+	}
+	vcButton.fieldLabel = pbOpen ? MSEARCH_LABEL_CLOSE : MSEARCH_LABEL_OPEN;
+
+	if (pbOpen) {
+		// 보이게 된 뒤에 포커스를 줘야 하므로 화면 갱신 뒤에 실행
+		cpr.core.DeferredUpdateManager.INSTANCE.asyncExec(function() {
+			var vcInput = app.lookup(MSEARCH_INPUT_ID);
+			if (vcInput) {
+				vcInput.focus();
+			}
+		});
+	}
+}
+
+/*
+ * "Button" 버튼(btnMSearch)에서 click 이벤트 발생 시 호출.
+ * 사용자가 컨트롤을 클릭할 때 발생하는 이벤트.
+ */
+function onBtnMSearchClick(e) {
+	var vcPanel = app.lookup(MSEARCH_PANEL_ID);
+	if (vcPanel) {
+		setMobileSearchOpen(!vcPanel.visible);
+	}
+}
