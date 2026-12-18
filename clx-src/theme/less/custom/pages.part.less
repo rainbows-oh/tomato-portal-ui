@@ -49,3 +49,81 @@
 		}
 	}
 }
+
+/**
+ * 즐겨찾기 회사 (app/pb/new4/FavoriteCompanies.clx)
+ */
+.cl-container.fav-companies {
+//	padding: 24px 16px;
+	
+	/* 제목 영역 */
+	.cl-container.page-head {
+		.cl-output.tit {
+			color: #0F1D3C;
+			font-size: 18px;
+			font-weight: 700;
+		}
+		
+		.cl-output.desc {
+			color: @gray-50;
+			#font-caption();
+		}
+	}
+	
+	/* 즐겨찾기 목록 카드 — 회사 한 줄이 한 항목, 항목 사이 구분선 */
+	.cl-container.fav-list {
+		.cl-container.fav-item {
+			padding: 12px 14px;
+			
+			&:not(.cl-last-row) {
+				border-bottom: 1px solid @gray-20;
+			}
+			
+			.cl-button.co-name {
+				padding: 0px;
+				border: none;
+				background-color: transparent;
+				color: #0F1D3C;
+				font-size: 13px;
+				font-weight: 600;
+				text-align: left;
+
+				.cl-text {
+					padding: 0px;
+					text-align: left;
+				}
+			}
+			
+			.cl-output.co-code {
+				color: #7B8AA0;
+				#font-micro();
+			}
+		}
+	}
+	
+	/* 즐겨찾기가 없을 때 */
+	.cl-container.fav-empty {
+		padding: 48px 16px;
+		
+		.cl-output {
+			text-align: center;
+			
+			&.tit {
+				color: #0F1D3C;
+				font-size: 13px;
+				font-weight: 700;
+			}
+			
+			&.desc {
+				color: #7B8AA0;
+				#font-caption();
+			}
+		}
+		
+		.cl-button {
+			border-radius: 6px;
+			font-size: 12px;
+			padding: 0px 18px;
+		}
+	}
+}

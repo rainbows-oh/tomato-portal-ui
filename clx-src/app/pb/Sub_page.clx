@@ -77,12 +77,12 @@
           </cl:sidenavigation>
           <cl:verticallayout std:sid="v-layout-2e47784b"/>
         </cl:group>
-        <cl:embeddedapp std:sid="e-app-7a12d1c7" id="ea1" src="1130/EDGE-UTL-05-00_Courtesy_SiteMap.clx">
+        <cl:embeddedapp std:sid="e-app-7a12d1c7" id="ea1" src="1218/FavoriteCompanies.clx">
           <cl:formdata std:sid="f-data-79a81225" row="0" col="1"/>
         </cl:embeddedapp>
         <cl:formlayout std:sid="f-layout-c615e25a" scrollable="false" hspace="40px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
           <cl:rows length="1" unit="FRACTION"/>
-          <cl:columns length="240" unit="PIXEL"/>
+          <cl:columns length="240" unit="PIXEL" hidden="false" shadetype="NONE" shadecolor="transparent"/>
           <cl:columns length="1" unit="FRACTION"/>
         </cl:formlayout>
       </cl:group>

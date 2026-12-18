@@ -23,6 +23,9 @@ var MSEARCH_INPUT_ID = "iptMSearch";
 var MSEARCH_OPENED_CLASS = "opened";
 var MSEARCH_LABEL_OPEN = "Open search";
 var MSEARCH_LABEL_CLOSE = "Close search";
+/** 모바일 알림 패널(grpMobileNotification) ID / 오른쪽에 떠 있을 때의 폭 */
+var MOBILE_NOTI_ID = "grpMobileNotification";
+var MOBILE_NOTI_WIDTH = "300px";
 
 /**
  * 화면 폭이 이 값 이하이면 1320px 고정 폭 영역(grpHeader, grpFooter, grpBannerWrap)을 가변 폭(100%)으로 전환
@@ -167,6 +170,10 @@ function applyMobileOnlyButtons(psScreenName) {
 	// 모바일 검색 버튼이 사라지는 폭(768px 이상)이 되면 펼쳐진 검색창도 닫는다
 	if (!vbMobile) {
 		setMobileSearchOpen(false);
+		// 알림 버튼(btnMNotification)도 사라지므로 열려 있던 알림 패널을 닫는다
+		if (moFloatPanel && moFloatPanel.id == MOBILE_NOTI_ID) {
+			closeFloatPanel();
+		}
 	}
 }
 
@@ -683,6 +690,32 @@ function openAdvSearch(pbFull) {
 }
 /** 고급 검색 화면(임베디드 앱 AdvancedSearch)의 닫기 버튼에서 callAppMethod("closeAdvSearch") 로 호출된다. */
 exports.closeAdvSearch = closeFloatPanel;
+
+/*
+ * 모바일 알림 버튼(btnMNotification)에서 click 이벤트 발생 시 호출.
+ */
+function onBtnMNotificationClick(e) {
+	openMobileNotification();
+}
+
+/*
+ * 모바일 알림 패널 상단의 닫기 버튼(btnMobileNotiClose)에서 click 이벤트 발생 시 호출.
+ */
+function onBtnMobileNotiCloseClick(e) {
+	closeFloatPanel();
+}
+
+/**
+ * 모바일 알림 패널(grpMobileNotification)을 화면 오른쪽에 붙여 띄운다. (폭 MOBILE_NOTI_WIDTH)
+ */
+function openMobileNotification() {
+	openFloatPanel(MOBILE_NOTI_ID, {
+		top: "0px",
+		right: "0px",
+		bottom: "0px",
+		width: MOBILE_NOTI_WIDTH
+	});
+}
 
 /************************************************
  * 모바일 검색창 (btnMSearch)

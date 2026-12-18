@@ -246,6 +246,7 @@
             <cl:flowlayoutdata std:sid="f-data-62025dae" width="30px" height="40px" autosize="width"/>
           </cl:button>
           <cl:button std:sid="button-892f902b" id="btnMNotification" class="btn-m-notify" fieldLabel="Notifications" visible="false" value="999" displayexp="sstr(formatNumber(&quot;#,##0&quot;, text), [&quot;count&quot;]) + sstr(&quot; notifications&quot;, [&quot;cl-sound-only&quot;])" icon="0">
+            <cl:listener std:sid="listener-b2d94f61" name="click" handler="onBtnMNotificationClick"/>
             <cl:flowlayoutdata std:sid="f-data-68d76158" width="30px" height="40px" autosize="width"/>
           </cl:button>
           <cl:flowlayout std:sid="f-layout-d2604cfa" halign="right"/>
@@ -268,10 +269,10 @@
     </cl:group>
     <cl:group std:sid="group-da8d7bc0">
       <cl:verticaldata std:sid="v-data-4f5667c6" width="1920px" height="2000px" autosize="height"/>
-      <cl:embeddedapp std:sid="e-app-50700049" id="ea1" src="Main_content.clx">
+      <cl:embeddedapp std:sid="e-app-50700049" id="ea1" visible="false" src="Main_content.clx">
         <cl:verticaldata std:sid="v-data-1be7c01f" width="320px" height="1000px" autosize="height"/>
       </cl:embeddedapp>
-      <cl:embeddedapp std:sid="e-app-ecb14f76" id="eaSubPage" visible="false" src="Sub_page.clx">
+      <cl:embeddedapp std:sid="e-app-ecb14f76" id="eaSubPage" visible="true" src="Sub_page.clx">
         <cl:verticaldata std:sid="v-data-dd558849" width="320px" height="1000px" autosize="height"/>
       </cl:embeddedapp>
       <cl:verticallayout std:sid="v-layout-0fc4b2e1" spacing="0"/>
@@ -426,6 +427,146 @@
         <cl:verticallayout std:sid="v-layout-28d3b39d" spacing="16"/>
       </cl:group>
       <cl:verticallayout std:sid="v-layout-5e1a7595" spacing="0"/>
+    </cl:group>
+    <cl:group std:sid="group-52e6b438" id="grpMobileNotification" class="mobile-noti" visible="false">
+      <cl:verticaldata std:sid="v-data-a47e1c90" width="1920px" height="600px" autosize="height"/>
+      <cl:group std:sid="group-269e0d37" class="head">
+        <cl:formdata std:sid="f-data-6513270e" row="0" col="0"/>
+        <cl:output std:sid="output-a6a3a450" class="tit" value="Notifications">
+          <cl:formdata std:sid="f-data-0c5c7fd0" row="0" col="0"/>
+        </cl:output>
+        <cl:group std:sid="group-ba0386d9">
+          <cl:formdata std:sid="f-data-b3b7156b" row="0" col="1" rowspan="1" colspan="1"/>
+          <cl:button std:sid="button-128b2f33" class="btn-clear" value="Clear All">
+            <cl:flowlayoutdata std:sid="f-data-590e179d" width="50px" height="16px" autosize="both"/>
+          </cl:button>
+          <cl:button std:sid="button-892f902b" id="btnMobileNotiClose" class="icon btn-close" fieldLabel="Close notifications" value="Close notifications" icon="0">
+            <cl:listener std:sid="listener-1818e811" name="click" handler="onBtnMobileNotiCloseClick"/>
+            <cl:flowlayoutdata std:sid="f-data-12ef2989" width="24px" height="24px" autosize="none"/>
+          </cl:button>
+          <cl:flowlayout std:sid="f-layout-96d78c5d" hspacing="16" vspacing="0" halign="right"/>
+        </cl:group>
+        <cl:formlayout std:sid="f-layout-9531985d" scrollable="false" hspace="12px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+          <cl:rows length="24" unit="PIXEL" autoSizing="true" shadetype="NONE" shadecolor="transparent" syncminlength="false"/>
+          <cl:columns length="1" unit="FRACTION"/>
+          <cl:columns length="100" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+        </cl:formlayout>
+      </cl:group>
+      <cl:group std:sid="group-0ed90475" class="push" clipcontent="false">
+        <cl:formdata std:sid="f-data-e8e25d94" row="1" col="0"/>
+        <cl:output std:sid="output-81e74ef5" value="Push Notifications">
+          <cl:formdata std:sid="f-data-36f675cc" row="0" col="0"/>
+        </cl:output>
+        <cl:checkbox std:sid="c-box-099950d8" class="toggle-switch" fieldLabel="Push Notifications" value="N" falsevalue="N" clickRegion="item">
+          <cl:formdata std:sid="f-data-1600a35a" row="0" col="1"/>
+        </cl:checkbox>
+        <cl:formlayout std:sid="f-layout-6f03675a" scrollable="false" hspace="12px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+          <cl:rows length="28" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+          <cl:columns length="1" unit="FRACTION"/>
+          <cl:columns length="32" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+        </cl:formlayout>
+      </cl:group>
+      <cl:group std:sid="group-6b0d549b" class="list">
+        <cl:formdata std:sid="f-data-11e20b8f" width="100" height="111" row="2" col="0"/>
+        <cl:group std:sid="group-3d9c1724" class="item unread">
+          <cl:verticaldata std:sid="v-data-1738f7d9" width="300px" height="81px" autosize="height"/>
+          <cl:output std:sid="output-8d116ece" class="co" value="Pasig River Bank, Inc.">
+            <cl:verticaldata std:sid="v-data-6cad4a26" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:button std:sid="button-0f21ddb6" class="item-title" value="Annual Report (SEC Form 17-A)">
+            <cl:verticaldata std:sid="v-data-d3ac94af" width="100px" height="20px" autosize="height"/>
+          </cl:button>
+          <cl:output std:sid="output-90c192cf" class="date" value="08-26-2026 10:00:00 AM">
+            <cl:verticaldata std:sid="v-data-1fb17c23" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:verticallayout std:sid="v-layout-f28c105d" scrollable="false" spacing="2"/>
+        </cl:group>
+        <cl:group std:sid="group-39263059" class="item unread">
+          <cl:verticaldata std:sid="v-data-a170b338" width="300px" height="81px" autosize="height"/>
+          <cl:output std:sid="output-a09f76b5" class="co" value="Pasig River Bank, Inc.">
+            <cl:verticaldata std:sid="v-data-953f48f1" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:button std:sid="button-f29d0da9" class="item-title" value="Notice of Annual Stockholders Meeting">
+            <cl:verticaldata std:sid="v-data-0fd630f1" width="100px" height="20px" autosize="height"/>
+          </cl:button>
+          <cl:output std:sid="output-93bd04cf" class="date" value="08-26-2026 09:15:00 AM">
+            <cl:verticaldata std:sid="v-data-95e60af5" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:verticallayout std:sid="v-layout-658cda14" scrollable="false" spacing="2"/>
+        </cl:group>
+        <cl:group std:sid="group-0cb1e29c" class="item unread">
+          <cl:verticaldata std:sid="v-data-f9ebdacc" width="300px" height="81px" autosize="height"/>
+          <cl:output std:sid="output-3898d190" class="co" value="Pasig River Bank, Inc.">
+            <cl:verticaldata std:sid="v-data-0becd7b0" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:button std:sid="button-8e81973e" class="item-title" value="Notice of Annual Stockholders Meeting">
+            <cl:verticaldata std:sid="v-data-dbc496cb" width="100px" height="20px" autosize="height"/>
+          </cl:button>
+          <cl:output std:sid="output-2217bead" class="date" value="08-26-2026 09:15:00 AM">
+            <cl:verticaldata std:sid="v-data-4a23d596" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:verticallayout std:sid="v-layout-6b4cb242" scrollable="false" spacing="2"/>
+        </cl:group>
+        <cl:group std:sid="group-24ede6a4" class="item">
+          <cl:verticaldata std:sid="v-data-8a6a63ec" width="300px" height="81px" autosize="height"/>
+          <cl:output std:sid="output-1e27a1c0" class="co" value="Mayon Capital Holdings Corp.">
+            <cl:verticaldata std:sid="v-data-92276658" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:button std:sid="button-4ef8aa38" class="item-title" value="Quarterly Report (SEC Form 17-Q)">
+            <cl:verticaldata std:sid="v-data-8f6d0558" width="100px" height="20px" autosize="height"/>
+          </cl:button>
+          <cl:output std:sid="output-d0eda82f" class="date" value="08-25-2026 03:15:00 PM">
+            <cl:verticaldata std:sid="v-data-ae97ba94" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:verticallayout std:sid="v-layout-2e44158b" scrollable="false" spacing="2"/>
+        </cl:group>
+        <cl:group std:sid="group-1a61dbe2" class="item">
+          <cl:verticaldata std:sid="v-data-94e3bf91" width="300px" height="81px" autosize="height"/>
+          <cl:output std:sid="output-923a7369" class="co" value="Mayon Capital Holdings Corp.">
+            <cl:verticaldata std:sid="v-data-a38fd547" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:button std:sid="button-301850c5" class="item-title" value="Results of Organizational Meeting">
+            <cl:verticaldata std:sid="v-data-5f557203" width="100px" height="20px" autosize="height"/>
+          </cl:button>
+          <cl:output std:sid="output-18f135d2" class="date" value="08-25-2026 02:40:00 PM">
+            <cl:verticaldata std:sid="v-data-8c38fb29" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:verticallayout std:sid="v-layout-b64ce422" scrollable="false" spacing="2"/>
+        </cl:group>
+        <cl:group std:sid="group-1012f037" class="item">
+          <cl:verticaldata std:sid="v-data-907a70c3" width="300px" height="81px" autosize="height"/>
+          <cl:output std:sid="output-0f4205b4" class="co" value="Mayon Capital Holdings Corp.">
+            <cl:verticaldata std:sid="v-data-9e7769b1" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:button std:sid="button-34b9b5df" class="item-title" value="Corporate Governance Report">
+            <cl:verticaldata std:sid="v-data-7f150524" width="100px" height="20px" autosize="height"/>
+          </cl:button>
+          <cl:output std:sid="output-ae2eb154" class="date" value="08-25-2026 09:30:00 AM">
+            <cl:verticaldata std:sid="v-data-881ed162" width="100px" height="16px" autosize="height"/>
+          </cl:output>
+          <cl:verticallayout std:sid="v-layout-6d76b07e" scrollable="false" spacing="2"/>
+        </cl:group>
+        <cl:group std:sid="group-0d50765f" class="empty">
+          <cl:verticaldata std:sid="v-data-46dfe57f" width="300px" height="152px" autosize="height"/>
+          <cl:output std:sid="output-4f1cd512" class="tit" value="No notifications yet.">
+            <cl:verticaldata std:sid="v-data-47cf5093" width="100px" height="20px" autosize="height"/>
+          </cl:output>
+          <cl:output std:sid="output-13f95920" class="sub-tit" value="Add companies to your favorites to get notified of new disclosures.">
+            <cl:verticaldata std:sid="v-data-3a2e1fad" width="100px" height="40px" autosize="height"/>
+          </cl:output>
+          <cl:button std:sid="button-8e8434e3" class="item-title" value="Favorite Companies">
+            <cl:verticaldata std:sid="v-data-23e66465" width="254px" height="20px" autosize="height"/>
+          </cl:button>
+          <cl:verticallayout std:sid="v-layout-ef25af4f"/>
+        </cl:group>
+        <cl:verticallayout std:sid="v-layout-cb5c7427" scrollable="true" spacing="0"/>
+      </cl:group>
+      <cl:formlayout std:sid="f-layout-2e05319a" scrollable="false" hspace="0px" vspace="0px" top-margin="0px" right-margin="0px" bottom-margin="0px" left-margin="0px">
+        <cl:rows length="56" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+        <cl:rows length="48" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+        <cl:rows length="1" unit="FRACTION"/>
+        <cl:columns length="1" unit="FRACTION"/>
+      </cl:formlayout>
     </cl:group>
     <cl:group std:sid="group-64a06cb1" id="grpMobileAdvSearch" class="advanced-search" visible="false">
       <cl:verticaldata std:sid="v-data-4616145e" width="1200px" height="415px" autosize="height"/>

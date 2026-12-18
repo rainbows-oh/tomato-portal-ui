@@ -1,0 +1,107 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:cl="http://tomatosystem.co.kr/cleopatra" xmlns:std="http://tomatosystem.co.kr/cleopatra/studio" std:sid="html-6266f5b1" version="1.0.6209">
+  <head std:sid="head-f0532f4a">
+    <screen std:sid="screen-ab972858" id="default" name="default" width="1025px" height="768px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375" active="true"/>
+    <screen std:sid="screen-3f496f51" id="tablet" name="tablet" width="501px" height="667px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="1024"/>
+    <screen std:sid="screen-4e12f185" id="mobile" name="mobile" width="0px" height="525px" useCustomWidth="true" useCustomHeight="false" customHeight="600" customWidth="375"/>
+    <cl:model std:sid="model-db24af3a"/>
+    <cl:appspec/>
+  </head>
+  <body std:sid="body-48df74e8" class="fav-companies">
+    <cl:group std:sid="group-58defa91" class="page-head">
+      <cl:verticaldata std:sid="v-data-8b1a525d" width="1920px" height="44px" autosize="height"/>
+      <cl:output std:sid="output-ec2e2134" class="tit" value="Favorite Companies">
+        <cl:verticaldata std:sid="v-data-8010ab19" width="100px" height="20px" autosize="height"/>
+      </cl:output>
+      <cl:output std:sid="output-d61d6195" class="desc" value="You'll be notified when these companies publish new disclosures.">
+        <cl:verticaldata std:sid="v-data-85a5cbe9" width="1920px" height="20px" autosize="height"/>
+      </cl:output>
+      <cl:verticallayout std:sid="v-layout-4913dc2e" spacing="4"/>
+    </cl:group>
+    <cl:group std:sid="group-f978750c" class="card fav-list">
+      <cl:verticaldata std:sid="v-data-3204fbd5" width="343px" height="188px" autosize="height"/>
+      <cl:group std:sid="group-95cbe418" class="fav-item">
+        <cl:verticaldata std:sid="v-data-7146dc22" width="100px" height="62px" autosize="height"/>
+        <cl:group std:sid="group-d34e1836">
+          <cl:formdata std:sid="f-data-b4df877f" width="100" height="4" row="0" col="0"/>
+          <cl:button std:sid="button-b02a3d8a" class="co-name" value="Cebu Span Construction Corp.">
+            <cl:verticaldata std:sid="v-data-7dc440c7" width="100px" height="16px" autosize="height"/>
+          </cl:button>
+          <cl:output std:sid="output-6542fff0" class="co-code" value="CSC">
+            <cl:verticaldata std:sid="v-data-28761e0a" width="100px" height="20px" autosize="height"/>
+          </cl:output>
+          <cl:verticallayout std:sid="v-layout-5c7e62a7" spacing="2"/>
+        </cl:group>
+        <cl:checkbox std:sid="c-box-92f2a0bd" class="fav">
+          <cl:formdata std:sid="f-data-44333c2c" row="0" col="1"/>
+        </cl:checkbox>
+        <cl:formlayout std:sid="f-layout-b89b62c7" scrollable="false" hspace="8px" vspace="0px">
+          <cl:rows length="38" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+          <cl:columns length="1" unit="FRACTION"/>
+          <cl:columns length="18" unit="PIXEL"/>
+        </cl:formlayout>
+      </cl:group>
+      <cl:group std:sid="group-432aab43" class="fav-item">
+        <cl:verticaldata std:sid="v-data-a9e55782" width="341px" height="62px" autosize="height"/>
+        <cl:group std:sid="group-ab9f8259">
+          <cl:formdata std:sid="f-data-6b7a84ff" width="100" height="4" row="0" col="0"/>
+          <cl:button std:sid="button-6fa1eab5" class="co-name" value="Archipelago Telecom Corp.">
+            <cl:verticaldata std:sid="v-data-76bcc7c2" width="100px" height="16px" autosize="height"/>
+          </cl:button>
+          <cl:output std:sid="output-091f9f31" class="co-code" value="ATC">
+            <cl:verticaldata std:sid="v-data-00b73a0e" width="100px" height="20px" autosize="height"/>
+          </cl:output>
+          <cl:verticallayout std:sid="v-layout-bcaeb464" spacing="2"/>
+        </cl:group>
+        <cl:checkbox std:sid="c-box-08bf739e" class="fav">
+          <cl:formdata std:sid="f-data-620cecf8" row="0" col="1"/>
+        </cl:checkbox>
+        <cl:formlayout std:sid="f-layout-f9faacb2" scrollable="false" hspace="8px" vspace="0px">
+          <cl:rows length="38" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+          <cl:columns length="1" unit="FRACTION"/>
+          <cl:columns length="18" unit="PIXEL"/>
+        </cl:formlayout>
+      </cl:group>
+      <cl:group std:sid="group-d700bdde" class="fav-item">
+        <cl:verticaldata std:sid="v-data-e683b689" width="341px" height="62px" autosize="height"/>
+        <cl:group std:sid="group-aa89ec7b">
+          <cl:formdata std:sid="f-data-17be6c39" width="100" height="4" row="0" col="0"/>
+          <cl:button std:sid="button-711c6149" class="co-name" value="Cordillera Minerals, Inc.">
+            <cl:verticaldata std:sid="v-data-21e5ca4c" width="100px" height="16px" autosize="height"/>
+          </cl:button>
+          <cl:output std:sid="output-4f76937a" class="co-code" value="CMI">
+            <cl:verticaldata std:sid="v-data-dd0b7891" width="100px" height="20px" autosize="height"/>
+          </cl:output>
+          <cl:verticallayout std:sid="v-layout-59a466a7" spacing="2"/>
+        </cl:group>
+        <cl:checkbox std:sid="c-box-a2f590f5" class="fav">
+          <cl:formdata std:sid="f-data-8610818c" row="0" col="1"/>
+        </cl:checkbox>
+        <cl:formlayout std:sid="f-layout-e0659f67" scrollable="false" hspace="8px" vspace="0px">
+          <cl:rows length="38" unit="PIXEL" autoSizing="true" syncminlength="false"/>
+          <cl:columns length="1" unit="FRACTION"/>
+          <cl:columns length="18" unit="PIXEL"/>
+        </cl:formlayout>
+      </cl:group>
+      <cl:verticallayout std:sid="v-layout-ad14e100" scrollable="false" spacing="0"/>
+    </cl:group>
+    <cl:group std:sid="group-90b725f7" class="card fav-empty">
+      <cl:verticaldata std:sid="v-data-92946ced" width="375px" height="193px" autosize="height"/>
+      <cl:output std:sid="output-61396d6f" class="tit" value="No favorite companies yet.">
+        <cl:verticaldata std:sid="v-data-474bc33e" width="180px" height="20px" autosize="both"/>
+      </cl:output>
+      <cl:output std:sid="output-d5eba536" class="desc" value="Tap the star on any company to add it.">
+        <cl:verticaldata std:sid="v-data-f91f7203" width="208px" height="19px" autosize="both"/>
+      </cl:output>
+      <cl:button std:sid="button-f99dfc46" class="btn-primary" value="Browse Companies">
+        <cl:verticaldata std:sid="v-data-4952bc87" width="197px" height="36px" autosize="width"/>
+      </cl:button>
+      <cl:verticallayout std:sid="v-layout-b3ae10be" scrollable="false" distribution="center" spacing="10"/>
+    </cl:group>
+    <cl:verticallayout std:sid="v-layout-60880d4c" spacing="12"/>
+  </body>
+  <std:studiosetting>
+    <std:hruler/>
+    <std:vruler/>
+  </std:studiosetting>
+</html>

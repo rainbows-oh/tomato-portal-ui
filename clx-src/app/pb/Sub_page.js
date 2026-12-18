@@ -7,6 +7,8 @@
 
 /** 화면 폭이 이 값(px) 이하이면 사이드 내비게이션(grpSideNav)이 있는 구획(좌측 칸)을 숨김 */
 var SIDE_NAV_HIDE_MAX_WIDTH = 1024;
+/** 테스트용: true 이면 화면 폭과 관계없이 사이드 내비게이션 구획(좌측 칸)을 항상 숨김 (되돌리려면 false) */
+var SIDE_NAV_ALWAYS_HIDDEN = true;
 /**
  * 화면 폭이 이 값 이하이면 1320px 고정 폭 영역(grpSubWrap)을 가변 폭(100%)으로 전환
  * (content-wrap 의 좌우 padding 40px 이 그대로 여백이 된다. 1400 = 1320 + 40 × 2)
@@ -103,5 +105,5 @@ function applySideNavVisible() {
 	var vcParent = vcSideNav.getParent();
 	if (!vcParent) return;
 	
-	vcParent.getLayout().setColumnVisible(0, window.innerWidth > SIDE_NAV_HIDE_MAX_WIDTH);
+	vcParent.getLayout().setColumnVisible(0, !SIDE_NAV_ALWAYS_HIDDEN && window.innerWidth > SIDE_NAV_HIDE_MAX_WIDTH);
 }
